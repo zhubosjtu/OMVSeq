@@ -1,0 +1,566 @@
+{
+  "reference_records": [
+    {
+      "reference_id": "S01_UP000001414_audited_v2",
+      "organism": "Bacteroides thetaiotaomicron",
+      "strain": "VPI-5482",
+      "assembly_or_proteome_accession": "UP000001414",
+      "version": "current immutable retrieval; exact historical positives verified individually",
+      "source_url": "https://rest.uniprot.org/uniprotkb/stream?query=proteome:UP000001414",
+      "fasta_sha256": "220bddb88f907ed47bc80d87bf1078a9ab1e589fb2b31562280994c9c9952ee3",
+      "is_original_search_reference": false,
+      "complete_reference_background": true,
+      "reference_scope": "Corresponding complete strain/reference proteome; not falsely claimed identical to the unavailable original FASTA file",
+      "reference_source_file_sha256": "cd39987d4a59b7a6cbfa3bff4cadd05e79840805f17ed7e3af1802d98bf188eb",
+      "reference_fasta_path": "references/S01_UP000001414_audited_v2.faa"
+    },
+    {
+      "reference_id": "S08_UP000000576_audited_v2",
+      "organism": "Xanthomonas citri pv. citri",
+      "strain": "306",
+      "assembly_or_proteome_accession": "UP000000576",
+      "version": "current immutable retrieval; exact historical positives verified individually",
+      "source_url": "https://rest.uniprot.org/uniprotkb/stream?query=proteome:UP000000576",
+      "fasta_sha256": "344f47bf3da442368baa9fc36737c24e85331c997eee95063a4ed1f0bfce34de",
+      "is_original_search_reference": false,
+      "complete_reference_background": true,
+      "reference_scope": "Corresponding complete strain/reference proteome; not falsely claimed identical to the unavailable original FASTA file",
+      "reference_source_file_sha256": "71e1f89ca40d29f9dc26c4826802e77c6e197c5a099fab7800803e6c2fba6bbd",
+      "reference_fasta_path": "references/S08_UP000000576_audited_v2.faa"
+    },
+    {
+      "reference_id": "S09_UP000232113_audited_v2",
+      "organism": "Aeromonas salmonicida subsp. salmonicida",
+      "strain": "culture JF2267; search reference M22710-11",
+      "assembly_or_proteome_accession": "UP000232113",
+      "version": "current immutable retrieval; exact historical positives verified individually",
+      "source_url": "https://rest.uniprot.org/uniparc/stream?query=proteome:UP000232113",
+      "fasta_sha256": "64cacd1f6d6c84591a290c56ce976416c30e4a11b0062d6bd3168b706b3c5f64",
+      "is_original_search_reference": false,
+      "complete_reference_background": true,
+      "reference_scope": "Corresponding complete strain/reference proteome; not falsely claimed identical to the unavailable original FASTA file",
+      "reference_source_file_sha256": "90559ead78af35b7e709842f02279966c4a0e894a47d466150492309337dcbcd",
+      "reference_fasta_path": "references/S09_UP000232113_audited_v2.faa"
+    },
+    {
+      "reference_id": "Pst_UP000002515_current_sequence_history_verified",
+      "organism": "Pseudomonas syringae",
+      "strain": "ATCC BAA-871 / DC3000",
+      "assembly_or_proteome_accession": "UP000002515",
+      "version": "current snapshot with per-sequence historical dates",
+      "source_url": "https://rest.uniprot.org/uniprotkb/stream?query=proteome%3AUP000002515&format=tsv&fields=accession%2Cgene_names%2Cgene_oln%2Corganism_name%2Corganism_id%2Csequence%2Csequence_version%2Cdate_sequence_modified",
+      "fasta_sha256": "0cb6ccc52387f472536550955fef231226034b21bd553fb5fbb8099f514bf7bd",
+      "is_original_search_reference": false,
+      "complete_reference_background": null,
+      "reference_scope": null,
+      "reference_source_file_sha256": "30da24fec66e2e0624367cf9e534a37ef35e51cd08898b4324786cc4612ab631",
+      "reference_fasta_path": "references/Pst_UP000002515_current_sequence_history_verified.faa"
+    },
+    {
+      "reference_id": "S10_UP000464068_UniParc_snapshot",
+      "organism": "Pectobacterium brasiliense",
+      "strain": "1692",
+      "assembly_or_proteome_accession": "UP000464068",
+      "version": "UniParc immutable sequences and historical accession.version aliases",
+      "source_url": "https://rest.uniprot.org/uniparc/stream?query=proteome%3AUP000464068&format=json",
+      "fasta_sha256": "016cc47a6b10c60368d56ca7ea951c2b8281f3e85cdbfcdb31c6e54746a8ff64",
+      "is_original_search_reference": false,
+      "complete_reference_background": null,
+      "reference_scope": null,
+      "reference_source_file_sha256": "087bfd888721bb88953bcc35b4933dfec6c650891bea584bb42aa21133d510a5",
+      "reference_fasta_path": "references/S10_UP000464068_UniParc_snapshot.faa"
+    }
+  ],
+  "sample_records": [
+    {
+      "sample_id": "S01_proteinGroups_9",
+      "study_id": "S01",
+      "sample_label_original": "Nsco_20170605_LFQ_MF_OMV_pellet_B1",
+      "fraction": "OMV",
+      "organism_paper": "Bacteroides thetaiotaomicron",
+      "strain_paper": "VPI-5482",
+      "organism_repository": "Bacteroides thetaiotaomicron",
+      "reference_proteome_id": "S01_UP000001414_audited_v2",
+      "reference_version": "2017-05-20 search date; exact identities checked",
+      "purification_note": "Original paper and processed archive; preparation association, lumen not proven",
+      "sample_map_evidence": "Original MaxQuant summary maps experiments 9–12 to OMV_pellet only; IM, OM and OMV_sup excluded"
+    },
+    {
+      "sample_id": "S01_proteinGroups_10",
+      "study_id": "S01",
+      "sample_label_original": "Nsco_20170605_LFQ_MF_OMV_pellet_B2",
+      "fraction": "OMV",
+      "organism_paper": "Bacteroides thetaiotaomicron",
+      "strain_paper": "VPI-5482",
+      "organism_repository": "Bacteroides thetaiotaomicron",
+      "reference_proteome_id": "S01_UP000001414_audited_v2",
+      "reference_version": "2017-05-20 search date; exact identities checked",
+      "purification_note": "Original paper and processed archive; preparation association, lumen not proven",
+      "sample_map_evidence": "Original MaxQuant summary maps experiments 9–12 to OMV_pellet only; IM, OM and OMV_sup excluded"
+    },
+    {
+      "sample_id": "S01_proteinGroups_11",
+      "study_id": "S01",
+      "sample_label_original": "Nsco_20170605_LFQ_MF_OMV_pellet_B3",
+      "fraction": "OMV",
+      "organism_paper": "Bacteroides thetaiotaomicron",
+      "strain_paper": "VPI-5482",
+      "organism_repository": "Bacteroides thetaiotaomicron",
+      "reference_proteome_id": "S01_UP000001414_audited_v2",
+      "reference_version": "2017-05-20 search date; exact identities checked",
+      "purification_note": "Original paper and processed archive; preparation association, lumen not proven",
+      "sample_map_evidence": "Original MaxQuant summary maps experiments 9–12 to OMV_pellet only; IM, OM and OMV_sup excluded"
+    },
+    {
+      "sample_id": "S01_proteinGroups_12",
+      "study_id": "S01",
+      "sample_label_original": "Nsco_20170605_LFQ_MF_OMV_pellet_B4",
+      "fraction": "OMV",
+      "organism_paper": "Bacteroides thetaiotaomicron",
+      "strain_paper": "VPI-5482",
+      "organism_repository": "Bacteroides thetaiotaomicron",
+      "reference_proteome_id": "S01_UP000001414_audited_v2",
+      "reference_version": "2017-05-20 search date; exact identities checked",
+      "purification_note": "Original paper and processed archive; preparation association, lumen not proven",
+      "sample_map_evidence": "Original MaxQuant summary maps experiments 9–12 to OMV_pellet only; IM, OM and OMV_sup excluded"
+    },
+    {
+      "sample_id": "S08_S08_http_Protein_groups_insolution_Cris",
+      "study_id": "S08",
+      "sample_label_original": "Cris",
+      "fraction": "OMV",
+      "organism_paper": "Xanthomonas citri pv. citri",
+      "strain_paper": "306",
+      "organism_repository": "Xanthomonas citri pv. citri",
+      "reference_proteome_id": "S08_UP000000576_audited_v2",
+      "reference_version": "2021-01-31 search date; exact identities checked",
+      "purification_note": "Original paper and processed archive; preparation association, lumen not proven",
+      "sample_map_evidence": "PXD025405 OMV preparations; in-solution and in-gel source tables; no invented replicate independence"
+    },
+    {
+      "sample_id": "S08_S08_http_Protein_groups_insolution_Cris1a",
+      "study_id": "S08",
+      "sample_label_original": "Cris1a",
+      "fraction": "OMV",
+      "organism_paper": "Xanthomonas citri pv. citri",
+      "strain_paper": "306",
+      "organism_repository": "Xanthomonas citri pv. citri",
+      "reference_proteome_id": "S08_UP000000576_audited_v2",
+      "reference_version": "2021-01-31 search date; exact identities checked",
+      "purification_note": "Original paper and processed archive; preparation association, lumen not proven",
+      "sample_map_evidence": "PXD025405 OMV preparations; in-solution and in-gel source tables; no invented replicate independence"
+    },
+    {
+      "sample_id": "S08_S08_http_Protein_groups_insolution_Cris2a",
+      "study_id": "S08",
+      "sample_label_original": "Cris2a",
+      "fraction": "OMV",
+      "organism_paper": "Xanthomonas citri pv. citri",
+      "strain_paper": "306",
+      "organism_repository": "Xanthomonas citri pv. citri",
+      "reference_proteome_id": "S08_UP000000576_audited_v2",
+      "reference_version": "2021-01-31 search date; exact identities checked",
+      "purification_note": "Original paper and processed archive; preparation association, lumen not proven",
+      "sample_map_evidence": "PXD025405 OMV preparations; in-solution and in-gel source tables; no invented replicate independence"
+    },
+    {
+      "sample_id": "S08_S08_http_Protein_groups_ingel_Cristiane",
+      "study_id": "S08",
+      "sample_label_original": "Cristiane",
+      "fraction": "OMV",
+      "organism_paper": "Xanthomonas citri pv. citri",
+      "strain_paper": "306",
+      "organism_repository": "Xanthomonas citri pv. citri",
+      "reference_proteome_id": "S08_UP000000576_audited_v2",
+      "reference_version": "2021-01-31 search date; exact identities checked",
+      "purification_note": "Original paper and processed archive; preparation association, lumen not proven",
+      "sample_map_evidence": "PXD025405 OMV preparations; in-solution and in-gel source tables; no invented replicate independence"
+    },
+    {
+      "sample_id": "S09_proteinGroups_AB1_OMV",
+      "study_id": "S09",
+      "sample_label_original": "AB1_OMV",
+      "fraction": "OMV",
+      "organism_paper": "Aeromonas salmonicida subsp. salmonicida",
+      "strain_paper": "JF2267",
+      "organism_repository": "Aeromonas salmonicida subsp. salmonicida",
+      "reference_proteome_id": "S09_UP000232113_audited_v2",
+      "reference_version": "2021-06-25 search date; exact identities checked",
+      "purification_note": "Original paper and processed archive; preparation association, lumen not proven",
+      "sample_map_evidence": "Only experiment suffix _OMV, excluding Cyt/Extra/IM/OM"
+    },
+    {
+      "sample_id": "S09_proteinGroups_AB2_OMV",
+      "study_id": "S09",
+      "sample_label_original": "AB2_OMV",
+      "fraction": "OMV",
+      "organism_paper": "Aeromonas salmonicida subsp. salmonicida",
+      "strain_paper": "JF2267",
+      "organism_repository": "Aeromonas salmonicida subsp. salmonicida",
+      "reference_proteome_id": "S09_UP000232113_audited_v2",
+      "reference_version": "2021-06-25 search date; exact identities checked",
+      "purification_note": "Original paper and processed archive; preparation association, lumen not proven",
+      "sample_map_evidence": "Only experiment suffix _OMV, excluding Cyt/Extra/IM/OM"
+    },
+    {
+      "sample_id": "S09_proteinGroups_AB3_OMV",
+      "study_id": "S09",
+      "sample_label_original": "AB3_OMV",
+      "fraction": "OMV",
+      "organism_paper": "Aeromonas salmonicida subsp. salmonicida",
+      "strain_paper": "JF2267",
+      "organism_repository": "Aeromonas salmonicida subsp. salmonicida",
+      "reference_proteome_id": "S09_UP000232113_audited_v2",
+      "reference_version": "2021-06-25 search date; exact identities checked",
+      "purification_note": "Original paper and processed archive; preparation association, lumen not proven",
+      "sample_map_evidence": "Only experiment suffix _OMV, excluding Cyt/Extra/IM/OM"
+    },
+    {
+      "sample_id": "S09_proteinGroups_AB4_OMV",
+      "study_id": "S09",
+      "sample_label_original": "AB4_OMV",
+      "fraction": "OMV",
+      "organism_paper": "Aeromonas salmonicida subsp. salmonicida",
+      "strain_paper": "JF2267",
+      "organism_repository": "Aeromonas salmonicida subsp. salmonicida",
+      "reference_proteome_id": "S09_UP000232113_audited_v2",
+      "reference_version": "2021-06-25 search date; exact identities checked",
+      "purification_note": "Original paper and processed archive; preparation association, lumen not proven",
+      "sample_map_evidence": "Only experiment suffix _OMV, excluding Cyt/Extra/IM/OM"
+    },
+    {
+      "sample_id": "S09_proteinGroups_Ctrl1_OMV",
+      "study_id": "S09",
+      "sample_label_original": "Ctrl1_OMV",
+      "fraction": "OMV",
+      "organism_paper": "Aeromonas salmonicida subsp. salmonicida",
+      "strain_paper": "JF2267",
+      "organism_repository": "Aeromonas salmonicida subsp. salmonicida",
+      "reference_proteome_id": "S09_UP000232113_audited_v2",
+      "reference_version": "2021-06-25 search date; exact identities checked",
+      "purification_note": "Original paper and processed archive; preparation association, lumen not proven",
+      "sample_map_evidence": "Only experiment suffix _OMV, excluding Cyt/Extra/IM/OM"
+    },
+    {
+      "sample_id": "S09_proteinGroups_Ctrl2_OMV",
+      "study_id": "S09",
+      "sample_label_original": "Ctrl2_OMV",
+      "fraction": "OMV",
+      "organism_paper": "Aeromonas salmonicida subsp. salmonicida",
+      "strain_paper": "JF2267",
+      "organism_repository": "Aeromonas salmonicida subsp. salmonicida",
+      "reference_proteome_id": "S09_UP000232113_audited_v2",
+      "reference_version": "2021-06-25 search date; exact identities checked",
+      "purification_note": "Original paper and processed archive; preparation association, lumen not proven",
+      "sample_map_evidence": "Only experiment suffix _OMV, excluding Cyt/Extra/IM/OM"
+    },
+    {
+      "sample_id": "S09_proteinGroups_Ctrl3_OMV",
+      "study_id": "S09",
+      "sample_label_original": "Ctrl3_OMV",
+      "fraction": "OMV",
+      "organism_paper": "Aeromonas salmonicida subsp. salmonicida",
+      "strain_paper": "JF2267",
+      "organism_repository": "Aeromonas salmonicida subsp. salmonicida",
+      "reference_proteome_id": "S09_UP000232113_audited_v2",
+      "reference_version": "2021-06-25 search date; exact identities checked",
+      "purification_note": "Original paper and processed archive; preparation association, lumen not proven",
+      "sample_map_evidence": "Only experiment suffix _OMV, excluding Cyt/Extra/IM/OM"
+    },
+    {
+      "sample_id": "S09_proteinGroups_Ctrl4_OMV",
+      "study_id": "S09",
+      "sample_label_original": "Ctrl4_OMV",
+      "fraction": "OMV",
+      "organism_paper": "Aeromonas salmonicida subsp. salmonicida",
+      "strain_paper": "JF2267",
+      "organism_repository": "Aeromonas salmonicida subsp. salmonicida",
+      "reference_proteome_id": "S09_UP000232113_audited_v2",
+      "reference_version": "2021-06-25 search date; exact identities checked",
+      "purification_note": "Original paper and processed archive; preparation association, lumen not proven",
+      "sample_map_evidence": "Only experiment suffix _OMV, excluding Cyt/Extra/IM/OM"
+    },
+    {
+      "sample_id": "S09_proteinGroups_Fe1_OMV",
+      "study_id": "S09",
+      "sample_label_original": "Fe1_OMV",
+      "fraction": "OMV",
+      "organism_paper": "Aeromonas salmonicida subsp. salmonicida",
+      "strain_paper": "JF2267",
+      "organism_repository": "Aeromonas salmonicida subsp. salmonicida",
+      "reference_proteome_id": "S09_UP000232113_audited_v2",
+      "reference_version": "2021-06-25 search date; exact identities checked",
+      "purification_note": "Original paper and processed archive; preparation association, lumen not proven",
+      "sample_map_evidence": "Only experiment suffix _OMV, excluding Cyt/Extra/IM/OM"
+    },
+    {
+      "sample_id": "S09_proteinGroups_Fe2_OMV",
+      "study_id": "S09",
+      "sample_label_original": "Fe2_OMV",
+      "fraction": "OMV",
+      "organism_paper": "Aeromonas salmonicida subsp. salmonicida",
+      "strain_paper": "JF2267",
+      "organism_repository": "Aeromonas salmonicida subsp. salmonicida",
+      "reference_proteome_id": "S09_UP000232113_audited_v2",
+      "reference_version": "2021-06-25 search date; exact identities checked",
+      "purification_note": "Original paper and processed archive; preparation association, lumen not proven",
+      "sample_map_evidence": "Only experiment suffix _OMV, excluding Cyt/Extra/IM/OM"
+    },
+    {
+      "sample_id": "S09_proteinGroups_Fe3_OMV",
+      "study_id": "S09",
+      "sample_label_original": "Fe3_OMV",
+      "fraction": "OMV",
+      "organism_paper": "Aeromonas salmonicida subsp. salmonicida",
+      "strain_paper": "JF2267",
+      "organism_repository": "Aeromonas salmonicida subsp. salmonicida",
+      "reference_proteome_id": "S09_UP000232113_audited_v2",
+      "reference_version": "2021-06-25 search date; exact identities checked",
+      "purification_note": "Original paper and processed archive; preparation association, lumen not proven",
+      "sample_map_evidence": "Only experiment suffix _OMV, excluding Cyt/Extra/IM/OM"
+    },
+    {
+      "sample_id": "S09_proteinGroups_Fe4_OMV",
+      "study_id": "S09",
+      "sample_label_original": "Fe4_OMV",
+      "fraction": "OMV",
+      "organism_paper": "Aeromonas salmonicida subsp. salmonicida",
+      "strain_paper": "JF2267",
+      "organism_repository": "Aeromonas salmonicida subsp. salmonicida",
+      "reference_proteome_id": "S09_UP000232113_audited_v2",
+      "reference_version": "2021-06-25 search date; exact identities checked",
+      "purification_note": "Original paper and processed archive; preparation association, lumen not proven",
+      "sample_map_evidence": "Only experiment suffix _OMV, excluding Cyt/Extra/IM/OM"
+    },
+    {
+      "sample_id": "S09_proteinGroups_Temp1_OMV",
+      "study_id": "S09",
+      "sample_label_original": "Temp1_OMV",
+      "fraction": "OMV",
+      "organism_paper": "Aeromonas salmonicida subsp. salmonicida",
+      "strain_paper": "JF2267",
+      "organism_repository": "Aeromonas salmonicida subsp. salmonicida",
+      "reference_proteome_id": "S09_UP000232113_audited_v2",
+      "reference_version": "2021-06-25 search date; exact identities checked",
+      "purification_note": "Original paper and processed archive; preparation association, lumen not proven",
+      "sample_map_evidence": "Only experiment suffix _OMV, excluding Cyt/Extra/IM/OM"
+    },
+    {
+      "sample_id": "S09_proteinGroups_Temp2_OMV",
+      "study_id": "S09",
+      "sample_label_original": "Temp2_OMV",
+      "fraction": "OMV",
+      "organism_paper": "Aeromonas salmonicida subsp. salmonicida",
+      "strain_paper": "JF2267",
+      "organism_repository": "Aeromonas salmonicida subsp. salmonicida",
+      "reference_proteome_id": "S09_UP000232113_audited_v2",
+      "reference_version": "2021-06-25 search date; exact identities checked",
+      "purification_note": "Original paper and processed archive; preparation association, lumen not proven",
+      "sample_map_evidence": "Only experiment suffix _OMV, excluding Cyt/Extra/IM/OM"
+    },
+    {
+      "sample_id": "S09_proteinGroups_Temp3_OMV",
+      "study_id": "S09",
+      "sample_label_original": "Temp3_OMV",
+      "fraction": "OMV",
+      "organism_paper": "Aeromonas salmonicida subsp. salmonicida",
+      "strain_paper": "JF2267",
+      "organism_repository": "Aeromonas salmonicida subsp. salmonicida",
+      "reference_proteome_id": "S09_UP000232113_audited_v2",
+      "reference_version": "2021-06-25 search date; exact identities checked",
+      "purification_note": "Original paper and processed archive; preparation association, lumen not proven",
+      "sample_map_evidence": "Only experiment suffix _OMV, excluding Cyt/Extra/IM/OM"
+    },
+    {
+      "sample_id": "S09_proteinGroups_Temp4_OMV",
+      "study_id": "S09",
+      "sample_label_original": "Temp4_OMV",
+      "fraction": "OMV",
+      "organism_paper": "Aeromonas salmonicida subsp. salmonicida",
+      "strain_paper": "JF2267",
+      "organism_repository": "Aeromonas salmonicida subsp. salmonicida",
+      "reference_proteome_id": "S09_UP000232113_audited_v2",
+      "reference_version": "2021-06-25 search date; exact identities checked",
+      "purification_note": "Original paper and processed archive; preparation association, lumen not proven",
+      "sample_map_evidence": "Only experiment suffix _OMV, excluding Cyt/Extra/IM/OM"
+    },
+    {
+      "sample_id": "S06_Pst_OMV_all",
+      "study_id": "S06",
+      "sample_label_original": "Pst complete/minimal OMV preparations; QC separately recorded",
+      "fraction": "OMV",
+      "organism_paper": "Pseudomonas syringae pv. tomato",
+      "strain_paper": "DC3000",
+      "organism_repository": "Pseudomonas syringae pv. tomato",
+      "reference_proteome_id": "Pst_UP000002515_current_sequence_history_verified",
+      "reference_version": "snapshot plus sequence modification dates",
+      "purification_note": "Author reports purified vesicles; possible mixed OMV/OIMV populations noted in paper",
+      "sample_map_evidence": "10.1128/aem.01686-22 methods; fixed author repository commit 13005d02af372717a1230047b054aa75e4f78dea"
+    },
+    {
+      "sample_id": "S10_Sheet1",
+      "study_id": "S10",
+      "sample_label_original": "Sheet1",
+      "fraction": "OMV",
+      "organism_paper": "Pectobacterium brasiliense",
+      "strain_paper": "1692",
+      "organism_repository": "Pectobacterium brasiliense",
+      "reference_proteome_id": "S10_UP000464068_UniParc_snapshot",
+      "reference_version": "archived target proteome; only exact stable accession versions accepted",
+      "purification_note": "Density-purified OMV preparations; source-specific protocols in article XML",
+      "sample_map_evidence": "S10 article and explicit OMV worksheet label; localization annotation fields excluded from all model inputs"
+    }
+  ],
+  "study_records": [
+    {
+      "study_id": "S01",
+      "study_group": "PXD011378",
+      "doi": "10.1128/mSphere.00559-18",
+      "publication_year": 2018,
+      "publication_status": "peer_reviewed",
+      "source_url": "https://doi.org/10.1128/mSphere.00559-18",
+      "repository_accession": "PXD011378",
+      "license": "This is an open-access article distributed under the terms of the  Creative Commons Attribution 4.0 International license .",
+      "audit_status": "SOURCE_CONFIRMED",
+      "source_role": "primary"
+    },
+    {
+      "study_id": "S06",
+      "study_group": "S06",
+      "doi": "10.1128/aem.01686-22",
+      "publication_year": 2023,
+      "publication_status": "peer_reviewed",
+      "source_url": "https://github.com/hamcmillan/2022_AEM_OMVproteomes",
+      "repository_accession": null,
+      "license": "UNRESOLVED",
+      "audit_status": "SOURCE_CONFIRMED",
+      "source_role": "primary"
+    },
+    {
+      "study_id": "S08",
+      "study_group": "PXD025405",
+      "doi": "10.1111/1758-2229.70101",
+      "publication_year": 2025,
+      "publication_status": "peer_reviewed",
+      "source_url": "https://doi.org/10.1111/1758-2229.70101",
+      "repository_accession": "PXD025405",
+      "license": "https://creativecommons.org/licenses/by/4.0/ This is an open access article under the terms of the  http://creativecommons.org/licenses/by/4.0/  License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited.",
+      "audit_status": "SOURCE_CONFIRMED",
+      "source_role": "primary"
+    },
+    {
+      "study_id": "S09",
+      "study_group": "PXD034641",
+      "doi": "10.3390/microorganisms10091735",
+      "publication_year": 2022,
+      "publication_status": "peer_reviewed",
+      "source_url": "https://doi.org/10.3390/microorganisms10091735",
+      "repository_accession": "PXD034641",
+      "license": "Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license ( https://creativecommons.org/licenses/by/4.0/ ).",
+      "audit_status": "SOURCE_CONFIRMED",
+      "source_role": "primary"
+    },
+    {
+      "study_id": "S10",
+      "study_group": "S10",
+      "doi": "10.3390/microorganisms9091918",
+      "publication_year": 2021,
+      "publication_status": "peer_reviewed",
+      "source_url": "https://doi.org/10.3390/microorganisms9091918",
+      "repository_accession": null,
+      "license": "https://creativecommons.org/licenses/by/4.0/ Licensee MDPI, Basel, Switzerland. This article is an open access article distributed under the terms and conditions of the Creative Commons Attribution (CC BY) license ( https://creativecommons.org/licenses/by/4.0/ ).",
+      "audit_status": "SOURCE_CONFIRMED",
+      "source_role": "primary"
+    }
+  ],
+  "source_input_verification": {
+    "status": "PASS",
+    "version": "0.2.0",
+    "checks": [
+      {
+        "check": "prior_pilot_immutable_payload",
+        "status": "PASS",
+        "files": 503
+      },
+      {
+        "check": "canonical_original_input_files",
+        "status": "PASS",
+        "files": 13
+      },
+      {
+        "check": "independent_S08_historical_FASTA_and_version_reparse",
+        "status": "PASS",
+        "records": 563
+      },
+      {
+        "check": "independent_S09_source_date_version_reparse",
+        "status": "PASS",
+        "records": 2045,
+        "excluded_decoy_identifiers": 1
+      }
+    ],
+    "files": [
+      {
+        "path": "data/staging/original_methods/S01/parameters.txt",
+        "sha256": "24290d6ec240a2198477ef0b6b9a7e0016dca4374b9eeea2a19c8b340e6a3b0f"
+      },
+      {
+        "path": "data/staging/original_methods/S01/summary.txt",
+        "sha256": "07f5672fac93379e743761bf87b031e60e1147ee00c3fd71b98fb627331e1155"
+      },
+      {
+        "path": "data/staging/original_methods/S09/parameters.txt",
+        "sha256": "7f6c0405a429e10bcb43e9645f9a76f80c90cc23244e47c64520598307b6f337"
+      },
+      {
+        "path": "data/staging/original_methods/S09/summary.txt",
+        "sha256": "8de68b8c1927ad99faf806ad8040a34598e1a88ef0edf31cf7616f1f8bf6e27f"
+      },
+      {
+        "path": "registry/S09_source_date_sequence_versions.json",
+        "sha256": "c8eb02b5d088579b027dc2de53adcb96e676d87cbe66f6b5984abd3939e276e4"
+      },
+      {
+        "path": "data/reference_proteomes/Btheta_UP000001414.tsv",
+        "sha256": "cd39987d4a59b7a6cbfa3bff4cadd05e79840805f17ed7e3af1802d98bf188eb"
+      },
+      {
+        "path": "data/staging/archive_members/S01/proteinGroups.txt",
+        "sha256": "3c81b658e3693c85dd8d4d0ca3d133bdbc1229a6d20cca08b2e8ffc302be9336"
+      },
+      {
+        "path": "registry/S08_historical_sequence_aliases.json",
+        "sha256": "d80fcac390c274736df8fd969ee85575dce94a189c2d1034259ea455ce4c3878"
+      },
+      {
+        "path": "data/reference_proteomes/S08_UP000000576.tsv",
+        "sha256": "71e1f89ca40d29f9dc26c4826802e77c6e197c5a099fab7800803e6c2fba6bbd"
+      },
+      {
+        "path": "data/staging/protocol_retries/S08_http_Protein_groups_insolution.txt",
+        "sha256": "0c554e106401a343712a0ca9cca9837dedbd28e7637775fa90d5d313117e36c4"
+      },
+      {
+        "path": "data/staging/protocol_retries/S08_http_Protein_groups_ingel.txt",
+        "sha256": "4589deebad215d6987721aafe6e407a902d5e78300360fbef2df133da2a27469"
+      },
+      {
+        "path": "data/reference_proteomes/S09_UP000232113_uniparc.json",
+        "sha256": "90559ead78af35b7e709842f02279966c4a0e894a47d466150492309337dcbcd"
+      },
+      {
+        "path": "data/staging/archive_members/S09/proteinGroups.txt",
+        "sha256": "6fa8307731e2691ece8ce77b747de742573cc023d38bbf860701c7de0562971d"
+      }
+    ],
+    "primary_evidence": "original processed table plus exact historical sequence identity",
+    "private_data_accessed": false,
+    "raw_MS_bytes_downloaded": 0,
+    "limitations": [
+      "Corresponding complete retrieved reference backgrounds are not claimed byte-identical to unavailable original search FASTA files",
+      "S03 unresolved original FASTA and S02 original high-confidence filtering excluded from primary P",
+      "v0.1 public development exposure preserved and disclosed"
+    ]
+  },
+  "private_data_present": false
+}

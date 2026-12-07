@@ -1,0 +1,2 @@
+Sequences derived from UniProt/UniParc public resources (CC BY 4.0). Full asset URLs, retrieval hashes and stable sequence versions are preserved in the project registry. No original source-table files or private data are included in this bundle.
+https://www.uniprot.org/help/license

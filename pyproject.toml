@@ -1,0 +1,34 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+[project]
+name = "omvseq"
+version = "0.2.0"
+license = {file = "LICENSE"}
+description = "Auditable public-data sequence-only bacterial OMV association ranking"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "pandas>=2.1", "pyarrow>=14", "scikit-learn>=1.4", "biopython>=1.84", "PyYAML>=6", "joblib>=1.3", "openpyxl>=3.1", "matplotlib>=3.8"]
+[project.optional-dependencies]
+plm = ["torch>=2.2", "transformers>=4.40", "safetensors", "huggingface-hub"]
+native-plm = ["torch==2.8.0+cpu", "fair-esm==2.0.0"]
+dev = ["pytest>=8", "build"]
+[project.scripts]
+omvseq = "omvseq.cli:main"
+[tool.hatch.build.targets.wheel]
+packages = ["src/omvseq"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+norecursedirs = ["tools", "data", "features", "runs", "release", "cache", "tmp", "state", "versions"]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[project.urls]
+Repository = "https://github.com/zhubosjtu/OMVSeq"
+Issues = "https://github.com/zhubosjtu/OMVSeq/issues"

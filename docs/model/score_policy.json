@@ -1,0 +1,12 @@
+{
+  "primary_q": 0.05,
+  "secondary_q": [
+    0.01,
+    0.1
+  ],
+  "semantics": "OMV-preparation association support ranking; not a calibrated biological probability",
+  "absolute_biological_threshold": null,
+  "tie_breaker": "ascending sequence_sha256",
+  "rank_denominator": "unique valid sequences in the current input",
+  "invalid_sequence_policy": "technical failure retained without assigning a low score"
+}

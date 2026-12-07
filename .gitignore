@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+cache/
+tmp/
+results/
+*.pt
+*.joblib
+*.parquet
+*.tar.gz
+external_private/
+自己的数据/
+.env

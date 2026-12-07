@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the fixed OMVSeq release used in your analysis."
+title: "OMVSeq: sequence-based prioritization of bacterial outer membrane vesicle proteins"
+type: software
+version: 0.2.0
+authors:
+  - name: "OMVSeq contributors"
+license: MIT
+repository-code: "https://github.com/zhubosjtu/OMVSeq"
+url: "https://github.com/zhubosjtu/OMVSeq"

@@ -1,0 +1,7 @@
+{
+  "model_version": "v0.2.0",
+  "bundle_freeze_sha256": "025ef26f26924bb42b2d5f3f10bef52d04a14f80bdeb9a03eb477e6cbea02167",
+  "core_archive": "OMVSeq-CPU-Research-0.2.0-Linux-x86_64-py311.tar.gz",
+  "core_archive_sha256": "8be3e248ba850405d13d92775c69c84a5943b9e7d1af1adb12b9bfc514647a4c",
+  "scoring_parameters_changed": false
+}

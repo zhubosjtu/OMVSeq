@@ -1,0 +1,13 @@
+{
+  "type": "native_fair_esm_2.0",
+  "pin": "encoder/pin.json",
+  "offline": true,
+  "feature_mode": "physchem_plus_native_ESM2_150M",
+  "weight_training": "frozen; eval; no gradients",
+  "persistent_representation": "FP16 global/N128/C128 only",
+  "pooling_accumulation": "FP32",
+  "inference_window_batch_size": 1,
+  "batch_policy": "Fixed single-window shape at inference; output independent of user sequence batching",
+  "cpu_fp32_exception": "Measured real 200-sequence feasibility; no working GPU",
+  "runtime_lock": "licenses/dependency_versions.txt"
+}

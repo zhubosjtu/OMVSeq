@@ -1,0 +1,77 @@
+{
+  "backend": "legacy-fair-esm-native",
+  "encoder_repository": "https://github.com/Biohub/esm-archive",
+  "encoder_revision": "weights-sha256:881c7176cf198ef8dec26a3c375d40eb58d0c33df95c22562ca6cc6d3f812c62;sdk-wheel-sha256:7dcb58828a401155d1457d071a03800bd1a50331ddf24ac79ad1dd0f2ea682a2",
+  "model_name": "esm2_t30_150M_UR50D",
+  "local_path": "tools/models",
+  "checkpoint_file": "esm2_t30_150M_UR50D.pt",
+  "regression_file": "esm2_t30_150M_UR50D-contact-regression.pt",
+  "files": {
+    "esm2_t30_150M_UR50D.pt": "881c7176cf198ef8dec26a3c375d40eb58d0c33df95c22562ca6cc6d3f812c62",
+    "esm2_t30_150M_UR50D-contact-regression.pt": "6a604b96722ed052eef8a094ad90b275ba2e987d406315dbed0bdc6b3c4238a7"
+  },
+  "alphabet": {
+    "<cls>": 0,
+    "<pad>": 1,
+    "<eos>": 2,
+    "<unk>": 3,
+    "L": 4,
+    "A": 5,
+    "G": 6,
+    "V": 7,
+    "S": 8,
+    "E": 9,
+    "R": 10,
+    "T": 11,
+    "I": 12,
+    "D": 13,
+    "P": 14,
+    "K": 15,
+    "Q": 16,
+    "N": 17,
+    "F": 18,
+    "Y": 19,
+    "M": 20,
+    "H": 21,
+    "W": 22,
+    "C": 23,
+    "X": 24,
+    "B": 25,
+    "U": 26,
+    "Z": 27,
+    "O": 28,
+    ".": 29,
+    "-": 30,
+    "<null_1>": 31,
+    "<mask>": 32
+  },
+  "tokenizer_revision": "native-FAIR-2.0.0-alphabet-sha256:cb2fbbe0a8bd52848feb028b306033a25f71b8514f378098ba515621a21e342e",
+  "layer": 30,
+  "representation_dimension": 640,
+  "software": {
+    "torch": "2.8.0+cpu",
+    "fair_esm": "2.0.0"
+  },
+  "software_lock": "locks/plm_cpu_requirements_resolved.txt",
+  "software_lock_sha256": "8fe06d964a13b29345ec0a3605b9a8589078ed4289a79959772f58ca5acf4dca",
+  "window_policy": {
+    "size": 1000,
+    "overlap": 128
+  },
+  "pooling_policy": {
+    "global": "residue mean with normalized window multiplicity",
+    "terminal_aa": 128
+  },
+  "token_mapping": {
+    "J": "X",
+    "U": "U",
+    "O": "O",
+    "B": "B",
+    "Z": "Z"
+  },
+  "inference_dtype": "float32 on CPU; reduced CPU precision not assumed supported",
+  "output_dtype": "float16",
+  "license_snapshot": "tools/models/licenses/fair_esm_2.0.0_LICENSE",
+  "sdk_source_pin": "locks/native_esm_source_artifacts.json",
+  "no_network_loading": true
+}
