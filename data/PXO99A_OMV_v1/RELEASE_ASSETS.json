@@ -1,0 +1,18 @@
+{
+  "DATASET_METADATA.json": {
+    "bytes": 3950,
+    "sha256": "ddb56fba1751e8953fb74f090b283f81463d89695829134595d73a9b0794c675"
+  },
+  "OMVSeq-PXO99A-OMV-Proteomics-1.0.0.zip": {
+    "bytes": 4385405,
+    "sha256": "f3f015910111b703c5e9c31b9359c28eb8a1bf723af63ab53cea725c200da0c1"
+  },
+  "PXO99A_OMV_identification_reports_original.zip": {
+    "bytes": 960420,
+    "sha256": "530eb16978766458d8a8195424e3d86b81dd0c15315376cb809ac39a25a3af98"
+  },
+  "SHA256SUMS": {
+    "bytes": 306,
+    "sha256": "0e8aa779908f9e0422476b2a7221bd7bcebb05c8e73bfaec7d7335727c473b47"
+  }
+}

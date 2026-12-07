@@ -1,0 +1,124 @@
+{
+  "title": "PXO99A OMV protein and peptide identification data",
+  "dataset_version": "1.0.0",
+  "release_tag": "pxo99a-omv-data-v1.0.0",
+  "release_url": "https://github.com/zhubosjtu/OMVSeq/releases/tag/pxo99a-omv-data-v1.0.0",
+  "organism": "Xanthomonas oryzae pv. oryzae",
+  "strain": "PXO99A",
+  "data_type": "Protein and peptide identification/quantification reports with frozen OMVSeq validation outputs",
+  "samples": [
+    {
+      "sample": "Pre",
+      "condition": "before type III secretion (T3S) induction",
+      "biological_samples": 1
+    },
+    {
+      "sample": "After",
+      "condition": "after T3S induction",
+      "biological_samples": 1
+    }
+  ],
+  "parental_whole_cell_or_outer_membrane_control": false,
+  "culture_medium_details": null,
+  "OMV_isolation_details": null,
+  "LC_MS_MS_instrument_and_acquisition_settings": null,
+  "search_engine_and_original_search_FASTA_version": null,
+  "instrument_raw_spectra_included": false,
+  "original_report_archive_name": "最新重新注释加新基因号RE763LQ_F1336.zip",
+  "original_report_archive_sha256": "530eb16978766458d8a8195424e3d86b81dd0c15315376cb809ac39a25a3af98",
+  "original_report_archive_bytes": 960420,
+  "original_members": {
+    "RE763LQ_F1336/MS_identified_information.txt": {
+      "bytes": 91208,
+      "sha256": "7365db8a3f3bafcbc68d78c35cd29a425ce10c02f300491aee37c951f09a2f4e"
+    },
+    "RE763LQ_F1336/MS_identified_information.xlsx": {
+      "bytes": 948429,
+      "sha256": "c27eba967c78177f678985b0c7a746fad7c76844a7a51a0acf969e811330035f"
+    }
+  },
+  "protein_identification_rows": 564,
+  "peptide_rows": 9577,
+  "validation_reference_unique_sequences": 4566,
+  "peptide_supported_OMV_positive_sequences": 361,
+  "condition_positive_sequences": {
+    "Pre": 289,
+    "After": 222
+  },
+  "reserved_family_panel": {
+    "N": 949,
+    "M": 93,
+    "top5_K": 48,
+    "top5_T": 34,
+    "EF5": 7.22804659498208
+  },
+  "validated_software_model": "v0.2.0/M1",
+  "model_retrained_for_publication": false,
+  "missing_value_policy": "Missing source intensities retained; 0 in observed_omv denotes unlabeled rather than demonstrated biological absence",
+  "reference_provenance": {
+    "UniProt_proteome": "UP000001740",
+    "UniProt_release": "2026_04",
+    "reference_retrieved_UTC": "2026-12-05",
+    "GenBank_assembly": "GCA_000019585.2",
+    "reference_role": "Independently retrieved validation references; not a verified copy of the original MS search FASTA"
+  },
+  "source_transformations": {
+    "workbook_TSV_exports": {
+      "Summary": {
+        "rows": 31,
+        "columns": [
+          "Unnamed: 0",
+          "Unnamed: 1",
+          "Unnamed: 3",
+          "Unnamed: 4",
+          "Unnamed: 5",
+          "Unnamed: 6",
+          "Unnamed: 7",
+          "Unnamed: 8"
+        ],
+        "all_empty_unnamed_columns_removed": [
+          "Unnamed: 2"
+        ]
+      },
+      "Protein_quant": {
+        "rows": 564,
+        "columns": [
+          "Protein accession",
+          "Protein description",
+          "Gene name",
+          "Coverage [%]",
+          "Peptides",
+          "PSMs",
+          "Unique Peptides",
+          "Razor + unique peptides",
+          "MW [kDa]",
+          "Intensity Pre",
+          "Intensity After",
+          "Pre",
+          "After",
+          "After/Pre Ratio"
+        ],
+        "all_empty_unnamed_columns_removed": []
+      },
+      "Peptide_quant": {
+        "rows": 9577,
+        "columns": [
+          "Sequence",
+          "Length",
+          "Protein accession",
+          "Protein description",
+          "Charge",
+          "m/z",
+          "Mass error [ppm]",
+          "PEP",
+          "Experiment",
+          "Intensity",
+          "Unique [yes/no]"
+        ],
+        "all_empty_unnamed_columns_removed": []
+      }
+    },
+    "parquet_TSV_exports": "Same rows and columns; floating-point values serialized with 17 significant digits",
+    "original_report_archive": "Copied byte-for-byte"
+  }
+}

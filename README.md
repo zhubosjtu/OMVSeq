@@ -78,6 +78,10 @@ Prediction requires the first two archives. The separate training-input archive 
 
 **Archived software:** [10.5281/zenodo.24930991](https://doi.org/10.5281/zenodo.24930991) preserves the v0.2.0 source, documentation, environment locks, public example and source tests. The binary CPU runtime, weights and full public training inputs are the canonical GitHub release assets. Tags `v0.2.0` and `v0.2.0-archive.1` identify the same frozen source commit; subsequent documentation updates on `main` retain the v0.2.0/M1 model.
 
+## PXO99A OMV proteomics data
+
+The experimental protein/peptide identification reports, sample metadata, frozen sequence mappings, labels and validation outputs are publicly available in the [PXO99A OMV data release v1.0.0](https://github.com/zhubosjtu/OMVSeq/releases/tag/pxo99a-omv-data-v1.0.0). See the [dataset README](data/PXO99A_OMV_v1/README.md) for files, verification and citation.
+
 ## Citation, support and license
 
 Cite the archived software version using [CITATION.cff](CITATION.cff). The associated manuscript is in preparation. For a reproducible problem report, open a [GitHub issue](https://github.com/zhubosjtu/OMVSeq/issues) with the software version, command, platform and error message; use the public example when possible.

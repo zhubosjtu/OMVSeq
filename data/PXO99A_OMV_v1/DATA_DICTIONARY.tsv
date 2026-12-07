@@ -1,0 +1,26 @@
+file	column	meaning
+processed/primary_panel.tsv	sequence_sha256	SHA256 of the normalized amino-acid sequence; joins FASTA headers and tables
+processed/primary_panel.tsv	length	Amino-acid sequence length
+processed/primary_panel.tsv	ambiguous_fraction	Fraction of ambiguous amino-acid residues
+processed/primary_panel.tsv	association_score	Mean frozen v0.2.0/M1 discriminative head score; higher values rank earlier
+processed/primary_panel.tsv	ensemble_sd	Standard deviation across ten frozen classifier heads
+processed/primary_panel.tsv	leave_Xanthomonas_out_score	Score from the already-frozen public model fitted without Xanthomonas data
+processed/primary_panel.tsv	leave_Xanthomonas_out_sd	Head-score standard deviation for the leave-Xanthomonas-out comparator
+processed/primary_panel.tsv	seen_in_supervised_training	Recorded exact-sequence training membership flag
+processed/primary_panel.tsv	known_public_evidence_flag	Recorded public OMV evidence flag
+processed/primary_panel.tsv	model_version	Frozen software/model version
+processed/primary_panel.tsv	status	Inference status
+processed/primary_panel.tsv	applicability_flag	Recorded model applicability status
+processed/primary_panel.tsv	homology_group	Target homology-family identifier
+processed/primary_panel.tsv	partition	Prelabel target-family development or holdout assignment
+processed/primary_panel.tsv	exact_supervised_overlap	Exact supervised-training sequence overlap
+processed/primary_panel.tsv	close80_supervised_homolog	Recorded training homolog at 80% identity under the audit criteria
+processed/primary_panel.tsv	near30_supervised_homolog	Recorded training homolog at 30% identity under the audit criteria
+processed/primary_panel.tsv	reference_id	Primary reference-panel identifier
+processed/primary_panel.tsv	observed_omv	1 qualifying pooled OMV detection; 0 unlabeled
+processed/primary_panel.tsv	observed_omv_literal	Pooled detection supported by literal peptide matches
+processed/primary_panel.tsv	observed_omv_reported	Inclusive reported-protein positive label
+processed/primary_panel.tsv	condition_Pre	Peptide-supported detection in the Pre sample
+processed/primary_panel.tsv	condition_Pre_reported	Inclusive reported-protein evidence in Pre
+processed/primary_panel.tsv	condition_After	Peptide-supported detection in the After sample
+processed/primary_panel.tsv	condition_After_reported	Inclusive reported-protein evidence in After

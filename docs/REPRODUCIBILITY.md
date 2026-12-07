@@ -21,7 +21,7 @@ The distribution has passed clean offline installation and prediction on Linux. 
 
 Use the public training-input asset together with `configs/`, `docs/model/`, pinned requirements and source tests. Preserve the source-study accessions, reference-sequence versions, label rules and split manifests. Homology-grouped and study-held-out results are development benchmarks; three source studies represent three genera, so study/genus holdout uses the same source panels. Public studies are PXD011378, PXD025405 and PXD034641; their detailed reconstruction and mapping provenance accompany the public inputs.
 
-The new PXO99A mass-spectrometry cohort is a separate experimental dataset. Raw private identifications are not included in this public source repository or the public training-input archive. Its eventual experimental-data accession belongs in the associated manuscript's Data availability statement.
+The PXO99A mass-spectrometry cohort is available as a separate [experimental data release v1.0.0](https://github.com/zhubosjtu/OMVSeq/releases/tag/pxo99a-omv-data-v1.0.0), including the supplied protein/peptide identification reports, sample metadata, frozen labels, scores and mapping outputs. Its [dataset README](../data/PXO99A_OMV_v1/README.md) explains the evidence and verification. The public training-input archive remains the original public-development dataset; the PXO99A cohort was not used to refit v0.2.0/M1.
 
 ## Model identity
 

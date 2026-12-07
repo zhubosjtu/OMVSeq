@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite this versioned dataset when using the PXO99A OMV reports."
+type: dataset
+title: "PXO99A OMV protein and peptide identification data"
+version: "1.0.0"
+date-released: 2026-12-07
+authors:
+  - name: "PXO99A OMV study team"
+url: "https://github.com/zhubosjtu/OMVSeq/releases/tag/pxo99a-omv-data-v1.0.0"
