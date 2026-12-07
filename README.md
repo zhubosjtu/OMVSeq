@@ -4,7 +4,7 @@ OMVSeq ranks proteins from Gram-negative bacterial proteomes for outer membrane 
 
 ## Version and downloads
 
-The model evaluated in the manuscript is **v0.2.0 / M1**. Download the CPU core and Screening Tools companion from the [v0.2.0 release](https://github.com/zhubosjtu/OMVSeq/releases/tag/v0.2.0). Source code and documentation are maintained in this repository. A persistent archive identifier will be added after the fixed release is deposited.
+The model evaluated in the manuscript is **v0.2.0 / M1**. Download the CPU core and Screening Tools companion from the [v0.2.0 release](https://github.com/zhubosjtu/OMVSeq/releases/tag/v0.2.0). Source code and documentation are maintained in this repository. The v0.2.0 source, documentation, public example and source tests are archived on Zenodo: **[10.5281/zenodo.24930991](https://doi.org/10.5281/zenodo.24930991)**. The archival tag `v0.2.0-archive.1` points to the same source commit as `v0.2.0`; the CPU runtime, weights and full public training inputs are distributed in the canonical GitHub release linked above.
 
 | Asset | Contents |
 |---|---|
