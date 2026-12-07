@@ -1,12 +1,31 @@
 # Reproducing OMVSeq
 
-The software/model version associated with the manuscript is v0.2.0/M1. Manuscript revision v0.4 describes the same frozen model.
+The evaluated software/model is **v0.2.0/M1**. Documentation updates on `main` do not change the frozen classifier or encoder.
 
-1. Use the versioned CPU core together with its matching Screening Tools companion for inference.
-2. Use the public FASTA example for an installation check; use a complete bacterial protein FASTA for a proteome ranking.
-3. Obtain the separate public training-input archive to reproduce public data preparation, model fitting and evaluation. Its provenance is distinct from the model weights.
-4. Preserve download checksums and model/FREEZE.json. Cite the archived software version used for an analysis.
+## Source, model and data
 
-Private PXO99A mass-spectrometry identifications are a separate experimental dataset. This source-repository candidate contains public software, public examples and public model documentation. Any later experimental-data deposition has its own repository accession and author release decision.
+- **Frozen source:** tags `v0.2.0` and `v0.2.0-archive.1`, commit `cb6194e25b1f4002e4d740abd83c6bf2e6478613`. The source under `src/omvseq/` matches the tested CPU distribution's Python wheel.
+- **Source archive:** [Zenodo DOI 10.5281/zenodo.24930991](https://doi.org/10.5281/zenodo.24930991), including documentation, environment locks, public FASTA and source tests.
+- **Executable model:** the CPU core and matching Screening Tools companion in the [canonical v0.2.0 GitHub release](https://github.com/zhubosjtu/OMVSeq/releases/tag/v0.2.0).
+- **Public development inputs:** the separate `OMVSeq-Public-Training-Inputs-0.2.0.tar.gz` asset, with source provenance and training/evaluation inputs.
 
-The CPU distribution has already been tested with offline installation and inference on the server. This handoff preserves that distribution byte-for-byte. The source snapshot here is extracted from its matching Python wheel; it is not a new classifier or re-trained release.
+The binary runtime, weights and complete public training inputs are GitHub release assets. They are distinct from the source-only Zenodo archive. `RELEASE_ASSETS.json` records asset sizes and hashes, and the release supplies `SHA256SUMS`.
+
+## Reproduce prediction
+
+Follow the [README](../README.md) to verify the two inference archives, install offline and run `examples/public_smoke.faa`. The public example is an installation check. For a new organism, supply the complete bacterial protein FASTA and preserve the input, `source_predictions.tsv`, adjacent metadata, `screening_summary.json` and output hashes. See [USAGE.md](USAGE.md) for all wrapper options.
+
+The distribution has passed clean offline installation and prediction on Linux. Packaged inference reproduced frozen reference scores. Identical input sequences share one ranking position; top fractions use the number of valid unique sequences and round up.
+
+## Reproduce public development
+
+Use the public training-input asset together with `configs/`, `docs/model/`, pinned requirements and source tests. Preserve the source-study accessions, reference-sequence versions, label rules and split manifests. Homology-grouped and study-held-out results are development benchmarks; three source studies represent three genera, so study/genus holdout uses the same source panels. Public studies are PXD011378, PXD025405 and PXD034641; their detailed reconstruction and mapping provenance accompany the public inputs.
+
+The new PXO99A mass-spectrometry cohort is a separate experimental dataset. Raw private identifications are not included in this public source repository or the public training-input archive. Its eventual experimental-data accession belongs in the associated manuscript's Data availability statement.
+
+## Model identity
+
+- Model freeze SHA256: `025ef26f26924bb42b2d5f3f10bef52d04a14f80bdeb9a03eb477e6cbea02167`
+- Classifier SHA256: `7d3ad6a83053d1635aa5ef52d42e8b8a9e7b55cf22968613da174c109c199390`
+
+Cite the archived version used for analysis via `CITATION.cff`. Manuscript edits and expanded documentation retain this same model.

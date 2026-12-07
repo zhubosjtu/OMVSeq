@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="648pt" height="151.2pt" viewBox="0 0 648 151.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-07T12:48:50.319598</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 151.2
+L 648 151.2
+L 648 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 6.48 121.716
+L 158.76 121.716
+Q 161.352 121.716 161.352 118.692
+L 161.352 50.652
+Q 161.352 47.628 158.76 47.628
+L 6.48 47.628
+Q 3.888 47.628 3.888 50.652
+L 3.888 118.692
+Q 3.888 121.716 6.48 121.716
+z
+" clip-path="url(#paf39664cb9)" style="fill: #e7f0f6; stroke: #22679a; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 217.08 121.716
+L 405 121.716
+Q 407.592 121.716 407.592 118.692
+L 407.592 50.652
+Q 407.592 47.628 405 47.628
+L 217.08 47.628
+Q 214.488 47.628 214.488 50.652
+L 214.488 118.692
+Q 214.488 121.716 217.08 121.716
+z
+" clip-path="url(#paf39664cb9)" style="fill: #e7f0f6; stroke: #22679a; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 463.32 121.716
+L 638.28 121.716
+Q 640.872 121.716 640.872 118.692
+L 640.872 50.652
+Q 640.872 47.628 638.28 47.628
+L 463.32 47.628
+Q 460.728 47.628 460.728 50.652
+L 460.728 118.692
+Q 460.728 121.716 463.32 121.716
+z
+" clip-path="url(#paf39664cb9)" style="fill: #e7f0f6; stroke: #22679a; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(18.569922 80.928348)">Bacterial protein FASTA</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(20.84125 94.131355)">Amino acid sequences</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(249.927266 80.928348)">Frozen ESM-2 encoder</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(257.664219 94.131355)">+ ten PU classifiers</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(501.872344 80.928777)">Proteome ranking</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'" transform="translate(502.710234 94.130926)">Top 5% / top 10%</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 164.002258 84.672
+Q 186.301428 84.672 206.923546 84.672
+" style="fill: none; stroke: #263746; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 202.523546 82.472
+L 206.923546 84.672
+L 202.523546 86.872
+z
+" style="fill: #263746; stroke: #263746; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 410.242258 84.672
+Q 432.541428 84.672 453.163546 84.672
+" style="fill: none; stroke: #263746; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 448.763546 82.472
+L 453.163546 84.672
+L 448.763546 86.872
+z
+" style="fill: #263746; stroke: #263746; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #22679a" x="311.04" y="22.68" transform="rotate(-0 311.04 22.68)">Trained on public bacterial OMV evidence</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #555555" x="311.04" y="147.42" transform="rotate(-0 311.04 147.42)">CPU inference • Protein sequences only • Positive–unlabeled (PU) learning</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="paf39664cb9">
+   <rect x="0" y="0" width="648" height="151.2"/>
+  </clipPath>
+ </defs>
+</svg>
