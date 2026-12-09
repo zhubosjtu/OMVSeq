@@ -1,12 +1,47 @@
 cff-version: 1.2.0
-message: "Please cite the fixed OMVSeq version used in your analysis."
-title: "OMVSeq: sequence-based prioritization of bacterial outer membrane vesicle proteins"
+message: Please cite the fixed OMVSeq version used in your analysis.
+title: 'OMVSeq: sequence-based prioritization of bacterial outer membrane vesicle
+  proteins'
 type: software
 version: 0.4.0
 authors:
-  - name: "OMVSeq contributors"
+- name: Weixue Liao
+  affiliation: Shanghai Yangtze River Delta Eco-Environmental Change and Management
+    Observation and Research Station, Shanghai Collaborative Innovation Center of
+    Agri-Seeds, School of Agriculture and Biology, Shanghai Jiao Tong University,
+    Shanghai 200240, China
+- name: Peihong Wang
+  affiliation: Shanghai Yangtze River Delta Eco-Environmental Change and Management
+    Observation and Research Station, Shanghai Collaborative Innovation Center of
+    Agri-Seeds, School of Agriculture and Biology, Shanghai Jiao Tong University,
+    Shanghai 200240, China
+- name: Geoffrey Onaga
+  affiliation: Africa Rice Center (AfricaRice), Mbe Research Station, Bouake, Côte
+    d’Ivoire
+- name: Jordan Andaku
+  affiliation: Africa Rice Center (AfricaRice), Mbe Research Station, Bouake, Côte
+    d’Ivoire
+- name: Wonni Issa
+  affiliation: Institute of the Environment and Agricultural Research (INERA), Bobo-Dioulasso,
+    Burkina Faso
+- name: Zhengyin Xu
+  affiliation: Shanghai Yangtze River Delta Eco-Environmental Change and Management
+    Observation and Research Station, Shanghai Collaborative Innovation Center of
+    Agri-Seeds, School of Agriculture and Biology, Shanghai Jiao Tong University,
+    Shanghai 200240, China
+- name: Gongyou Chen
+  affiliation: Shanghai Yangtze River Delta Eco-Environmental Change and Management
+    Observation and Research Station, Shanghai Collaborative Innovation Center of
+    Agri-Seeds, School of Agriculture and Biology, Shanghai Jiao Tong University,
+    Shanghai 200240, China
+- name: Bo Zhu
+  affiliation: Shanghai Yangtze River Delta Eco-Environmental Change and Management
+    Observation and Research Station, Shanghai Collaborative Innovation Center of
+    Agri-Seeds, School of Agriculture and Biology, Shanghai Jiao Tong University,
+    Shanghai 200240, China; Shanghai Jiao Tong University Sichuan Research Institute,
+    Chengdu 610213, China
 license: MIT
-repository-code: "https://github.com/zhubosjtu/OMVSeq"
-url: "https://github.com/zhubosjtu/OMVSeq/releases/tag/v0.4.0"
-doi: "10.5281/zenodo.24930990"
+repository-code: https://github.com/zhubosjtu/OMVSeq
+url: https://github.com/zhubosjtu/OMVSeq/releases/tag/v0.4.0
+doi: 10.5281/zenodo.24930990
 date-released: 2026-12-09

@@ -1,15 +1,44 @@
 {
   "title": "OMVSeq: sequence-based prioritization of bacterial outer membrane vesicle proteins",
   "upload_type": "software",
-  "description": "OMVSeq v0.4.0 ranks bacterial proteins for OMV proteomic support. The public24 model uses 24 curated public studies, 19 genera and 15,441 observed positives. Model selection used public genus/homology-blocked development; PXO99A labels were assessed after freezing. This Zenodo record archives source,documentation,public study provenance and evaluation definitions. The frozen CPU inference bundle,public training feature package and PXO99A validation package are release assets at https://github.com/zhubosjtu/OMVSeq/releases/tag/v0.4.0 . Earlier software and data releases remain available.",
+  "description": "<p>Fixed source archive for OMVSeq v0.4.0 with author metadata supplied for the accompanying manuscript. Runtime code and frozen model are unchanged from the canonical v0.4.0 release.</p><p>The public24 model was trained on24 curated public studies across19 genera. Offline model,public training features and separate PXO99A validation packages,with SHA256 checksums,are available at https://github.com/zhubosjtu/OMVSeq/releases/tag/v0.4.0 . This Zenodo record archives source,documentation and public provenance.</p>",
   "creators": [
     {
-      "name": "OMVSeq contributors"
+      "name": "Weixue Liao",
+      "affiliation": "Shanghai Yangtze River Delta Eco-Environmental Change and Management Observation and Research Station, Shanghai Collaborative Innovation Center of Agri-Seeds, School of Agriculture and Biology, Shanghai Jiao Tong University, Shanghai 200240, China"
+    },
+    {
+      "name": "Peihong Wang",
+      "affiliation": "Shanghai Yangtze River Delta Eco-Environmental Change and Management Observation and Research Station, Shanghai Collaborative Innovation Center of Agri-Seeds, School of Agriculture and Biology, Shanghai Jiao Tong University, Shanghai 200240, China"
+    },
+    {
+      "name": "Geoffrey Onaga",
+      "affiliation": "Africa Rice Center (AfricaRice), Mbe Research Station, Bouake, Côte d’Ivoire"
+    },
+    {
+      "name": "Jordan Andaku",
+      "affiliation": "Africa Rice Center (AfricaRice), Mbe Research Station, Bouake, Côte d’Ivoire"
+    },
+    {
+      "name": "Wonni Issa",
+      "affiliation": "Institute of the Environment and Agricultural Research (INERA), Bobo-Dioulasso, Burkina Faso"
+    },
+    {
+      "name": "Zhengyin Xu",
+      "affiliation": "Shanghai Yangtze River Delta Eco-Environmental Change and Management Observation and Research Station, Shanghai Collaborative Innovation Center of Agri-Seeds, School of Agriculture and Biology, Shanghai Jiao Tong University, Shanghai 200240, China"
+    },
+    {
+      "name": "Gongyou Chen",
+      "affiliation": "Shanghai Yangtze River Delta Eco-Environmental Change and Management Observation and Research Station, Shanghai Collaborative Innovation Center of Agri-Seeds, School of Agriculture and Biology, Shanghai Jiao Tong University, Shanghai 200240, China"
+    },
+    {
+      "name": "Bo Zhu",
+      "affiliation": "Shanghai Yangtze River Delta Eco-Environmental Change and Management Observation and Research Station, Shanghai Collaborative Innovation Center of Agri-Seeds, School of Agriculture and Biology, Shanghai Jiao Tong University, Shanghai 200240, China; Shanghai Jiao Tong University Sichuan Research Institute, Chengdu 610213, China"
     }
   ],
   "license": "mit-license",
   "access_right": "open",
-  "version": "0.4.0",
+  "version": "0.4.0-archive.1",
   "publication_date": "2026-12-09",
   "keywords": [
     "outer membrane vesicles",
@@ -19,7 +48,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "https://github.com/zhubosjtu/OMVSeq/tree/v0.4.0",
+      "identifier": "https://github.com/zhubosjtu/OMVSeq/tree/v0.4.0-archive.1",
       "relation": "isSupplementTo",
       "scheme": "url",
       "resource_type": "software"
