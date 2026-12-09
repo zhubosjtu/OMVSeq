@@ -1,6 +1,6 @@
 # OMVSeq
 
-[![Model](https://img.shields.io/badge/model-v0.4.0-blue)](https://github.com/zhubosjtu/OMVSeq/releases/tag/v0.4.0) [![License: MIT](https://img.shields.io/badge/source-MIT-green)](LICENSE)
+[![Model](https://img.shields.io/badge/model-v0.4.0-blue)](https://github.com/zhubosjtu/OMVSeq/releases/tag/v0.4.0) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24997720.svg)](https://doi.org/10.5281/zenodo.24997720) [![License: MIT](https://img.shields.io/badge/source-MIT-green)](LICENSE)
 
 **Rank proteins from a Gram-negative bacterial proteome for outer membrane vesicle (OMV) experiments.** Supply a protein FASTA to obtain a complete ranking and top-5%/top-10% candidate lists. OMVSeq uses frozen ESM-2 representations and ten positive–unlabelled logistic classifiers.
 
@@ -69,4 +69,4 @@ Source installation also provides the `omvseq-public24` command. Use the pinned 
 
 ## Citation and license
 
-Cite the fixed software release used in an analysis; see [CITATION.cff](CITATION.cff). The source archive is maintained through Zenodo, and release assets contain the larger model, public training and validation packages. Source code uses the [MIT license](LICENSE); third-party components, pretrained weights and public data retain their upstream licenses and attribution. See `third_party_licenses/` and the model bundle notices.
+Cite the fixed software release used in an analysis; see [CITATION.cff](CITATION.cff). The fixed [v0.4.0 source archive](https://doi.org/10.5281/zenodo.24997720) is maintained through Zenodo, and release assets contain the larger model, public training and validation packages. Source code uses the [MIT license](LICENSE); third-party components, pretrained weights and public data retain their upstream licenses and attribution. See `third_party_licenses/` and the model bundle notices.
