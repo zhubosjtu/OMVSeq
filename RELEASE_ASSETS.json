@@ -1,20 +1,22 @@
 [
   {
-    "filename": "OMVSeq-CPU-Research-0.2.0-Linux-x86_64-py311.tar.gz",
-    "bytes": 785909690,
-    "sha256": "8be3e248ba850405d13d92775c69c84a5943b9e7d1af1adb12b9bfc514647a4c",
-    "role": "offline CPU runtime, weights and model"
+    "filename": "OMVSeq-v0.4.0-public24.tar.gz",
+    "sha256": "049da9fbf02e1cbca8e54c6f719e5946c87d41177592307fdeb3eb4c990f1a3f",
+    "bytes": 708469782
   },
   {
-    "filename": "OMVSeq-Screening-Tools-0.2.0.tar.gz",
-    "bytes": 5586,
-    "sha256": "210d2264105f8df9ccef00e02f5b3c19819c6550133f5e79df42ea5ebead2636",
-    "role": "FASTA screening companion"
+    "filename": "OMVSeq-public24-training-v1.tar.gz",
+    "sha256": "fe472c5c9e05322fb562be264d3fe54d4b5bc47fdb5e1843652e3d8b2653a672",
+    "bytes": 557697528
   },
   {
-    "filename": "OMVSeq-Public-Training-Inputs-0.2.0.tar.gz",
-    "bytes": 325986017,
-    "sha256": "c5a4850c36b4c8d7bed47f48314f52b607bd67260334a98fc830ceef3424959f",
-    "role": "public reproducibility data"
+    "filename": "OMVSeq-PXO99A-Validation-0.4.0.zip",
+    "sha256": "6b403eb495a0d65e971aa29eb9b531c31555fa393e51d34510baf6ed6917d599",
+    "bytes": 8316669
+  },
+  {
+    "filename": "omvseq-0.4.0-py3-none-any.whl",
+    "sha256": "6a5b7f3980f0f1a7a3038e3b56b7010e316fdaa31cbfb9ecf2834484f124e3b4",
+    "bytes": 117675
   }
 ]

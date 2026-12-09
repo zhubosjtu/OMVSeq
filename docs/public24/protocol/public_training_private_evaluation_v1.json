@@ -1,0 +1,83 @@
+{
+  "version": "public24_private_PXO99A_v1",
+  "date": "2026-12-09",
+  "authorization": "User explicitly requests currently usable public data for training and own PXO99A data for final assessment. Student experimental methods supplied.",
+  "public_source_policy": "Include every currently curated usable public study:12 A-evidence studies including previously reserved public Shigella and12 B-only studies. A12 clean ablation;AB24 main training includes lower-confidence positives with confidence weights. Four non-OMV/error-control quarantines remain excluded with explicit reasons. Newly retrieved but uncurated metadata candidates retain an acquisition/curation queue.",
+  "private_data_training": false,
+  "prior_private_assessment": "PXO99A outcomes were examined for earlier versions. This is a newly frozen public-only selection and external reassessment;never retrospectively called a pristine blind validation.",
+  "study_role_change": "Public Shigella S24 moves from reserved public external evaluation to public training;it is no longer called an independent external test of this expanded model.",
+  "labels": {
+    "A": 1.0,
+    "B_weight_candidates": [
+      0.25,
+      0.5,
+      1.0
+    ],
+    "U": "Unlabelled reference proteins,not biological negatives",
+    "B_without_full_background": "Positive-only training;never fabricate genome negatives"
+  },
+  "learner": {
+    "encoder": "Frozen esm2_t30_150M_UR50D;existing pinned global640 features",
+    "head": "Confidence-aware source/homology-balanced bagged PU linear logistic",
+    "C": 0.01,
+    "bags": 10,
+    "ratio": 5,
+    "seeds": [
+      17,
+      42,
+      2026
+    ]
+  },
+  "public_development": {
+    "split": "Leave-one-genus-out using A12 full reference test panels;exclude training sequences in any heldout homology30%-identity/bidirectional80%-coverage component. B evidence from heldout genus excluded.",
+    "candidates": [
+      "AB_B025",
+      "AB_B050",
+      "AB_B100",
+      "AB_FUSION050"
+    ],
+    "selection": "Highest genus-macro AP;tie-break EFtop5%;thenB050,FUSION050,B025,B100. All candidate models train on24 studies.",
+    "minimum_test_A": 30,
+    "minimum_test_positive_homology_groups": 10,
+    "reporting": "Development CV for weight selection,not an unbiased independent estimate of selected-model performance"
+  },
+  "private_evaluation": {
+    "primary_reference": "GCF_000019585.2 full RefSeq protein FASTA;exact AA dedup;author document defines this primary background",
+    "reference_sensitivity": "Previously frozen UniProt background",
+    "panels": [
+      "union",
+      "pre_PSB",
+      "after_XOM3"
+    ],
+    "top_fractions": [
+      0.05,
+      0.1
+    ],
+    "primary_endpoint": "Union top5% experimentally supported hit rate and fold enrichment",
+    "secondary": [
+      "top10%",
+      "recall",
+      "AP",
+      "ROC_AUC_as_positive_vs_unlabelled"
+    ],
+    "comparators": [
+      "released3_M1",
+      "expanded9_M1",
+      "OMV7_M1",
+      "A12clean_M1",
+      "AB24physicochemical",
+      "random_ranking",
+      "sequence_homology_if_full_reference_search_available",
+      "AB24_global_same_confidence_weight_if_fusion_selected"
+    ],
+    "model_choice_from_private": false,
+    "additional_transfer_sensitivity": "Public-selected model refit excluding Xanthomonas public sources;model choice andparameters unchanged",
+    "statistics": "Hypergeometric vsrandomranking;paired homology-family bootstrap for model differences;Holm across prespecified comparisons;no biological treatment-difference pvalues from one sample permedium",
+    "label_sensitivity": "Author-supported>=1uniquepeptide minimum6aa withreportedFDR criteria, alongside primary two-direct-peptide set"
+  },
+  "storage_limit_decimal_bytes": 3000000000000,
+  "task_storage_allowance_bytes": 100000000000,
+  "publish_scope": "First create auditable training/model/evaluation bundles on server;old releases preserved",
+  "protocol_amendment_before_any_public_CV_or_new_private_predictions": "Add one prespecified fusion candidate using486physicochemical+640globalESM features atBweight0.5. No CV outcomes or new private prediction outcomes inspected.",
+  "initial_protocol_sha256": "0a17b7bf94d9c34bf8fce53ac8e3556d05f07b083ef105057b4e6094c7fe8f72"
+}

@@ -1,13 +1,14 @@
 # Changelog
 
+## v0.4.0 (2026-12-09)
+
+- Train on all 24 currently curated usable public studies across 19 genera, with 15,441 observed positive sequences.
+- Select evidence weight and feature mode using public genus/homology-blocked development.
+- Freeze the global ESM-2 PU classifier before the new PXO99A assessment.
+- Export whole-proteome rankings,top5%/top10% candidates and quality/training-overlap flags.
+- Distribute separate public training and PXO99A validation packages;include portable retraining and assessment entry points.
+- Verify offline installation and prediction;public retraining reproduces the released classifier byte-for-byte.
+
 ## v0.2.0
 
-- Frozen ESM-2 150M global representations with ten positive–unlabeled logistic heads.
-- Protein FASTA screening with complete rankings and top-5%/top-10% candidate exports.
-- Offline Linux x86_64 CPU distribution, pinned dependencies and public example input.
-- Public training inputs, sequence provenance and source/family-aware evaluation records.
-- MIT license for OMVSeq source, with upstream license notices retained for third-party components.
-
-## Permanent source archive (2026-12-07)
-
-The unchanged v0.2.0 source and public example were archived at https://doi.org/10.5281/zenodo.24930991 using tag `v0.2.0-archive.1` on the original release commit. Binary runtime, weights and public training inputs remain in the v0.2.0 GitHub Release.
+Earlier three-study model and offline CPU distribution, retained at the original release tag.

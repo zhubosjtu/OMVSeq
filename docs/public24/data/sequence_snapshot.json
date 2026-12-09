@@ -1,0 +1,328 @@
+{
+  "status": "PUBLIC24_TRAINING_CORPUS_BUILT",
+  "studies": 24,
+  "A_reference_studies": 12,
+  "B_only_studies": 12,
+  "positive_genera": 19,
+  "A_positive_genera": 11,
+  "unique_sequences": 82025,
+  "source_observations": 92251,
+  "A_positive_unique": 11129,
+  "AB_positive_unique": 15441,
+  "B_additional_unique": 4312,
+  "P_U_unlabelled_unique": 66584,
+  "A_studies": [
+    "S01",
+    "S02",
+    "S04",
+    "S07",
+    "S08",
+    "S09",
+    "S13",
+    "S16",
+    "S23",
+    "S24",
+    "S26",
+    "S27"
+  ],
+  "public24_studies": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S18",
+    "S21",
+    "S22",
+    "S23",
+    "S24",
+    "S25",
+    "S26",
+    "S27",
+    "S28"
+  ],
+  "per_source": [
+    {
+      "study_id": "S01",
+      "reference_rows": 4782,
+      "A": 695,
+      "AB": 1112,
+      "genera": "Bacteroides",
+      "doi": "10.1128/mSphere.00559-18",
+      "scope": "A12_STRICT_AND_AB24_EXPANDED",
+      "model_training_source": true
+    },
+    {
+      "study_id": "S02",
+      "reference_rows": 5562,
+      "A": 1633,
+      "AB": 1686,
+      "genera": "Pseudomonas",
+      "doi": "10.1021/acs.jproteome.5b00262",
+      "scope": "A12_STRICT_AND_AB24_EXPANDED",
+      "model_training_source": true
+    },
+    {
+      "study_id": "S03",
+      "reference_rows": 1864,
+      "A": 0,
+      "AB": 172,
+      "genera": "Porphyromonas",
+      "doi": "10.1021/acs.jproteome.8b00153",
+      "scope": "AB24_EXPANDED",
+      "model_training_source": true
+    },
+    {
+      "study_id": "S04",
+      "reference_rows": 4366,
+      "A": 1711,
+      "AB": 1711,
+      "genera": "Escherichia",
+      "doi": "10.3389/fmicb.2024.1361270",
+      "scope": "A12_STRICT_AND_AB24_EXPANDED",
+      "model_training_source": true
+    },
+    {
+      "study_id": "S05",
+      "reference_rows": 9237,
+      "A": 0,
+      "AB": 153,
+      "genera": "Escherichia",
+      "doi": "10.1080/20013078.2019.1632099",
+      "scope": "AB24_EXPANDED",
+      "model_training_source": true
+    },
+    {
+      "study_id": "S06",
+      "reference_rows": 5431,
+      "A": 0,
+      "AB": 2356,
+      "genera": "Pseudomonas",
+      "doi": "10.1128/aem.01686-22",
+      "scope": "AB24_EXPANDED",
+      "model_training_source": true
+    },
+    {
+      "study_id": "S07",
+      "reference_rows": 4782,
+      "A": 2789,
+      "AB": 2789,
+      "genera": "Bacteroides",
+      "doi": "10.1002/jev2.12406",
+      "scope": "A12_STRICT_AND_AB24_EXPANDED",
+      "model_training_source": true
+    },
+    {
+      "study_id": "S08",
+      "reference_rows": 4354,
+      "A": 559,
+      "AB": 560,
+      "genera": "Xanthomonas",
+      "doi": "10.1111/1758-2229.70101",
+      "scope": "A12_STRICT_AND_AB24_EXPANDED",
+      "model_training_source": true
+    },
+    {
+      "study_id": "S09",
+      "reference_rows": 4182,
+      "A": 2023,
+      "AB": 2027,
+      "genera": "Aeromonas",
+      "doi": "10.3390/microorganisms10091735",
+      "scope": "A12_STRICT_AND_AB24_EXPANDED",
+      "model_training_source": true
+    },
+    {
+      "study_id": "S10",
+      "reference_rows": 4135,
+      "A": 0,
+      "AB": 54,
+      "genera": "Pectobacterium",
+      "doi": "10.3390/microorganisms9091918",
+      "scope": "AB24_EXPANDED",
+      "model_training_source": true
+    },
+    {
+      "study_id": "S12",
+      "reference_rows": 2003,
+      "A": 0,
+      "AB": 155,
+      "genera": "Neisseria",
+      "doi": "10.1128/jb.00625-13",
+      "scope": "AB24_EXPANDED",
+      "model_training_source": true
+    },
+    {
+      "study_id": "S13",
+      "reference_rows": 2106,
+      "A": 188,
+      "AB": 188,
+      "genera": "Neisseria",
+      "doi": "10.1074/mcp.m113.029538",
+      "scope": "A12_STRICT_AND_AB24_EXPANDED",
+      "model_training_source": true
+    },
+    {
+      "study_id": "S14",
+      "reference_rows": 3714,
+      "A": 0,
+      "AB": 347,
+      "genera": "Acinetobacter",
+      "doi": "10.1186/s12014-018-9204-2",
+      "scope": "AB24_EXPANDED",
+      "model_training_source": true
+    },
+    {
+      "study_id": "S15",
+      "reference_rows": 5369,
+      "A": 0,
+      "AB": 220,
+      "genera": "Salmonella",
+      "doi": "10.1128/iai.01416-13",
+      "scope": "AB24_EXPANDED",
+      "model_training_source": true
+    },
+    {
+      "study_id": "S16",
+      "reference_rows": 2160,
+      "A": 484,
+      "AB": 484,
+      "genera": "Aggregatibacter",
+      "doi": "10.1371/journal.pone.0138591",
+      "scope": "A12_STRICT_AND_AB24_EXPANDED",
+      "model_training_source": true
+    },
+    {
+      "study_id": "S18",
+      "reference_rows": 1623,
+      "A": 0,
+      "AB": 133,
+      "genera": "Campylobacter",
+      "doi": "10.1016/j.jprot.2013.12.014",
+      "scope": "AB24_EXPANDED",
+      "model_training_source": true
+    },
+    {
+      "study_id": "S21",
+      "reference_rows": 1748,
+      "A": 0,
+      "AB": 196,
+      "genera": "Campylobacter",
+      "doi": "10.1038/s41598-018-35409-0",
+      "scope": "AB24_EXPANDED",
+      "model_training_source": true
+    },
+    {
+      "study_id": "S22",
+      "reference_rows": 3821,
+      "A": 0,
+      "AB": 269,
+      "genera": "Yersinia",
+      "doi": "10.1371/journal.pone.0107002",
+      "scope": "AB24_EXPANDED",
+      "model_training_source": true
+    },
+    {
+      "study_id": "S23",
+      "reference_rows": 3084,
+      "A": 806,
+      "AB": 806,
+      "genera": "Fibrobacter",
+      "doi": "10.1111/1462-2920.13770",
+      "scope": "A12_STRICT_AND_AB24_EXPANDED",
+      "model_training_source": true
+    },
+    {
+      "study_id": "S24",
+      "reference_rows": 7853,
+      "A": 39,
+      "AB": 177,
+      "genera": "Shigella",
+      "doi": "10.1016/j.ijmm.2015.12.003",
+      "scope": "A12_STRICT_AND_AB24_EXPANDED",
+      "model_training_source": true
+    },
+    {
+      "study_id": "S25",
+      "reference_rows": 5229,
+      "A": 0,
+      "AB": 130,
+      "genera": "Novosphingobium",
+      "doi": "10.1007/s12275-017-6581-6",
+      "scope": "AB24_EXPANDED",
+      "model_training_source": true
+    },
+    {
+      "study_id": "S26",
+      "reference_rows": 3265,
+      "A": 399,
+      "AB": 399,
+      "genera": "Bordetella",
+      "doi": "10.1093/femspd/ftac031",
+      "scope": "A12_STRICT_AND_AB24_EXPANDED",
+      "model_training_source": true
+    },
+    {
+      "study_id": "S27",
+      "reference_rows": 1420,
+      "A": 483,
+      "AB": 483,
+      "genera": "Francisella",
+      "doi": "10.3389/fmicb.2019.02304",
+      "scope": "A12_STRICT_AND_AB24_EXPANDED",
+      "model_training_source": true
+    },
+    {
+      "study_id": "S28",
+      "reference_rows": 161,
+      "A": 0,
+      "AB": 161,
+      "genera": "Vibrio",
+      "doi": "10.1007/s11802-023-5481-0",
+      "scope": "AB24_EXPANDED",
+      "model_training_source": true
+    }
+  ],
+  "excluded_sources": [
+    {
+      "study_id": "S11",
+      "reason": "LolA outer-membrane proteome fractionation is not an OMV isolation experiment. This paper is excluded by experimental scope, not the species.",
+      "status": "EXCLUDED_NON_VESICLE_EXPERIMENT"
+    },
+    {
+      "study_id": "S17",
+      "reason": "Full target/decoy/peptide/protein identification sections recovered by verified HTTP byte ranges. Exact H45 whole reference and source SH0165 search reference recovered. No PSM passes pre-fixed q<=1% target-decoy competition with+1 correction; minimumq0.0128205. Original paper reports588 proteins; earlier287 count was an audit error, corrected here. No prediction or training performed; no unsupported recreation of author588 set.",
+      "status": "QUARANTINED_RECOMPUTED_PSM_GATE"
+    },
+    {
+      "study_id": "S19",
+      "reason": "Actual processed Scaffold table reports 56.6% protein and 24.2% peptide decoy FDR, conflicting with high per-hit probabilities. Table is quarantined from both A and B labels.",
+      "status": "QUARANTINED_SOURCE_FDR_CONFLICT"
+    },
+    {
+      "study_id": "S20",
+      "reason": "Subcellular fractionation/extracellular-medium experiment without vesicle isolation. This paper is outside OMV scope; the separate genuine OMV paper S23 is integrated.",
+      "status": "EXCLUDED_NON_VESICLE_EXPERIMENT"
+    }
+  ],
+  "private_training_inputs": false,
+  "methods_not_training_features": true,
+  "source_input_lock_sha256": "46083c0cb745a6aad25c19f6fea0a9e72e7dd607859e075ae7328bb8edb75aaf",
+  "files": {
+    "sequences.parquet": "2c55b6cbaf8d58b7596d0737ee5e9db18dc014e92e9972c07986dd761278d957",
+    "observations.parquet": "12e1872ffe5dbc09776783a442dd981c82568bf477e6fcdc47b6bfbea679f4ef",
+    "aggregated_labels.parquet": "e8656087253516da027b29e876e4da812d03d0e87ee3f5de423ae6720488ed6a",
+    "training_source_ledger.tsv": "7e21eba60d02352f88d2451013ae327df683fc3bad1fac0212fe9c8836845f00",
+    "all.faa": "77d1cdd501f7a4debde8ec2d7fd3544ed30cb504a8213b95d7e65792f6bf90bd"
+  }
+}

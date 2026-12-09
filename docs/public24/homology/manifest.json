@@ -1,0 +1,95 @@
+{
+  "status": "PASS",
+  "searches": [
+    {
+      "key": {
+        "fasta": "77d1cdd501f7a4debde8ec2d7fd3544ed30cb504a8213b95d7e65792f6bf90bd",
+        "binary": "0d3c8f0fd3e38cf656aa0be5f3db6394ef239e5cf2da8dbc28fcfc0eba35c1e2",
+        "bias": 1,
+        "max_seqs": 82025,
+        "sensitivity": 7.5,
+        "evalue": 0.001
+      },
+      "sha256": "d1b512ef3f07c1bec671999e173c3959745de3e73dfa457be6a90181a14b35ec",
+      "command": [
+        "/data/workbench/zhubo/OMVa包裹蛋白预测/omvseq/tools/mmseqs-official/mmseqs/bin/mmseqs",
+        "easy-search",
+        "/data/workbench/zhubo/OMVa包裹蛋白预测/omvseq/extensions/public_training_private_validation_20261209/data/all.faa",
+        "/data/workbench/zhubo/OMVa包裹蛋白预测/omvseq/extensions/public_training_private_validation_20261209/data/all.faa",
+        "/data/workbench/zhubo/OMVa包裹蛋白预测/omvseq/extensions/public_training_private_validation_20261209/homology/all_pairs_bias1.tsv",
+        "/data/workbench/zhubo/OMVa包裹蛋白预测/omvseq/extensions/public_training_private_validation_20261209/homology/tmp_bias1",
+        "--threads",
+        "8",
+        "-s",
+        "7.5",
+        "--min-seq-id",
+        "0",
+        "-c",
+        "0",
+        "--alignment-mode",
+        "3",
+        "--max-seqs",
+        "82025",
+        "--comp-bias-corr",
+        "1",
+        "--format-output",
+        "query,target,fident,qcov,tcov,alnlen,evalue,bits",
+        "-e",
+        "0.001",
+        "--split-memory-limit",
+        "16G"
+      ],
+      "elapsed_seconds": 2584.2044237500522
+    },
+    {
+      "key": {
+        "fasta": "77d1cdd501f7a4debde8ec2d7fd3544ed30cb504a8213b95d7e65792f6bf90bd",
+        "binary": "0d3c8f0fd3e38cf656aa0be5f3db6394ef239e5cf2da8dbc28fcfc0eba35c1e2",
+        "bias": 0,
+        "max_seqs": 82025,
+        "sensitivity": 7.5,
+        "evalue": 0.001
+      },
+      "sha256": "806475b216325284cdc37e585898b83b5a9b3ffe92b84640512614e36f9acb2a",
+      "command": [
+        "/data/workbench/zhubo/OMVa包裹蛋白预测/omvseq/tools/mmseqs-official/mmseqs/bin/mmseqs",
+        "easy-search",
+        "/data/workbench/zhubo/OMVa包裹蛋白预测/omvseq/extensions/public_training_private_validation_20261209/data/all.faa",
+        "/data/workbench/zhubo/OMVa包裹蛋白预测/omvseq/extensions/public_training_private_validation_20261209/data/all.faa",
+        "/data/workbench/zhubo/OMVa包裹蛋白预测/omvseq/extensions/public_training_private_validation_20261209/homology/all_pairs_bias0.tsv",
+        "/data/workbench/zhubo/OMVa包裹蛋白预测/omvseq/extensions/public_training_private_validation_20261209/homology/tmp_bias0",
+        "--threads",
+        "8",
+        "-s",
+        "7.5",
+        "--min-seq-id",
+        "0",
+        "-c",
+        "0",
+        "--alignment-mode",
+        "3",
+        "--max-seqs",
+        "82025",
+        "--comp-bias-corr",
+        "0",
+        "--format-output",
+        "query,target,fident,qcov,tcov,alnlen,evalue,bits",
+        "-e",
+        "0.001",
+        "--split-memory-limit",
+        "16G"
+      ],
+      "elapsed_seconds": 1839.0643508338835
+    }
+  ],
+  "thresholds": {
+    "primary_identity": 0.3,
+    "primary_bidirectional_coverage": 0.8,
+    "sensitivity_identity": 0.5
+  },
+  "hits": 7195989,
+  "groups30": 27704,
+  "groups50": 45052,
+  "groups_sha256": "6fcc49fc7edb1ab6eacd3766ec7cb454238ecdd1e097e8bf55a42b22a4fcfde5",
+  "public_only": true
+}

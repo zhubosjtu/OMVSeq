@@ -1,0 +1,32 @@
+{
+  "status": "SECONDARY_MATCHED_PROTEIN_COMPARISON_FIXED_AFTER_PUBLIC_SELECTION_BEFORE_NEW_PRIVATE_ASSESSMENT",
+  "date": "2026-12-09T13:45:50.652827+08:00",
+  "selected_public_config_sha256": "f221369c0d86c43e7f10050a4923ebe0ec232b0d08ca492e12989b78a0273422",
+  "source_predictions": {
+    "ExoProPred_PXO99A_scores.csv": {
+      "path": "/data/workbench/zhubo/OMVa包裹蛋白预测/omvseq/external_private/Eukaryotic_transfer_v0.1/predictions/ExoProPred_PXO99A_scores.csv",
+      "sha256": "25d0bf0ad85cf3c87190125d74e4661203d1cb4694dac7f9829c8442dd785922"
+    },
+    "ExoPred2021_reproduction_scores.csv": {
+      "path": "/data/workbench/zhubo/OMVa包裹蛋白预测/omvseq/external_private/Eukaryotic_transfer_v0.1/predictions/ExoPred2021_reproduction_scores.csv",
+      "sha256": "c5a9d9494d863b1bc3e9605e59f1e6372dbd6c9836b9f92a9324dfb0f16c6851"
+    },
+    "Waury_reserved_scores.csv": {
+      "path": "/data/workbench/zhubo/OMVa包裹蛋白预测/omvseq/external_private/Eukaryotic_transfer_v0.1/predictions/Waury_reserved_scores.csv",
+      "sha256": "3aaaf28563bf90744a95fafb942ec7ec96b9ce287a169e1655f7a5a8a1fd627d"
+    }
+  },
+  "join": "Exact amino-acid sequence SHA256;complete cases across all methods within each fixed reference",
+  "methods": [
+    "public24_selected",
+    "ExoProPred_ML_unrounded",
+    "ExoProPred_hybrid",
+    "ExoPred2021_algorithm_reproduction",
+    "Waury_human_RF_with_NSP3_reconstruction"
+  ],
+  "labels": "Frozen primary strict union;RefSeq main matched-set analysis;UniProt sensitivity",
+  "ranking": "Re-rank each method on exactly the same common proteins",
+  "statistics": "Same fixed top5/top10 metrics and paired homology-family bootstrap;Holm across model/fraction comparisons separately per reference",
+  "scope": "Secondary subset comparison;previous human control and execution audits retained;not whole-proteome or newly independent validation",
+  "model_fitting_or_selection_from_results": false
+}

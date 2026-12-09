@@ -1,0 +1,28 @@
+{
+  "title": "OMVSeq: sequence-based prioritization of bacterial outer membrane vesicle proteins",
+  "upload_type": "software",
+  "description": "OMVSeq v0.4.0 ranks bacterial proteins for OMV proteomic support. The public24 model uses 24 curated public studies, 19 genera and 15,441 observed positives. Model selection used public genus/homology-blocked development; PXO99A labels were assessed after freezing. This Zenodo record archives source,documentation,public study provenance and evaluation definitions. The frozen CPU inference bundle,public training feature package and PXO99A validation package are release assets at https://github.com/zhubosjtu/OMVSeq/releases/tag/v0.4.0 . Earlier software and data releases remain available.",
+  "creators": [
+    {
+      "name": "OMVSeq contributors"
+    }
+  ],
+  "license": "mit-license",
+  "access_right": "open",
+  "version": "0.4.0",
+  "publication_date": "2026-12-09",
+  "keywords": [
+    "outer membrane vesicles",
+    "bacterial proteomics",
+    "positive-unlabeled learning",
+    "protein language model"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/zhubosjtu/OMVSeq/tree/v0.4.0",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ]
+}

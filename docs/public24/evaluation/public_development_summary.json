@@ -1,0 +1,5037 @@
+{
+  "status": "COMPLETE",
+  "records": [
+    {
+      "genus": "Aeromonas",
+      "candidate": "AB_B025",
+      "primary_eligible": true,
+      "A": {
+        "N": 4182,
+        "P": 2023,
+        "AP": 0.7485514398964735,
+        "ROC_AUC": 0.7693491041077631,
+        "top5": {
+          "k": 210,
+          "hits": 188,
+          "support_rate": 0.8952380952380953,
+          "recall": 0.09293129016312407,
+          "EF": 1.8506602641056422
+        },
+        "top10": {
+          "k": 419,
+          "hits": 362,
+          "support_rate": 0.863961813842482,
+          "recall": 0.17894216510133465,
+          "EF": 1.7860050941617696
+        }
+      },
+      "AB": {
+        "N": 4182,
+        "P": 2027,
+        "AP": 0.7483167584896178,
+        "ROC_AUC": 0.7682435611129108,
+        "top5": {
+          "k": 210,
+          "hits": 188,
+          "support_rate": 0.8952380952380953,
+          "recall": 0.09274790330537741,
+          "EF": 1.84700824582423
+        },
+        "top10": {
+          "k": 419,
+          "hits": 362,
+          "support_rate": 0.863961813842482,
+          "recall": 0.1785890478539714,
+          "EF": 1.782480663783552
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "6f423490fb15fb452e472841497494571487bb9a2badeafb57e9fa2d7dcd2c62",
+        "model_sha256": "4261b8bde68f120b7ab608d69f00659fae4c326d9093e870e23b8735245b40c3",
+        "training_frame_sha256": "f2c1341d4b3a7d6ef278596d610bb79029d6e96014d6fd4cde12478d0c93896e",
+        "sampling_sha256": "1e8bdbfc0a795781d68eb7d763a8b2e8d2aa2a558801e37381ec0dbe147a77f5",
+        "training_rows": 41552,
+        "positive_rows": 6321,
+        "excluded_ambiguous_rows": 6,
+        "effective_weight_ratio": 40.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.25,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 4385,
+            "0.25": 1936
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B025",
+          "scope": "AB",
+          "B": 0.25,
+          "features": "global"
+        },
+        "elapsed_seconds": 109.20676177088171,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Aeromonas",
+      "candidate": "AB_B050",
+      "primary_eligible": true,
+      "A": {
+        "N": 4182,
+        "P": 2023,
+        "AP": 0.7436243421795347,
+        "ROC_AUC": 0.768456634758636,
+        "top5": {
+          "k": 210,
+          "hits": 183,
+          "support_rate": 0.8714285714285714,
+          "recall": 0.09045971329708354,
+          "EF": 1.8014405762304921
+        },
+        "top10": {
+          "k": 419,
+          "hits": 355,
+          "support_rate": 0.847255369928401,
+          "recall": 0.1754819574888779,
+          "EF": 1.7514690840536693
+        }
+      },
+      "AB": {
+        "N": 4182,
+        "P": 2027,
+        "AP": 0.7434038227988252,
+        "ROC_AUC": 0.7673576096250502,
+        "top5": {
+          "k": 210,
+          "hits": 183,
+          "support_rate": 0.8714285714285714,
+          "recall": 0.09028120374938332,
+          "EF": 1.7978856860948622
+        },
+        "top10": {
+          "k": 419,
+          "hits": 355,
+          "support_rate": 0.847255369928401,
+          "recall": 0.17513566847557968,
+          "EF": 1.7480128056440913
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "d19b9c27cb84e6c105d82a870954c9c5a1e6b1f3969f4c18951af05ae0fa2539",
+        "model_sha256": "4a3431c0ec660dceb537d52ffc5a8ec728a5292059607cebf3ea2d4177f5b25c",
+        "training_frame_sha256": "1b6cafe100553c17429fa45ff08a28670c8ef8f91c1fab5bfc92cba30a538bc7",
+        "sampling_sha256": "061f304c182b714a3df50d133252174bd5fe1806867b05deb3caeb19e4593fbd",
+        "training_rows": 41552,
+        "positive_rows": 6321,
+        "excluded_ambiguous_rows": 6,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 4385,
+            "0.5": 1936
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "global"
+        },
+        "elapsed_seconds": 82.52030904800631,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Aeromonas",
+      "candidate": "AB_B100",
+      "primary_eligible": true,
+      "A": {
+        "N": 4182,
+        "P": 2023,
+        "AP": 0.7328884735602699,
+        "ROC_AUC": 0.7645588927885134,
+        "top5": {
+          "k": 210,
+          "hits": 177,
+          "support_rate": 0.8428571428571429,
+          "recall": 0.0874938210578349,
+          "EF": 1.742376950780312
+        },
+        "top10": {
+          "k": 419,
+          "hits": 350,
+          "support_rate": 0.8353221957040573,
+          "recall": 0.17301038062283736,
+          "EF": 1.726800505405026
+        }
+      },
+      "AB": {
+        "N": 4182,
+        "P": 2027,
+        "AP": 0.7326993116105848,
+        "ROC_AUC": 0.7634802555294705,
+        "top5": {
+          "k": 210,
+          "hits": 177,
+          "support_rate": 0.8428571428571429,
+          "recall": 0.08732116428219043,
+          "EF": 1.7389386144196208
+        },
+        "top10": {
+          "k": 419,
+          "hits": 350,
+          "support_rate": 0.8353221957040573,
+          "recall": 0.1726689689195856,
+          "EF": 1.7233929069730478
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "cbef03b49b898bf11c0931488da6a6f60225c807d33e39098278728c09260b41",
+        "model_sha256": "1661b959040fa8b869a94a82b43d272fc69b4627c5c8b1c4b471bb5180fdb30a",
+        "training_frame_sha256": "514b6030380ac766a3d469f38629296db50d9e9f8958bf41dd38e6afe988fd6f",
+        "sampling_sha256": "6cd49bb42642b787774432f2961fd6aaffbe8d47c3177b37e51cdf5aeb063ff5",
+        "training_rows": 41552,
+        "positive_rows": 6321,
+        "excluded_ambiguous_rows": 6,
+        "effective_weight_ratio": 10.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 1.0,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 6321
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B100",
+          "scope": "AB",
+          "B": 1.0,
+          "features": "global"
+        },
+        "elapsed_seconds": 113.40079915802926,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Aeromonas",
+      "candidate": "AB_FUSION050",
+      "primary_eligible": true,
+      "A": {
+        "N": 4182,
+        "P": 2023,
+        "AP": 0.7229757632702104,
+        "ROC_AUC": 0.7575233128425607,
+        "top5": {
+          "k": 210,
+          "hits": 175,
+          "support_rate": 0.8333333333333334,
+          "recall": 0.08650519031141868,
+          "EF": 1.7226890756302522
+        },
+        "top10": {
+          "k": 419,
+          "hits": 343,
+          "support_rate": 0.8186157517899761,
+          "recall": 0.1695501730103806,
+          "EF": 1.6922644952969255
+        }
+      },
+      "AB": {
+        "N": 4182,
+        "P": 2027,
+        "AP": 0.7228059134950222,
+        "ROC_AUC": 0.7564352242407315,
+        "top5": {
+          "k": 210,
+          "hits": 175,
+          "support_rate": 0.8333333333333334,
+          "recall": 0.0863344844597928,
+          "EF": 1.7192895905278738
+        },
+        "top10": {
+          "k": 419,
+          "hits": 343,
+          "support_rate": 0.8186157517899761,
+          "recall": 0.1692155895411939,
+          "EF": 1.6889250488335867
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "cf6ce1c6cf9fa6ce35a4dad47dfdee333a8f71e5aef0a4ef71aac13bf37abd9d",
+        "model_sha256": "fcbcb6c3eddedf94b31df31ba823093c430817b1c3276f8ce85a122029025f5a",
+        "training_frame_sha256": "1b6cafe100553c17429fa45ff08a28670c8ef8f91c1fab5bfc92cba30a538bc7",
+        "sampling_sha256": "061f304c182b714a3df50d133252174bd5fe1806867b05deb3caeb19e4593fbd",
+        "training_rows": 41552,
+        "positive_rows": 6321,
+        "excluded_ambiguous_rows": 6,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 4385,
+            "0.5": 1936
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_FUSION050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "fusion"
+        },
+        "elapsed_seconds": 203.918758637039,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Aeromonas",
+      "candidate": "A12_clean",
+      "primary_eligible": true,
+      "A": {
+        "N": 4182,
+        "P": 2023,
+        "AP": 0.7450288212294137,
+        "ROC_AUC": 0.7640634326367661,
+        "top5": {
+          "k": 210,
+          "hits": 189,
+          "support_rate": 0.9,
+          "recall": 0.09342560553633218,
+          "EF": 1.8605042016806723
+        },
+        "top10": {
+          "k": 419,
+          "hits": 359,
+          "support_rate": 0.8568019093078759,
+          "recall": 0.17745921898171033,
+          "EF": 1.7712039469725838
+        }
+      },
+      "AB": {
+        "N": 4182,
+        "P": 2027,
+        "AP": 0.7448275311529078,
+        "ROC_AUC": 0.7629846263379413,
+        "top5": {
+          "k": 210,
+          "hits": 189,
+          "support_rate": 0.9,
+          "recall": 0.09324124321657622,
+          "EF": 1.8568327577701036
+        },
+        "top10": {
+          "k": 419,
+          "hits": 359,
+          "support_rate": 0.8568019093078759,
+          "recall": 0.17710902812037493,
+          "EF": 1.7677087245809262
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "b38db3ff31b24ba08041f3b633c1da87589682a1f7cf001f27d152e6532898f1",
+        "model_sha256": "5b2a147798bb83f0e1c2d76725ac401a5d2d27243748ab5f2e0e34971510f4ba",
+        "training_frame_sha256": "6a72ec985febfaeeedf5148c354a1f194646e1bf33bc7ab85ef4dba446a3c841",
+        "sampling_sha256": "4fb894bf55aa09eb59926f4983597bb78ec09a03d704f756c49a663f081b09fd",
+        "training_rows": 19823,
+        "positive_rows": 4385,
+        "excluded_ambiguous_rows": 3,
+        "effective_weight_ratio": 10.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 1.0,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 4385
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "A12_clean",
+          "scope": "A",
+          "B": 1.0,
+          "features": "global"
+        },
+        "elapsed_seconds": 47.64469812717289,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Aeromonas",
+      "candidate": "AB_PC050",
+      "primary_eligible": true,
+      "A": {
+        "N": 4182,
+        "P": 2023,
+        "AP": 0.6858712113564577,
+        "ROC_AUC": 0.7248968955208709,
+        "top5": {
+          "k": 210,
+          "hits": 161,
+          "support_rate": 0.7666666666666667,
+          "recall": 0.07958477508650519,
+          "EF": 1.584873949579832
+        },
+        "top10": {
+          "k": 419,
+          "hits": 330,
+          "support_rate": 0.7875894988066826,
+          "recall": 0.16312407315867525,
+          "EF": 1.628126190810453
+        }
+      },
+      "AB": {
+        "N": 4182,
+        "P": 2027,
+        "AP": 0.6862495872054352,
+        "ROC_AUC": 0.7247781401199811,
+        "top5": {
+          "k": 210,
+          "hits": 161,
+          "support_rate": 0.7666666666666667,
+          "recall": 0.07942772570300938,
+          "EF": 1.581746423285644
+        },
+        "top10": {
+          "k": 419,
+          "hits": 330,
+          "support_rate": 0.7875894988066826,
+          "recall": 0.1628021706956093,
+          "EF": 1.6249133122888737
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "d34b3e2a67dff5aa64b86f224870c197d140ca20184758b0e3d11af6a00992d5",
+        "model_sha256": "24acf2fdc4a256c62863c2f728b6cf5b2cc0a02cae23b59e3a3aefb21448f0d9",
+        "training_frame_sha256": "1b6cafe100553c17429fa45ff08a28670c8ef8f91c1fab5bfc92cba30a538bc7",
+        "sampling_sha256": "061f304c182b714a3df50d133252174bd5fe1806867b05deb3caeb19e4593fbd",
+        "training_rows": 41552,
+        "positive_rows": 6321,
+        "excluded_ambiguous_rows": 6,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 4385,
+            "0.5": 1936
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_PC050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "physicochemical"
+        },
+        "elapsed_seconds": 87.35542824282311,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Aggregatibacter",
+      "candidate": "AB_B025",
+      "primary_eligible": true,
+      "A": {
+        "N": 2160,
+        "P": 484,
+        "AP": 0.5303056505322765,
+        "ROC_AUC": 0.7962743347995029,
+        "top5": {
+          "k": 108,
+          "hits": 76,
+          "support_rate": 0.7037037037037037,
+          "recall": 0.15702479338842976,
+          "EF": 3.1404958677685952
+        },
+        "top10": {
+          "k": 216,
+          "hits": 128,
+          "support_rate": 0.5925925925925926,
+          "recall": 0.2644628099173554,
+          "EF": 2.644628099173554
+        }
+      },
+      "AB": {
+        "N": 2160,
+        "P": 484,
+        "AP": 0.5303056505322765,
+        "ROC_AUC": 0.7962743347995029,
+        "top5": {
+          "k": 108,
+          "hits": 76,
+          "support_rate": 0.7037037037037037,
+          "recall": 0.15702479338842976,
+          "EF": 3.1404958677685952
+        },
+        "top10": {
+          "k": 216,
+          "hits": 128,
+          "support_rate": 0.5925925925925926,
+          "recall": 0.2644628099173554,
+          "EF": 2.644628099173554
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "e87c6fef5839b8ee1b16ef91202bbc47e1bece30928060c4372f61963fb627f4",
+        "model_sha256": "7835a7662009c4ae7f0156c608fedf52164bd3116fa83ac81c5de91126b5b3ef",
+        "training_frame_sha256": "e8bf14ab2376d52c93276b439f7eae106f4653c4071b6eb5419d8b35088f11f9",
+        "sampling_sha256": "88c0e2e76312542cc2f4d6fc2d3067fda94f69c96c37bb5ffd69e3f760f64e56",
+        "training_rows": 52467,
+        "positive_rows": 8804,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 40.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.25,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 6237,
+            "0.25": 2567
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B025",
+          "scope": "AB",
+          "B": 0.25,
+          "features": "global"
+        },
+        "elapsed_seconds": 154.0398754728958,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Aggregatibacter",
+      "candidate": "AB_B050",
+      "primary_eligible": true,
+      "A": {
+        "N": 2160,
+        "P": 484,
+        "AP": 0.5384769002826306,
+        "ROC_AUC": 0.8010525355529696,
+        "top5": {
+          "k": 108,
+          "hits": 77,
+          "support_rate": 0.7129629629629629,
+          "recall": 0.1590909090909091,
+          "EF": 3.1818181818181817
+        },
+        "top10": {
+          "k": 216,
+          "hits": 130,
+          "support_rate": 0.6018518518518519,
+          "recall": 0.26859504132231404,
+          "EF": 2.6859504132231407
+        }
+      },
+      "AB": {
+        "N": 2160,
+        "P": 484,
+        "AP": 0.5384769002826306,
+        "ROC_AUC": 0.8010525355529696,
+        "top5": {
+          "k": 108,
+          "hits": 77,
+          "support_rate": 0.7129629629629629,
+          "recall": 0.1590909090909091,
+          "EF": 3.1818181818181817
+        },
+        "top10": {
+          "k": 216,
+          "hits": 130,
+          "support_rate": 0.6018518518518519,
+          "recall": 0.26859504132231404,
+          "EF": 2.6859504132231407
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "49e17045b9298a3006bd8ded0ec08609838715794028f097a39374619d32e81e",
+        "model_sha256": "56cd2dd931d8ef217107efb2035410c21d2a7159ceaadc4f18c36cb65fb09955",
+        "training_frame_sha256": "ab463486f9dbfffb49de2e26ecea3f820a1fa7e4fb0f6dbe4cb3d69b0ff6bd03",
+        "sampling_sha256": "e1d37a687a539897641d6e525425c66d8936899e278c428f7201c1381d0015f9",
+        "training_rows": 52467,
+        "positive_rows": 8804,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 6237,
+            "0.5": 2567
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "global"
+        },
+        "elapsed_seconds": 147.22677539102733,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Aggregatibacter",
+      "candidate": "AB_B100",
+      "primary_eligible": true,
+      "A": {
+        "N": 2160,
+        "P": 484,
+        "AP": 0.5469559510684462,
+        "ROC_AUC": 0.8062991873606974,
+        "top5": {
+          "k": 108,
+          "hits": 77,
+          "support_rate": 0.7129629629629629,
+          "recall": 0.1590909090909091,
+          "EF": 3.1818181818181817
+        },
+        "top10": {
+          "k": 216,
+          "hits": 135,
+          "support_rate": 0.625,
+          "recall": 0.27892561983471076,
+          "EF": 2.7892561983471076
+        }
+      },
+      "AB": {
+        "N": 2160,
+        "P": 484,
+        "AP": 0.5469559510684462,
+        "ROC_AUC": 0.8062991873606974,
+        "top5": {
+          "k": 108,
+          "hits": 77,
+          "support_rate": 0.7129629629629629,
+          "recall": 0.1590909090909091,
+          "EF": 3.1818181818181817
+        },
+        "top10": {
+          "k": 216,
+          "hits": 135,
+          "support_rate": 0.625,
+          "recall": 0.27892561983471076,
+          "EF": 2.7892561983471076
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "cc6b3d14a564cee94927f65f254000bcec44c475fbca8e638dd98c20f5f7574a",
+        "model_sha256": "008f66ee9dbcc4e580c2aee877e41079d50fd856550757500751d47d662a3a15",
+        "training_frame_sha256": "44605063fa4d20030727d7e444a100d5d07878222b9a107486f25e380b9dc8df",
+        "sampling_sha256": "6d9a8472aeca3a4aec5de3a12964ecaf328d0269b64ffdbd37c070c01dc54a06",
+        "training_rows": 52467,
+        "positive_rows": 8804,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 10.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 1.0,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 8804
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B100",
+          "scope": "AB",
+          "B": 1.0,
+          "features": "global"
+        },
+        "elapsed_seconds": 174.02259672386572,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Aggregatibacter",
+      "candidate": "AB_FUSION050",
+      "primary_eligible": true,
+      "A": {
+        "N": 2160,
+        "P": 484,
+        "AP": 0.5247225993011881,
+        "ROC_AUC": 0.793281179115959,
+        "top5": {
+          "k": 108,
+          "hits": 71,
+          "support_rate": 0.6574074074074074,
+          "recall": 0.14669421487603307,
+          "EF": 2.9338842975206614
+        },
+        "top10": {
+          "k": 216,
+          "hits": 134,
+          "support_rate": 0.6203703703703703,
+          "recall": 0.2768595041322314,
+          "EF": 2.768595041322314
+        }
+      },
+      "AB": {
+        "N": 2160,
+        "P": 484,
+        "AP": 0.5247225993011881,
+        "ROC_AUC": 0.793281179115959,
+        "top5": {
+          "k": 108,
+          "hits": 71,
+          "support_rate": 0.6574074074074074,
+          "recall": 0.14669421487603307,
+          "EF": 2.9338842975206614
+        },
+        "top10": {
+          "k": 216,
+          "hits": 134,
+          "support_rate": 0.6203703703703703,
+          "recall": 0.2768595041322314,
+          "EF": 2.768595041322314
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "058a7154feaf7679d593ebe7befd561c6d8d9d8f5d2d2e40c032957ec80e2ffa",
+        "model_sha256": "92d9dfd0d557ca410295f65f79b1b496b130aa355ce974c23a45a375df79c2b3",
+        "training_frame_sha256": "ab463486f9dbfffb49de2e26ecea3f820a1fa7e4fb0f6dbe4cb3d69b0ff6bd03",
+        "sampling_sha256": "e1d37a687a539897641d6e525425c66d8936899e278c428f7201c1381d0015f9",
+        "training_rows": 52467,
+        "positive_rows": 8804,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 6237,
+            "0.5": 2567
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_FUSION050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "fusion"
+        },
+        "elapsed_seconds": 339.88120544794947,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Aggregatibacter",
+      "candidate": "A12_clean",
+      "primary_eligible": true,
+      "A": {
+        "N": 2160,
+        "P": 484,
+        "AP": 0.516986471555881,
+        "ROC_AUC": 0.7905025247046293,
+        "top5": {
+          "k": 108,
+          "hits": 75,
+          "support_rate": 0.6944444444444444,
+          "recall": 0.15495867768595042,
+          "EF": 3.0991735537190084
+        },
+        "top10": {
+          "k": 216,
+          "hits": 125,
+          "support_rate": 0.5787037037037037,
+          "recall": 0.25826446280991733,
+          "EF": 2.5826446280991737
+        }
+      },
+      "AB": {
+        "N": 2160,
+        "P": 484,
+        "AP": 0.516986471555881,
+        "ROC_AUC": 0.7905025247046293,
+        "top5": {
+          "k": 108,
+          "hits": 75,
+          "support_rate": 0.6944444444444444,
+          "recall": 0.15495867768595042,
+          "EF": 3.0991735537190084
+        },
+        "top10": {
+          "k": 216,
+          "hits": 125,
+          "support_rate": 0.5787037037037037,
+          "recall": 0.25826446280991733,
+          "EF": 2.5826446280991737
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "4025e7fad267eeaa21d241037393091dc99b5147a49f4976dbf1a5a956737e02",
+        "model_sha256": "0cd9821be95390370e8156cd98e32eae2d22478532e2093bbf7918f77e684419",
+        "training_frame_sha256": "8ed53cd2c9fc72d6c513c9d40d1120265c6d8189b5218e62b97f492e47b69a0a",
+        "sampling_sha256": "16bf03c253b14a0a08891a22599c97a78333026580a90f88494ae9d5491b103a",
+        "training_rows": 25616,
+        "positive_rows": 6237,
+        "excluded_ambiguous_rows": 6,
+        "effective_weight_ratio": 10.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 1.0,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 6237
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "A12_clean",
+          "scope": "A",
+          "B": 1.0,
+          "features": "global"
+        },
+        "elapsed_seconds": 71.73863696097396,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Aggregatibacter",
+      "candidate": "AB_PC050",
+      "primary_eligible": true,
+      "A": {
+        "N": 2160,
+        "P": 484,
+        "AP": 0.4954280353379325,
+        "ROC_AUC": 0.770192705970532,
+        "top5": {
+          "k": 108,
+          "hits": 66,
+          "support_rate": 0.6111111111111112,
+          "recall": 0.13636363636363635,
+          "EF": 2.7272727272727275
+        },
+        "top10": {
+          "k": 216,
+          "hits": 130,
+          "support_rate": 0.6018518518518519,
+          "recall": 0.26859504132231404,
+          "EF": 2.6859504132231407
+        }
+      },
+      "AB": {
+        "N": 2160,
+        "P": 484,
+        "AP": 0.4954280353379325,
+        "ROC_AUC": 0.770192705970532,
+        "top5": {
+          "k": 108,
+          "hits": 66,
+          "support_rate": 0.6111111111111112,
+          "recall": 0.13636363636363635,
+          "EF": 2.7272727272727275
+        },
+        "top10": {
+          "k": 216,
+          "hits": 130,
+          "support_rate": 0.6018518518518519,
+          "recall": 0.26859504132231404,
+          "EF": 2.6859504132231407
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "9d7b9471a764edbe7e41a4233af3523517e508e02a04bca80728b0e0fc4e3cb1",
+        "model_sha256": "d048aa354405d63aefc8d566b6190b13bd0288bd009aba1b62e1b6c2f354b585",
+        "training_frame_sha256": "ab463486f9dbfffb49de2e26ecea3f820a1fa7e4fb0f6dbe4cb3d69b0ff6bd03",
+        "sampling_sha256": "e1d37a687a539897641d6e525425c66d8936899e278c428f7201c1381d0015f9",
+        "training_rows": 52467,
+        "positive_rows": 8804,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 6237,
+            "0.5": 2567
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_PC050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "physicochemical"
+        },
+        "elapsed_seconds": 82.32687520096079,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Bacteroides",
+      "candidate": "AB_B025",
+      "primary_eligible": true,
+      "A": {
+        "N": 4782,
+        "P": 2807,
+        "AP": 0.8305839724398271,
+        "ROC_AUC": 0.801440341280614,
+        "top5": {
+          "k": 240,
+          "hits": 223,
+          "support_rate": 0.9291666666666667,
+          "recall": 0.0794442465265408,
+          "EF": 1.5829266120413255
+        },
+        "top10": {
+          "k": 479,
+          "hits": 432,
+          "support_rate": 0.9018789144050104,
+          "recall": 0.15390096188101177,
+          "EF": 1.5364392478392448
+        }
+      },
+      "AB": {
+        "N": 4782,
+        "P": 2824,
+        "AP": 0.832628108123113,
+        "ROC_AUC": 0.80217318649139,
+        "top5": {
+          "k": 240,
+          "hits": 223,
+          "support_rate": 0.9291666666666667,
+          "recall": 0.07896600566572239,
+          "EF": 1.5733976628895183
+        },
+        "top10": {
+          "k": 479,
+          "hits": 432,
+          "support_rate": 0.9018789144050104,
+          "recall": 0.1529745042492918,
+          "EF": 1.5271901447183993
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "b44d8188078d64ce693ba76b8bfefaa09df73396f175c1e68be45a9ce00b1397",
+        "model_sha256": "6ff8865c4afdc11bd49f2c8b50219728625bf25de003cbff6f7519798fbd587e",
+        "training_frame_sha256": "441cac247859ee0fe6bd61067aeead41ffac97fb23a294412fd7af4fa8096230",
+        "sampling_sha256": "5cbac7e8d98c9b977555354ef67d3b9b6e68544d971532fc90e1dcf395073169",
+        "training_rows": 55586,
+        "positive_rows": 8228,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 40.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.25,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 5252,
+            "0.25": 2976
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B025",
+          "scope": "AB",
+          "B": 0.25,
+          "features": "global"
+        },
+        "elapsed_seconds": 160.78177749109454,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Bacteroides",
+      "candidate": "AB_B050",
+      "primary_eligible": true,
+      "A": {
+        "N": 4782,
+        "P": 2807,
+        "AP": 0.8298748806542755,
+        "ROC_AUC": 0.800576497273994,
+        "top5": {
+          "k": 240,
+          "hits": 220,
+          "support_rate": 0.9166666666666666,
+          "recall": 0.07837548984681154,
+          "EF": 1.56163163519772
+        },
+        "top10": {
+          "k": 479,
+          "hits": 432,
+          "support_rate": 0.9018789144050104,
+          "recall": 0.15390096188101177,
+          "EF": 1.5364392478392448
+        }
+      },
+      "AB": {
+        "N": 4782,
+        "P": 2824,
+        "AP": 0.8319363249932299,
+        "ROC_AUC": 0.8013360239245111,
+        "top5": {
+          "k": 240,
+          "hits": 220,
+          "support_rate": 0.9166666666666666,
+          "recall": 0.07790368271954674,
+          "EF": 1.5522308781869687
+        },
+        "top10": {
+          "k": 479,
+          "hits": 432,
+          "support_rate": 0.9018789144050104,
+          "recall": 0.1529745042492918,
+          "EF": 1.5271901447183993
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "d145349905de8918c1d0cb91a1733a20c771c14ef710c6ee2f03c0a4adc0be74",
+        "model_sha256": "0d3437baf8902e120af79bf15f3085a924f46633be7de8b34574cbd048d30013",
+        "training_frame_sha256": "91f32c59d80bef80ef2159e1a3c4f392849c1172b8910319110e7d4042858735",
+        "sampling_sha256": "73d5626e79f2ed647877b2ca8af689faad0a653e88900067bd02bef4855bb782",
+        "training_rows": 55586,
+        "positive_rows": 8228,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 5252,
+            "0.5": 2976
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "global"
+        },
+        "elapsed_seconds": 148.85775313084014,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Bacteroides",
+      "candidate": "AB_B100",
+      "primary_eligible": true,
+      "A": {
+        "N": 4782,
+        "P": 2807,
+        "AP": 0.827658831444003,
+        "ROC_AUC": 0.7978040432372956,
+        "top5": {
+          "k": 240,
+          "hits": 219,
+          "support_rate": 0.9125,
+          "recall": 0.07801923762023513,
+          "EF": 1.554533309583185
+        },
+        "top10": {
+          "k": 479,
+          "hits": 431,
+          "support_rate": 0.8997912317327766,
+          "recall": 0.15354470965443534,
+          "EF": 1.5328826755062837
+        }
+      },
+      "AB": {
+        "N": 4782,
+        "P": 2824,
+        "AP": 0.8297442670347642,
+        "ROC_AUC": 0.798588705593671,
+        "top5": {
+          "k": 240,
+          "hits": 219,
+          "support_rate": 0.9125,
+          "recall": 0.07754957507082152,
+          "EF": 1.5451752832861188
+        },
+        "top10": {
+          "k": 479,
+          "hits": 431,
+          "support_rate": 0.8997912317327766,
+          "recall": 0.15262039660056656,
+          "EF": 1.5236549823463659
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "47d5e77a2d73222468b983a9de4ff3a5dbf449d607e6c7544e855221cb2cdf8a",
+        "model_sha256": "da2e49951564c54982e7f4fbf69e8b080313ec001ef4a95cc206ebb2cd63fe2e",
+        "training_frame_sha256": "3770f748e03aea846fff37b38de19418879e53f46ed38ee3a89a19668a100970",
+        "sampling_sha256": "968240cc04f99218c5d132a4d6701892f647467ced38ec51f58986bb8fbfdaab",
+        "training_rows": 55586,
+        "positive_rows": 8228,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 10.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 1.0,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 8228
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B100",
+          "scope": "AB",
+          "B": 1.0,
+          "features": "global"
+        },
+        "elapsed_seconds": 165.89615241391584,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Bacteroides",
+      "candidate": "AB_FUSION050",
+      "primary_eligible": true,
+      "A": {
+        "N": 4782,
+        "P": 2807,
+        "AP": 0.8240165780957475,
+        "ROC_AUC": 0.7930504660590838,
+        "top5": {
+          "k": 240,
+          "hits": 220,
+          "support_rate": 0.9166666666666666,
+          "recall": 0.07837548984681154,
+          "EF": 1.56163163519772
+        },
+        "top10": {
+          "k": 479,
+          "hits": 429,
+          "support_rate": 0.8956158663883089,
+          "recall": 0.15283220520128252,
+          "EF": 1.5257695308403612
+        }
+      },
+      "AB": {
+        "N": 4782,
+        "P": 2824,
+        "AP": 0.8264041533960178,
+        "ROC_AUC": 0.7938297736894038,
+        "top5": {
+          "k": 240,
+          "hits": 220,
+          "support_rate": 0.9166666666666666,
+          "recall": 0.07790368271954674,
+          "EF": 1.5522308781869687
+        },
+        "top10": {
+          "k": 479,
+          "hits": 430,
+          "support_rate": 0.8977035490605428,
+          "recall": 0.15226628895184136,
+          "EF": 1.5201198199743327
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "287c9e983b45f23fb6c591764a3d1d4292b04c16f995bd676685c6473f048199",
+        "model_sha256": "7d18efe326b9d9b5be0f3451cac471fd3fc013e346825c2904f5417357364bfd",
+        "training_frame_sha256": "91f32c59d80bef80ef2159e1a3c4f392849c1172b8910319110e7d4042858735",
+        "sampling_sha256": "73d5626e79f2ed647877b2ca8af689faad0a653e88900067bd02bef4855bb782",
+        "training_rows": 55586,
+        "positive_rows": 8228,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 5252,
+            "0.5": 2976
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_FUSION050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "fusion"
+        },
+        "elapsed_seconds": 330.4248693739064,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Bacteroides",
+      "candidate": "A12_clean",
+      "primary_eligible": true,
+      "A": {
+        "N": 4782,
+        "P": 2807,
+        "AP": 0.8330155397083358,
+        "ROC_AUC": 0.7998562364432499,
+        "top5": {
+          "k": 240,
+          "hits": 224,
+          "support_rate": 0.9333333333333333,
+          "recall": 0.0798004987531172,
+          "EF": 1.5900249376558604
+        },
+        "top10": {
+          "k": 479,
+          "hits": 434,
+          "support_rate": 0.906054279749478,
+          "recall": 0.1546134663341646,
+          "EF": 1.5435523925051673
+        }
+      },
+      "AB": {
+        "N": 4782,
+        "P": 2824,
+        "AP": 0.8350167845574794,
+        "ROC_AUC": 0.8005777127033135,
+        "top5": {
+          "k": 240,
+          "hits": 224,
+          "support_rate": 0.9333333333333333,
+          "recall": 0.07932011331444759,
+          "EF": 1.580453257790368
+        },
+        "top10": {
+          "k": 479,
+          "hits": 434,
+          "support_rate": 0.906054279749478,
+          "recall": 0.1536827195467422,
+          "EF": 1.534260469462466
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "d9e5d59a34d6dd2532aa605c8a4427e0cb21d1d0f2e0823d8eb995e0c9001267",
+        "model_sha256": "f2f5357cb20eb1450b3d58b838ada2581a8b5cffeaad0e85df2d9ca5c85d3008",
+        "training_frame_sha256": "bf04a28ae5783155bdc6491b2f5f8c9ed0b61d410e654e5657c404eabf83fdc7",
+        "sampling_sha256": "53fdf47082ef473e70ab0934f4dfbcc49e2a82afe7590df9cd63de553161c999",
+        "training_rows": 25889,
+        "positive_rows": 5252,
+        "excluded_ambiguous_rows": 6,
+        "effective_weight_ratio": 10.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 1.0,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 5252
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "A12_clean",
+          "scope": "A",
+          "B": 1.0,
+          "features": "global"
+        },
+        "elapsed_seconds": 42.465916499029845,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Bacteroides",
+      "candidate": "AB_PC050",
+      "primary_eligible": true,
+      "A": {
+        "N": 4782,
+        "P": 2807,
+        "AP": 0.783973555275727,
+        "ROC_AUC": 0.7512865214901264,
+        "top5": {
+          "k": 240,
+          "hits": 212,
+          "support_rate": 0.8833333333333333,
+          "recall": 0.07552547203420021,
+          "EF": 1.5048450302814393
+        },
+        "top10": {
+          "k": 479,
+          "hits": 414,
+          "support_rate": 0.8643006263048016,
+          "recall": 0.14748842180263627,
+          "EF": 1.472420945845943
+        }
+      },
+      "AB": {
+        "N": 4782,
+        "P": 2824,
+        "AP": 0.7874777333939387,
+        "ROC_AUC": 0.752988936215772,
+        "top5": {
+          "k": 240,
+          "hits": 212,
+          "support_rate": 0.8833333333333333,
+          "recall": 0.07507082152974505,
+          "EF": 1.4957861189801698
+        },
+        "top10": {
+          "k": 479,
+          "hits": 416,
+          "support_rate": 0.8684759916492694,
+          "recall": 0.14730878186968838,
+          "EF": 1.470627546765866
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "f91b6d42cbefef342224936efd2d5172f12695a9e899e89bcaa1d0ecbd4f74ee",
+        "model_sha256": "d03e05f42588986d2a516150e7873816704bac1ef54ca292db889bfe58a10885",
+        "training_frame_sha256": "91f32c59d80bef80ef2159e1a3c4f392849c1172b8910319110e7d4042858735",
+        "sampling_sha256": "73d5626e79f2ed647877b2ca8af689faad0a653e88900067bd02bef4855bb782",
+        "training_rows": 55586,
+        "positive_rows": 8228,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 5252,
+            "0.5": 2976
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_PC050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "physicochemical"
+        },
+        "elapsed_seconds": 93.07122931908816,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Bordetella",
+      "candidate": "AB_B025",
+      "primary_eligible": true,
+      "A": {
+        "N": 3265,
+        "P": 399,
+        "AP": 0.4727341000731648,
+        "ROC_AUC": 0.8302822653283591,
+        "top5": {
+          "k": 164,
+          "hits": 99,
+          "support_rate": 0.6036585365853658,
+          "recall": 0.24812030075187969,
+          "EF": 4.939712085090775
+        },
+        "top10": {
+          "k": 327,
+          "hits": 179,
+          "support_rate": 0.5474006116207951,
+          "recall": 0.44862155388471175,
+          "EF": 4.47935588205989
+        }
+      },
+      "AB": {
+        "N": 3265,
+        "P": 399,
+        "AP": 0.4727341000731648,
+        "ROC_AUC": 0.8302822653283591,
+        "top5": {
+          "k": 164,
+          "hits": 99,
+          "support_rate": 0.6036585365853658,
+          "recall": 0.24812030075187969,
+          "EF": 4.939712085090775
+        },
+        "top10": {
+          "k": 327,
+          "hits": 179,
+          "support_rate": 0.5474006116207951,
+          "recall": 0.44862155388471175,
+          "EF": 4.47935588205989
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "7c06ee9b68a186bb4eaf77e48b9791e2df6fb704e623a78090aa36fd54584e8e",
+        "model_sha256": "6b1bbd3ff3ff47a08d710ac43a6477339428400ec191c598d76298ab9678b8d9",
+        "training_frame_sha256": "89faf425b8207523fb04fff7d5b50a65b78b7e3d76658926c21e173e20bf3982",
+        "sampling_sha256": "8f6cc95672c6ca7560c4f91adfa0457b3cdd971a624903ae164b53dd1d8f1dbb",
+        "training_rows": 49133,
+        "positive_rows": 8136,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 40.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.25,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 5909,
+            "0.25": 2227
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B025",
+          "scope": "AB",
+          "B": 0.25,
+          "features": "global"
+        },
+        "elapsed_seconds": 144.30695876595564,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Bordetella",
+      "candidate": "AB_B050",
+      "primary_eligible": true,
+      "A": {
+        "N": 3265,
+        "P": 399,
+        "AP": 0.47975674960835485,
+        "ROC_AUC": 0.8312127142699737,
+        "top5": {
+          "k": 164,
+          "hits": 103,
+          "support_rate": 0.6280487804878049,
+          "recall": 0.2581453634085213,
+          "EF": 5.1392964117611095
+        },
+        "top10": {
+          "k": 327,
+          "hits": 178,
+          "support_rate": 0.5443425076452599,
+          "recall": 0.44611528822055135,
+          "EF": 4.454331547523242
+        }
+      },
+      "AB": {
+        "N": 3265,
+        "P": 399,
+        "AP": 0.47975674960835485,
+        "ROC_AUC": 0.8312127142699737,
+        "top5": {
+          "k": 164,
+          "hits": 103,
+          "support_rate": 0.6280487804878049,
+          "recall": 0.2581453634085213,
+          "EF": 5.1392964117611095
+        },
+        "top10": {
+          "k": 327,
+          "hits": 178,
+          "support_rate": 0.5443425076452599,
+          "recall": 0.44611528822055135,
+          "EF": 4.454331547523242
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "1f091ac4cd90f59a7fbd685dc89e3bfa4e96ce41814e7701ec02627902cd7bf9",
+        "model_sha256": "703c5e80c8432288cf835e4a2a985bf5085a23298b887fa482a29120ad3a63cb",
+        "training_frame_sha256": "4e43fa4bab003d3efb58166f4f6cb8e94cdc57ef144658a7df63eed62fd22e0b",
+        "sampling_sha256": "1483763123be9f64b2969fa58b205a0d10a98f9e6a9157807b9aa1baef75c256",
+        "training_rows": 49133,
+        "positive_rows": 8136,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 5909,
+            "0.5": 2227
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "global"
+        },
+        "elapsed_seconds": 132.84837938193232,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Bordetella",
+      "candidate": "AB_B100",
+      "primary_eligible": true,
+      "A": {
+        "N": 3265,
+        "P": 399,
+        "AP": 0.48056923946635116,
+        "ROC_AUC": 0.8296762492413867,
+        "top5": {
+          "k": 164,
+          "hits": 106,
+          "support_rate": 0.6463414634146342,
+          "recall": 0.2656641604010025,
+          "EF": 5.288984656763861
+        },
+        "top10": {
+          "k": 327,
+          "hits": 176,
+          "support_rate": 0.5382262996941896,
+          "recall": 0.44110275689223055,
+          "EF": 4.404282878449947
+        }
+      },
+      "AB": {
+        "N": 3265,
+        "P": 399,
+        "AP": 0.48056923946635116,
+        "ROC_AUC": 0.8296762492413867,
+        "top5": {
+          "k": 164,
+          "hits": 106,
+          "support_rate": 0.6463414634146342,
+          "recall": 0.2656641604010025,
+          "EF": 5.288984656763861
+        },
+        "top10": {
+          "k": 327,
+          "hits": 176,
+          "support_rate": 0.5382262996941896,
+          "recall": 0.44110275689223055,
+          "EF": 4.404282878449947
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "6913aef477f783fbf6ef61e5acceed46ef3e15820bf27f49e5b9e0a91a7bd5d4",
+        "model_sha256": "b6a6e5305ddbe7914e91cec329da509779ed4342524cf69f41f7b276314b2ca1",
+        "training_frame_sha256": "44bd561079b3ec22fab999473873b66464f902a24e5433ff16ba1b4d47bcd16c",
+        "sampling_sha256": "d2d5d30adc2e9b874d8d640e84d2c405f2d5261b28f682609ee390abbd0a3756",
+        "training_rows": 49133,
+        "positive_rows": 8136,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 10.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 1.0,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 8136
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B100",
+          "scope": "AB",
+          "B": 1.0,
+          "features": "global"
+        },
+        "elapsed_seconds": 162.86915107397363,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Bordetella",
+      "candidate": "AB_FUSION050",
+      "primary_eligible": true,
+      "A": {
+        "N": 3265,
+        "P": 399,
+        "AP": 0.46584549261805996,
+        "ROC_AUC": 0.8280741980562012,
+        "top5": {
+          "k": 164,
+          "hits": 107,
+          "support_rate": 0.6524390243902439,
+          "recall": 0.2681704260651629,
+          "EF": 5.3388807384314445
+        },
+        "top10": {
+          "k": 327,
+          "hits": 162,
+          "support_rate": 0.4954128440366973,
+          "recall": 0.40601503759398494,
+          "EF": 4.053942194936884
+        }
+      },
+      "AB": {
+        "N": 3265,
+        "P": 399,
+        "AP": 0.46584549261805996,
+        "ROC_AUC": 0.8280741980562012,
+        "top5": {
+          "k": 164,
+          "hits": 107,
+          "support_rate": 0.6524390243902439,
+          "recall": 0.2681704260651629,
+          "EF": 5.3388807384314445
+        },
+        "top10": {
+          "k": 327,
+          "hits": 162,
+          "support_rate": 0.4954128440366973,
+          "recall": 0.40601503759398494,
+          "EF": 4.053942194936884
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "1657a47196197fa03a544a267dd3433e2f5fa98abd09e60d8d399b7648a918b6",
+        "model_sha256": "c5b7ece0a19fe2310bbb26f369cfa8a95860743c2c2abf64464a843d67b26151",
+        "training_frame_sha256": "4e43fa4bab003d3efb58166f4f6cb8e94cdc57ef144658a7df63eed62fd22e0b",
+        "sampling_sha256": "1483763123be9f64b2969fa58b205a0d10a98f9e6a9157807b9aa1baef75c256",
+        "training_rows": 49133,
+        "positive_rows": 8136,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 5909,
+            "0.5": 2227
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_FUSION050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "fusion"
+        },
+        "elapsed_seconds": 287.25318384100683,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Bordetella",
+      "candidate": "A12_clean",
+      "primary_eligible": true,
+      "A": {
+        "N": 3265,
+        "P": 399,
+        "AP": 0.4663445343984696,
+        "ROC_AUC": 0.833086729384522,
+        "top5": {
+          "k": 164,
+          "hits": 102,
+          "support_rate": 0.6219512195121951,
+          "recall": 0.2556390977443609,
+          "EF": 5.089400330093526
+        },
+        "top10": {
+          "k": 327,
+          "hits": 176,
+          "support_rate": 0.5382262996941896,
+          "recall": 0.44110275689223055,
+          "EF": 4.404282878449947
+        }
+      },
+      "AB": {
+        "N": 3265,
+        "P": 399,
+        "AP": 0.4663445343984696,
+        "ROC_AUC": 0.833086729384522,
+        "top5": {
+          "k": 164,
+          "hits": 102,
+          "support_rate": 0.6219512195121951,
+          "recall": 0.2556390977443609,
+          "EF": 5.089400330093526
+        },
+        "top10": {
+          "k": 327,
+          "hits": 176,
+          "support_rate": 0.5382262996941896,
+          "recall": 0.44110275689223055,
+          "EF": 4.404282878449947
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "80ebf02f76d705ae5d57edaadaac401b466c73bd3375010ce2f77779715930f2",
+        "model_sha256": "91ac5c4a41b664079342f75cdebceff2882abccdc0b6aa73f63c472ea656442a",
+        "training_frame_sha256": "f2caf26b6ff9819e3df6f838bdbccc2a8b3d85a4015700c4d1614e6529694b6f",
+        "sampling_sha256": "68ad3d0a098f3456ec969b69194d87da042ba803c541bb04104c363ff6c794b2",
+        "training_rows": 23801,
+        "positive_rows": 5909,
+        "excluded_ambiguous_rows": 6,
+        "effective_weight_ratio": 10.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 1.0,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 5909
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "A12_clean",
+          "scope": "A",
+          "B": 1.0,
+          "features": "global"
+        },
+        "elapsed_seconds": 65.01310478593223,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Bordetella",
+      "candidate": "AB_PC050",
+      "primary_eligible": true,
+      "A": {
+        "N": 3265,
+        "P": 399,
+        "AP": 0.4290970654897833,
+        "ROC_AUC": 0.8073061229486835,
+        "top5": {
+          "k": 164,
+          "hits": 90,
+          "support_rate": 0.5487804878048781,
+          "recall": 0.22556390977443608,
+          "EF": 4.490647350082524
+        },
+        "top10": {
+          "k": 327,
+          "hits": 154,
+          "support_rate": 0.4709480122324159,
+          "recall": 0.38596491228070173,
+          "EF": 3.853747518643704
+        }
+      },
+      "AB": {
+        "N": 3265,
+        "P": 399,
+        "AP": 0.4290970654897833,
+        "ROC_AUC": 0.8073061229486835,
+        "top5": {
+          "k": 164,
+          "hits": 90,
+          "support_rate": 0.5487804878048781,
+          "recall": 0.22556390977443608,
+          "EF": 4.490647350082524
+        },
+        "top10": {
+          "k": 327,
+          "hits": 154,
+          "support_rate": 0.4709480122324159,
+          "recall": 0.38596491228070173,
+          "EF": 3.853747518643704
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "e1017589473fb8dedb7f4be0768388d3ca7214dae3989d1287446ab0d33afb68",
+        "model_sha256": "e1812f41175a45b340aaa622daca460c3d4989d80530a9fe87a727b66606bd91",
+        "training_frame_sha256": "4e43fa4bab003d3efb58166f4f6cb8e94cdc57ef144658a7df63eed62fd22e0b",
+        "sampling_sha256": "1483763123be9f64b2969fa58b205a0d10a98f9e6a9157807b9aa1baef75c256",
+        "training_rows": 49133,
+        "positive_rows": 8136,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 5909,
+            "0.5": 2227
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_PC050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "physicochemical"
+        },
+        "elapsed_seconds": 58.00976750603877,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Escherichia",
+      "candidate": "AB_B025",
+      "primary_eligible": true,
+      "A": {
+        "N": 4366,
+        "P": 1711,
+        "AP": 0.6627326150928814,
+        "ROC_AUC": 0.7801822922685933,
+        "top5": {
+          "k": 219,
+          "hits": 170,
+          "support_rate": 0.776255707762557,
+          "recall": 0.09935710111046171,
+          "EF": 1.9807904267044558
+        },
+        "top10": {
+          "k": 437,
+          "hits": 321,
+          "support_rate": 0.7345537757437071,
+          "recall": 0.18760958503798947,
+          "EF": 1.8743786001735974
+        }
+      },
+      "AB": {
+        "N": 4366,
+        "P": 1711,
+        "AP": 0.6627326150928814,
+        "ROC_AUC": 0.7801822922685933,
+        "top5": {
+          "k": 219,
+          "hits": 170,
+          "support_rate": 0.776255707762557,
+          "recall": 0.09935710111046171,
+          "EF": 1.9807904267044558
+        },
+        "top10": {
+          "k": 437,
+          "hits": 321,
+          "support_rate": 0.7345537757437071,
+          "recall": 0.18760958503798947,
+          "EF": 1.8743786001735974
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "31d8d9415a927a28985c4415e3d528838b2075347ffc76d5d47b66017c99c677",
+        "model_sha256": "de7aa3b4d357ab23a64cab41411e789d56320aa4d2cb9b472d0747a3a22b6ca8",
+        "training_frame_sha256": "628527eea866235ba8a596895ab8cf462446071dfea40fb9aab6044ec7de26b4",
+        "sampling_sha256": "dc2f84c218c794d70d60763d16cb696f22230470d02435af6e7fdb628726f93d",
+        "training_rows": 34542,
+        "positive_rows": 6489,
+        "excluded_ambiguous_rows": 4,
+        "effective_weight_ratio": 40.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.25,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 4628,
+            "0.25": 1861
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B025",
+          "scope": "AB",
+          "B": 0.25,
+          "features": "global"
+        },
+        "elapsed_seconds": 103.04816200397909,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Escherichia",
+      "candidate": "AB_B050",
+      "primary_eligible": true,
+      "A": {
+        "N": 4366,
+        "P": 1711,
+        "AP": 0.6581749378488545,
+        "ROC_AUC": 0.7779080966076379,
+        "top5": {
+          "k": 219,
+          "hits": 168,
+          "support_rate": 0.7671232876712328,
+          "recall": 0.09818819403857393,
+          "EF": 1.9574870099196977
+        },
+        "top10": {
+          "k": 437,
+          "hits": 319,
+          "support_rate": 0.7299771167048055,
+          "recall": 0.1864406779661017,
+          "EF": 1.862700228832952
+        }
+      },
+      "AB": {
+        "N": 4366,
+        "P": 1711,
+        "AP": 0.6581749378488545,
+        "ROC_AUC": 0.7779080966076379,
+        "top5": {
+          "k": 219,
+          "hits": 168,
+          "support_rate": 0.7671232876712328,
+          "recall": 0.09818819403857393,
+          "EF": 1.9574870099196977
+        },
+        "top10": {
+          "k": 437,
+          "hits": 319,
+          "support_rate": 0.7299771167048055,
+          "recall": 0.1864406779661017,
+          "EF": 1.862700228832952
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "246bdd75f9fc3033067b53b02658ea95238a26446ad910d693a1e875b36720ee",
+        "model_sha256": "a252125c9a6baa88eed4458177a1e5a6af90fd8b4b521d29401b98d3a987f8a3",
+        "training_frame_sha256": "e3ce6be60002bfc4337d69c7cb887551ab3815b23988993aaa494e2582069676",
+        "sampling_sha256": "348e9d2135afe42076bf7bbfd8494c54754520cc6958fca140182f23fc67fd0d",
+        "training_rows": 34542,
+        "positive_rows": 6489,
+        "excluded_ambiguous_rows": 4,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 4628,
+            "0.5": 1861
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "global"
+        },
+        "elapsed_seconds": 84.04237990314141,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Escherichia",
+      "candidate": "AB_B100",
+      "primary_eligible": true,
+      "A": {
+        "N": 4366,
+        "P": 1711,
+        "AP": 0.6504108309908447,
+        "ROC_AUC": 0.7728219199793954,
+        "top5": {
+          "k": 219,
+          "hits": 165,
+          "support_rate": 0.7534246575342466,
+          "recall": 0.09643483343074226,
+          "EF": 1.9225318847425603
+        },
+        "top10": {
+          "k": 437,
+          "hits": 313,
+          "support_rate": 0.7162471395881007,
+          "recall": 0.18293395675043833,
+          "EF": 1.8276651148110157
+        }
+      },
+      "AB": {
+        "N": 4366,
+        "P": 1711,
+        "AP": 0.6504108309908447,
+        "ROC_AUC": 0.7728219199793954,
+        "top5": {
+          "k": 219,
+          "hits": 165,
+          "support_rate": 0.7534246575342466,
+          "recall": 0.09643483343074226,
+          "EF": 1.9225318847425603
+        },
+        "top10": {
+          "k": 437,
+          "hits": 313,
+          "support_rate": 0.7162471395881007,
+          "recall": 0.18293395675043833,
+          "EF": 1.8276651148110157
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "45d343d8b54419a46a8806bd352f39e7a1dde4674781f919303a135394836be4",
+        "model_sha256": "40ff8ab5cf5dbd1b771f2e6d89698c8534a552e9b63a51acb543150efa7b141e",
+        "training_frame_sha256": "76750f571da51d3d7da868edbbbf48d008af584de20ab6eca5363febee3a73b5",
+        "sampling_sha256": "76dfbe724fcb71bf0e077036fd6839dfe76c55aeb73d891fd7f815095b4646a6",
+        "training_rows": 34542,
+        "positive_rows": 6489,
+        "excluded_ambiguous_rows": 4,
+        "effective_weight_ratio": 10.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 1.0,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 6489
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B100",
+          "scope": "AB",
+          "B": 1.0,
+          "features": "global"
+        },
+        "elapsed_seconds": 100.39093884709291,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Escherichia",
+      "candidate": "AB_FUSION050",
+      "primary_eligible": true,
+      "A": {
+        "N": 4366,
+        "P": 1711,
+        "AP": 0.6468602431494022,
+        "ROC_AUC": 0.7698569464669178,
+        "top5": {
+          "k": 219,
+          "hits": 165,
+          "support_rate": 0.7534246575342466,
+          "recall": 0.09643483343074226,
+          "EF": 1.9225318847425603
+        },
+        "top10": {
+          "k": 437,
+          "hits": 315,
+          "support_rate": 0.7208237986270023,
+          "recall": 0.18410286382232613,
+          "EF": 1.839343486151661
+        }
+      },
+      "AB": {
+        "N": 4366,
+        "P": 1711,
+        "AP": 0.6468602431494022,
+        "ROC_AUC": 0.7698569464669178,
+        "top5": {
+          "k": 219,
+          "hits": 165,
+          "support_rate": 0.7534246575342466,
+          "recall": 0.09643483343074226,
+          "EF": 1.9225318847425603
+        },
+        "top10": {
+          "k": 437,
+          "hits": 315,
+          "support_rate": 0.7208237986270023,
+          "recall": 0.18410286382232613,
+          "EF": 1.839343486151661
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "837a1fdf2d7a6acfb85a20d10f10babc929540899c38066381b9f37809e3cfda",
+        "model_sha256": "950e385c7c504ffcc9c8715330e529c69012bc762461de2c0c8d5d6e0760f1ff",
+        "training_frame_sha256": "e3ce6be60002bfc4337d69c7cb887551ab3815b23988993aaa494e2582069676",
+        "sampling_sha256": "348e9d2135afe42076bf7bbfd8494c54754520cc6958fca140182f23fc67fd0d",
+        "training_rows": 34542,
+        "positive_rows": 6489,
+        "excluded_ambiguous_rows": 4,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 4628,
+            "0.5": 1861
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_FUSION050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "fusion"
+        },
+        "elapsed_seconds": 197.79273438011296,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Escherichia",
+      "candidate": "A12_clean",
+      "primary_eligible": true,
+      "A": {
+        "N": 4366,
+        "P": 1711,
+        "AP": 0.6495767940962294,
+        "ROC_AUC": 0.7711044410764072,
+        "top5": {
+          "k": 219,
+          "hits": 166,
+          "support_rate": 0.7579908675799086,
+          "recall": 0.09701928696668614,
+          "EF": 1.9341835931349394
+        },
+        "top10": {
+          "k": 437,
+          "hits": 309,
+          "support_rate": 0.7070938215102975,
+          "recall": 0.18059614260666276,
+          "EF": 1.8043083721297248
+        }
+      },
+      "AB": {
+        "N": 4366,
+        "P": 1711,
+        "AP": 0.6495767940962294,
+        "ROC_AUC": 0.7711044410764072,
+        "top5": {
+          "k": 219,
+          "hits": 166,
+          "support_rate": 0.7579908675799086,
+          "recall": 0.09701928696668614,
+          "EF": 1.9341835931349394
+        },
+        "top10": {
+          "k": 437,
+          "hits": 309,
+          "support_rate": 0.7070938215102975,
+          "recall": 0.18059614260666276,
+          "EF": 1.8043083721297248
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "47dfd253229cf039400d0291adfce1da24080a078f36ea0a1535176ed42fde27",
+        "model_sha256": "f048a63cd18be360ee281815814acfce55c428d21ac0c1bf7283d24a4b98a895",
+        "training_frame_sha256": "62285fce929b2241cfea447f46c9f98e3aa5446a4916fd554bdc74c18d811d52",
+        "sampling_sha256": "a99e05a3ed09a4a587e4ff16a34477936803905dff56e242ffb447ccc0fa529c",
+        "training_rows": 17912,
+        "positive_rows": 4628,
+        "excluded_ambiguous_rows": 4,
+        "effective_weight_ratio": 10.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 1.0,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 4628
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "A12_clean",
+          "scope": "A",
+          "B": 1.0,
+          "features": "global"
+        },
+        "elapsed_seconds": 44.13266318687238,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Escherichia",
+      "candidate": "AB_PC050",
+      "primary_eligible": true,
+      "A": {
+        "N": 4366,
+        "P": 1711,
+        "AP": 0.5573998407120784,
+        "ROC_AUC": 0.7069598400072203,
+        "top5": {
+          "k": 219,
+          "hits": 131,
+          "support_rate": 0.5981735159817352,
+          "recall": 0.07656341320864991,
+          "EF": 1.526373799401669
+        },
+        "top10": {
+          "k": 437,
+          "hits": 263,
+          "support_rate": 0.6018306636155606,
+          "recall": 0.1537112799532437,
+          "EF": 1.5357058312948788
+        }
+      },
+      "AB": {
+        "N": 4366,
+        "P": 1711,
+        "AP": 0.5573998407120784,
+        "ROC_AUC": 0.7069598400072203,
+        "top5": {
+          "k": 219,
+          "hits": 131,
+          "support_rate": 0.5981735159817352,
+          "recall": 0.07656341320864991,
+          "EF": 1.526373799401669
+        },
+        "top10": {
+          "k": 437,
+          "hits": 263,
+          "support_rate": 0.6018306636155606,
+          "recall": 0.1537112799532437,
+          "EF": 1.5357058312948788
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "6127d919b1123b88b3267781ddb653fb88b7462c7ef24eabe9386819fbb78b87",
+        "model_sha256": "f3fabc4387c2a016e6de17cfa401b4fb21d5cbaa937d1e1b23b41e0b27261e30",
+        "training_frame_sha256": "e3ce6be60002bfc4337d69c7cb887551ab3815b23988993aaa494e2582069676",
+        "sampling_sha256": "348e9d2135afe42076bf7bbfd8494c54754520cc6958fca140182f23fc67fd0d",
+        "training_rows": 34542,
+        "positive_rows": 6489,
+        "excluded_ambiguous_rows": 4,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 4628,
+            "0.5": 1861
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_PC050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "physicochemical"
+        },
+        "elapsed_seconds": 87.38846844504587,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Fibrobacter",
+      "candidate": "AB_B025",
+      "primary_eligible": true,
+      "A": {
+        "N": 3084,
+        "P": 806,
+        "AP": 0.4812466932704932,
+        "ROC_AUC": 0.74417069520301,
+        "top5": {
+          "k": 155,
+          "hits": 98,
+          "support_rate": 0.632258064516129,
+          "recall": 0.12158808933002481,
+          "EF": 2.4192107580244935
+        },
+        "top10": {
+          "k": 309,
+          "hits": 178,
+          "support_rate": 0.5760517799352751,
+          "recall": 0.22084367245657568,
+          "EF": 2.2041484979161146
+        }
+      },
+      "AB": {
+        "N": 3084,
+        "P": 806,
+        "AP": 0.4812466932704932,
+        "ROC_AUC": 0.74417069520301,
+        "top5": {
+          "k": 155,
+          "hits": 98,
+          "support_rate": 0.632258064516129,
+          "recall": 0.12158808933002481,
+          "EF": 2.4192107580244935
+        },
+        "top10": {
+          "k": 309,
+          "hits": 178,
+          "support_rate": 0.5760517799352751,
+          "recall": 0.22084367245657568,
+          "EF": 2.2041484979161146
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "1075d74517aa3eddc8014acd4371b8e367693ce9b36bbe8c6d22d4e7d8883e8f",
+        "model_sha256": "288d5c3bc85288772f390ea70daf3dd37e5a58592e3cfa1fc6a99ee0cfaed400",
+        "training_frame_sha256": "84076374121c7bbab2524de94d24fbf4e5cae2bbf9b2cfe0fa38d48f4c444b4a",
+        "sampling_sha256": "46ca02aa86f4b6ea7fc5bcc4795a659e4ab4b41cb938300de0bd1c94a45cab64",
+        "training_rows": 60862,
+        "positive_rows": 10258,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 40.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.25,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 7094,
+            "0.25": 3164
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B025",
+          "scope": "AB",
+          "B": 0.25,
+          "features": "global"
+        },
+        "elapsed_seconds": 156.80183977703564,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Fibrobacter",
+      "candidate": "AB_B050",
+      "primary_eligible": true,
+      "A": {
+        "N": 3084,
+        "P": 806,
+        "AP": 0.4836774427741211,
+        "ROC_AUC": 0.746385754775967,
+        "top5": {
+          "k": 155,
+          "hits": 97,
+          "support_rate": 0.6258064516129033,
+          "recall": 0.12034739454094293,
+          "EF": 2.3945249339630195
+        },
+        "top10": {
+          "k": 309,
+          "hits": 179,
+          "support_rate": 0.5792880258899676,
+          "recall": 0.22208436724565755,
+          "EF": 2.2165313546459804
+        }
+      },
+      "AB": {
+        "N": 3084,
+        "P": 806,
+        "AP": 0.4836774427741211,
+        "ROC_AUC": 0.746385754775967,
+        "top5": {
+          "k": 155,
+          "hits": 97,
+          "support_rate": 0.6258064516129033,
+          "recall": 0.12034739454094293,
+          "EF": 2.3945249339630195
+        },
+        "top10": {
+          "k": 309,
+          "hits": 179,
+          "support_rate": 0.5792880258899676,
+          "recall": 0.22208436724565755,
+          "EF": 2.2165313546459804
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "384e4f268dd06a4f2709dea8e5c3077c87f3b5e5a03405c567cbf94665adc20b",
+        "model_sha256": "ff3c853b0db3522a3547a7583cb98b161cac38c89b1bc5c9f1d18a4628317209",
+        "training_frame_sha256": "452e1081167021f4b1682fc38e414c7cc97178d08f983d14fd3185b4c7e447ca",
+        "sampling_sha256": "e38a5ab2bccd693af9dfc4e37e44693e9ae31db020f171ee8e78f73486a70840",
+        "training_rows": 60862,
+        "positive_rows": 10258,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 7094,
+            "0.5": 3164
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "global"
+        },
+        "elapsed_seconds": 176.70960306795314,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Fibrobacter",
+      "candidate": "AB_B100",
+      "primary_eligible": true,
+      "A": {
+        "N": 3084,
+        "P": 806,
+        "AP": 0.4846122805352473,
+        "ROC_AUC": 0.748239716611803,
+        "top5": {
+          "k": 155,
+          "hits": 98,
+          "support_rate": 0.632258064516129,
+          "recall": 0.12158808933002481,
+          "EF": 2.4192107580244935
+        },
+        "top10": {
+          "k": 309,
+          "hits": 180,
+          "support_rate": 0.5825242718446602,
+          "recall": 0.22332506203473945,
+          "EF": 2.2289142113758458
+        }
+      },
+      "AB": {
+        "N": 3084,
+        "P": 806,
+        "AP": 0.4846122805352473,
+        "ROC_AUC": 0.748239716611803,
+        "top5": {
+          "k": 155,
+          "hits": 98,
+          "support_rate": 0.632258064516129,
+          "recall": 0.12158808933002481,
+          "EF": 2.4192107580244935
+        },
+        "top10": {
+          "k": 309,
+          "hits": 180,
+          "support_rate": 0.5825242718446602,
+          "recall": 0.22332506203473945,
+          "EF": 2.2289142113758458
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "a159759feda22f755de1cca9e282e894a0c855b0acbf31e7dc04f27f13383f93",
+        "model_sha256": "2dd01ac4c69d8844de63179d654a02c6e10d075f4b2f0eef9f8ab5b62cc61ab6",
+        "training_frame_sha256": "8b02173eff5b95732b927650e2f78a7cc04056a89536f39afb609ee59d7b857d",
+        "sampling_sha256": "9f312c79775296b3726ca60487b28c1713582a931cfc5a9b233207f54803cf8b",
+        "training_rows": 60862,
+        "positive_rows": 10258,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 10.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 1.0,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 10258
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B100",
+          "scope": "AB",
+          "B": 1.0,
+          "features": "global"
+        },
+        "elapsed_seconds": 184.28813817701302,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Fibrobacter",
+      "candidate": "AB_FUSION050",
+      "primary_eligible": true,
+      "A": {
+        "N": 3084,
+        "P": 806,
+        "AP": 0.4866422358150525,
+        "ROC_AUC": 0.7493224651810282,
+        "top5": {
+          "k": 155,
+          "hits": 97,
+          "support_rate": 0.6258064516129033,
+          "recall": 0.12034739454094293,
+          "EF": 2.3945249339630195
+        },
+        "top10": {
+          "k": 309,
+          "hits": 175,
+          "support_rate": 0.5663430420711975,
+          "recall": 0.21712158808933002,
+          "EF": 2.166999927726517
+        }
+      },
+      "AB": {
+        "N": 3084,
+        "P": 806,
+        "AP": 0.4866422358150525,
+        "ROC_AUC": 0.7493224651810282,
+        "top5": {
+          "k": 155,
+          "hits": 97,
+          "support_rate": 0.6258064516129033,
+          "recall": 0.12034739454094293,
+          "EF": 2.3945249339630195
+        },
+        "top10": {
+          "k": 309,
+          "hits": 175,
+          "support_rate": 0.5663430420711975,
+          "recall": 0.21712158808933002,
+          "EF": 2.166999927726517
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "cbf628a9c130ae3683f96408e210fbd3654e070a01204f5680b783ca87ca2544",
+        "model_sha256": "479af741d19fb5d5f174f726687d11e1d3f07f33809602fd716fb50bd2b6e9c1",
+        "training_frame_sha256": "452e1081167021f4b1682fc38e414c7cc97178d08f983d14fd3185b4c7e447ca",
+        "sampling_sha256": "e38a5ab2bccd693af9dfc4e37e44693e9ae31db020f171ee8e78f73486a70840",
+        "training_rows": 60862,
+        "positive_rows": 10258,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 7094,
+            "0.5": 3164
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_FUSION050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "fusion"
+        },
+        "elapsed_seconds": 454.7876021938864,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Fibrobacter",
+      "candidate": "A12_clean",
+      "primary_eligible": true,
+      "A": {
+        "N": 3084,
+        "P": 806,
+        "AP": 0.4841718786940873,
+        "ROC_AUC": 0.7433880444515126,
+        "top5": {
+          "k": 155,
+          "hits": 99,
+          "support_rate": 0.6387096774193548,
+          "recall": 0.1228287841191067,
+          "EF": 2.443896582085968
+        },
+        "top10": {
+          "k": 309,
+          "hits": 178,
+          "support_rate": 0.5760517799352751,
+          "recall": 0.22084367245657568,
+          "EF": 2.2041484979161146
+        }
+      },
+      "AB": {
+        "N": 3084,
+        "P": 806,
+        "AP": 0.4841718786940873,
+        "ROC_AUC": 0.7433880444515126,
+        "top5": {
+          "k": 155,
+          "hits": 99,
+          "support_rate": 0.6387096774193548,
+          "recall": 0.1228287841191067,
+          "EF": 2.443896582085968
+        },
+        "top10": {
+          "k": 309,
+          "hits": 178,
+          "support_rate": 0.5760517799352751,
+          "recall": 0.22084367245657568,
+          "EF": 2.2041484979161146
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "dfcaf467e7287acfcd6e57bc963e801a8b36a226a8a755443cb9c7c3a8218444",
+        "model_sha256": "9638ef141b11fcbf2825bda434afe1f8372ead17fd5f62efd2d15f5c9b2a5355",
+        "training_frame_sha256": "053260520ffea86a02522348c1c8e9816f56453f31f44342b949a01697c1247d",
+        "sampling_sha256": "c9c0ed506ca7e1103c729006ae88a270715bab31233eb5169783edebd6b18008",
+        "training_rows": 29006,
+        "positive_rows": 7094,
+        "excluded_ambiguous_rows": 6,
+        "effective_weight_ratio": 10.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 1.0,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 7094
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "A12_clean",
+          "scope": "A",
+          "B": 1.0,
+          "features": "global"
+        },
+        "elapsed_seconds": 69.61246743402444,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Fibrobacter",
+      "candidate": "AB_PC050",
+      "primary_eligible": true,
+      "A": {
+        "N": 3084,
+        "P": 806,
+        "AP": 0.46983874727819147,
+        "ROC_AUC": 0.7337919946320072,
+        "top5": {
+          "k": 155,
+          "hits": 93,
+          "support_rate": 0.6,
+          "recall": 0.11538461538461539,
+          "EF": 2.295781637717121
+        },
+        "top10": {
+          "k": 309,
+          "hits": 175,
+          "support_rate": 0.5663430420711975,
+          "recall": 0.21712158808933002,
+          "EF": 2.166999927726517
+        }
+      },
+      "AB": {
+        "N": 3084,
+        "P": 806,
+        "AP": 0.46983874727819147,
+        "ROC_AUC": 0.7337919946320072,
+        "top5": {
+          "k": 155,
+          "hits": 93,
+          "support_rate": 0.6,
+          "recall": 0.11538461538461539,
+          "EF": 2.295781637717121
+        },
+        "top10": {
+          "k": 309,
+          "hits": 175,
+          "support_rate": 0.5663430420711975,
+          "recall": 0.21712158808933002,
+          "EF": 2.166999927726517
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "e67a7304ef75ce10ca85b3f2fd2b2f4847ca1b62d35e6c9a46310430c048a8ee",
+        "model_sha256": "d3cb45be3981311c8399a7c33136094116024f7d2103dfe8a8b830288c0e1500",
+        "training_frame_sha256": "452e1081167021f4b1682fc38e414c7cc97178d08f983d14fd3185b4c7e447ca",
+        "sampling_sha256": "e38a5ab2bccd693af9dfc4e37e44693e9ae31db020f171ee8e78f73486a70840",
+        "training_rows": 60862,
+        "positive_rows": 10258,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 7094,
+            "0.5": 3164
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_PC050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "physicochemical"
+        },
+        "elapsed_seconds": 95.1160051599145,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Francisella",
+      "candidate": "AB_B025",
+      "primary_eligible": true,
+      "A": {
+        "N": 1420,
+        "P": 483,
+        "AP": 0.4065577203642135,
+        "ROC_AUC": 0.5919203837629896,
+        "top5": {
+          "k": 71,
+          "hits": 32,
+          "support_rate": 0.4507042253521127,
+          "recall": 0.06625258799171843,
+          "EF": 1.3250517598343685
+        },
+        "top10": {
+          "k": 142,
+          "hits": 58,
+          "support_rate": 0.4084507042253521,
+          "recall": 0.12008281573498965,
+          "EF": 1.2008281573498965
+        }
+      },
+      "AB": {
+        "N": 1420,
+        "P": 483,
+        "AP": 0.4065577203642135,
+        "ROC_AUC": 0.5919203837629896,
+        "top5": {
+          "k": 71,
+          "hits": 32,
+          "support_rate": 0.4507042253521127,
+          "recall": 0.06625258799171843,
+          "EF": 1.3250517598343685
+        },
+        "top10": {
+          "k": 142,
+          "hits": 58,
+          "support_rate": 0.4084507042253521,
+          "recall": 0.12008281573498965,
+          "EF": 1.2008281573498965
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "a46f95685ca4b2a8f17750a7c777dc2be5db1e25696d55197ae674e21f48fb91",
+        "model_sha256": "e48c784da841789003220ffe2612c72edf76817e364fc663e3d6817558943522",
+        "training_frame_sha256": "02e3e43aae86f6a80361a2ddcc14b0a0f362005da85356073b014d9524fd8a59",
+        "sampling_sha256": "c6cdafafaca3779bc4576c90596b291cf4dd55a924cadc8da3abde9df4b690da",
+        "training_rows": 61270,
+        "positive_rows": 10220,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 40.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.25,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 7206,
+            "0.25": 3014
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B025",
+          "scope": "AB",
+          "B": 0.25,
+          "features": "global"
+        },
+        "elapsed_seconds": 156.60470902500674,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Francisella",
+      "candidate": "AB_B050",
+      "primary_eligible": true,
+      "A": {
+        "N": 1420,
+        "P": 483,
+        "AP": 0.4116957525122247,
+        "ROC_AUC": 0.597729417041746,
+        "top5": {
+          "k": 71,
+          "hits": 33,
+          "support_rate": 0.4647887323943662,
+          "recall": 0.06832298136645963,
+          "EF": 1.3664596273291925
+        },
+        "top10": {
+          "k": 142,
+          "hits": 62,
+          "support_rate": 0.43661971830985913,
+          "recall": 0.12836438923395446,
+          "EF": 1.2836438923395446
+        }
+      },
+      "AB": {
+        "N": 1420,
+        "P": 483,
+        "AP": 0.4116957525122247,
+        "ROC_AUC": 0.597729417041746,
+        "top5": {
+          "k": 71,
+          "hits": 33,
+          "support_rate": 0.4647887323943662,
+          "recall": 0.06832298136645963,
+          "EF": 1.3664596273291925
+        },
+        "top10": {
+          "k": 142,
+          "hits": 62,
+          "support_rate": 0.43661971830985913,
+          "recall": 0.12836438923395446,
+          "EF": 1.2836438923395446
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "6b5afe27a41e3757174265fa0797b8be1a36a1c4fefd6809218314388816cb3c",
+        "model_sha256": "6bc2c6a77c0fc18ffeb1f2bb389be4cf0c03f77c6099571207ab5e3ba0de6a0b",
+        "training_frame_sha256": "0ace100735177daba5f04f366d8e1c8bb01f29950cd94789f38a8e7ab9188297",
+        "sampling_sha256": "b109a2bef958baf8446fd33429378859e183e6431792e78043f79746435c0f7d",
+        "training_rows": 61270,
+        "positive_rows": 10220,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 7206,
+            "0.5": 3014
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "global"
+        },
+        "elapsed_seconds": 166.09268515207805,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Francisella",
+      "candidate": "AB_B100",
+      "primary_eligible": true,
+      "A": {
+        "N": 1420,
+        "P": 483,
+        "AP": 0.42038841775196223,
+        "ROC_AUC": 0.6061236800413637,
+        "top5": {
+          "k": 71,
+          "hits": 32,
+          "support_rate": 0.4507042253521127,
+          "recall": 0.06625258799171843,
+          "EF": 1.3250517598343685
+        },
+        "top10": {
+          "k": 142,
+          "hits": 63,
+          "support_rate": 0.44366197183098594,
+          "recall": 0.13043478260869565,
+          "EF": 1.3043478260869565
+        }
+      },
+      "AB": {
+        "N": 1420,
+        "P": 483,
+        "AP": 0.42038841775196223,
+        "ROC_AUC": 0.6061236800413637,
+        "top5": {
+          "k": 71,
+          "hits": 32,
+          "support_rate": 0.4507042253521127,
+          "recall": 0.06625258799171843,
+          "EF": 1.3250517598343685
+        },
+        "top10": {
+          "k": 142,
+          "hits": 63,
+          "support_rate": 0.44366197183098594,
+          "recall": 0.13043478260869565,
+          "EF": 1.3043478260869565
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "54023ec725631eae530ff46e52a07144e25eebd530c498306bf01808eb22b2dc",
+        "model_sha256": "f16c3180ff67d8c3352da1dda2b83da7ee2b0487364d6ea29c4f82e1263331b7",
+        "training_frame_sha256": "bedbb404d52d3b35f1aff0ef167835241be071249057c229bfcc579b299817c1",
+        "sampling_sha256": "ebcf9e6e20f59be3936f9fb063e201e25ef85e44c54f6640a50117ae08ca3469",
+        "training_rows": 61270,
+        "positive_rows": 10220,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 10.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 1.0,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 10220
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B100",
+          "scope": "AB",
+          "B": 1.0,
+          "features": "global"
+        },
+        "elapsed_seconds": 184.65416531194933,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Francisella",
+      "candidate": "AB_FUSION050",
+      "primary_eligible": true,
+      "A": {
+        "N": 1420,
+        "P": 483,
+        "AP": 0.4006592998958074,
+        "ROC_AUC": 0.593045069171467,
+        "top5": {
+          "k": 71,
+          "hits": 32,
+          "support_rate": 0.4507042253521127,
+          "recall": 0.06625258799171843,
+          "EF": 1.3250517598343685
+        },
+        "top10": {
+          "k": 142,
+          "hits": 58,
+          "support_rate": 0.4084507042253521,
+          "recall": 0.12008281573498965,
+          "EF": 1.2008281573498965
+        }
+      },
+      "AB": {
+        "N": 1420,
+        "P": 483,
+        "AP": 0.4006592998958074,
+        "ROC_AUC": 0.593045069171467,
+        "top5": {
+          "k": 71,
+          "hits": 32,
+          "support_rate": 0.4507042253521127,
+          "recall": 0.06625258799171843,
+          "EF": 1.3250517598343685
+        },
+        "top10": {
+          "k": 142,
+          "hits": 58,
+          "support_rate": 0.4084507042253521,
+          "recall": 0.12008281573498965,
+          "EF": 1.2008281573498965
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "122b3d042d5470cb6e55597458df503de931841d6e294a62ce9388654e0109f1",
+        "model_sha256": "1405ef214bfc2498e4c8f1aee4caa5369ba67d9c928598ff854c34c6aeda0764",
+        "training_frame_sha256": "0ace100735177daba5f04f366d8e1c8bb01f29950cd94789f38a8e7ab9188297",
+        "sampling_sha256": "b109a2bef958baf8446fd33429378859e183e6431792e78043f79746435c0f7d",
+        "training_rows": 61270,
+        "positive_rows": 10220,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 7206,
+            "0.5": 3014
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_FUSION050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "fusion"
+        },
+        "elapsed_seconds": 526.8840065049008,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Francisella",
+      "candidate": "A12_clean",
+      "primary_eligible": true,
+      "A": {
+        "N": 1420,
+        "P": 483,
+        "AP": 0.37990851673355464,
+        "ROC_AUC": 0.5695216883096795,
+        "top5": {
+          "k": 71,
+          "hits": 26,
+          "support_rate": 0.36619718309859156,
+          "recall": 0.053830227743271224,
+          "EF": 1.0766045548654244
+        },
+        "top10": {
+          "k": 142,
+          "hits": 54,
+          "support_rate": 0.38028169014084506,
+          "recall": 0.11180124223602485,
+          "EF": 1.1180124223602486
+        }
+      },
+      "AB": {
+        "N": 1420,
+        "P": 483,
+        "AP": 0.37990851673355464,
+        "ROC_AUC": 0.5695216883096795,
+        "top5": {
+          "k": 71,
+          "hits": 26,
+          "support_rate": 0.36619718309859156,
+          "recall": 0.053830227743271224,
+          "EF": 1.0766045548654244
+        },
+        "top10": {
+          "k": 142,
+          "hits": 54,
+          "support_rate": 0.38028169014084506,
+          "recall": 0.11180124223602485,
+          "EF": 1.1180124223602486
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "f345f8d51e61d1212d3347a0666a29c244e9d353b2327712bab7d09dc1abe3e3",
+        "model_sha256": "016b6b26b41a781acaca3e93144d776b95a15a8a367ab43adcb29a32b6b45fb6",
+        "training_frame_sha256": "546950bd0778e89d69ae2d04829aa99a9c891143c00ae2926825966c3f8f96a0",
+        "sampling_sha256": "732dc7c2c37d9ac81818c38aaad5e678aaa8a5aac4387bc504308eb726c236f9",
+        "training_rows": 29990,
+        "positive_rows": 7206,
+        "excluded_ambiguous_rows": 6,
+        "effective_weight_ratio": 10.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 1.0,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 7206
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "A12_clean",
+          "scope": "A",
+          "B": 1.0,
+          "features": "global"
+        },
+        "elapsed_seconds": 77.2102919218596,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Francisella",
+      "candidate": "AB_PC050",
+      "primary_eligible": true,
+      "A": {
+        "N": 1420,
+        "P": 483,
+        "AP": 0.44160151854671853,
+        "ROC_AUC": 0.5970996815969207,
+        "top5": {
+          "k": 71,
+          "hits": 43,
+          "support_rate": 0.6056338028169014,
+          "recall": 0.08902691511387163,
+          "EF": 1.7805383022774326
+        },
+        "top10": {
+          "k": 142,
+          "hits": 75,
+          "support_rate": 0.528169014084507,
+          "recall": 0.15527950310559005,
+          "EF": 1.5527950310559004
+        }
+      },
+      "AB": {
+        "N": 1420,
+        "P": 483,
+        "AP": 0.44160151854671853,
+        "ROC_AUC": 0.5970996815969207,
+        "top5": {
+          "k": 71,
+          "hits": 43,
+          "support_rate": 0.6056338028169014,
+          "recall": 0.08902691511387163,
+          "EF": 1.7805383022774326
+        },
+        "top10": {
+          "k": 142,
+          "hits": 75,
+          "support_rate": 0.528169014084507,
+          "recall": 0.15527950310559005,
+          "EF": 1.5527950310559004
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "bc9bfb8b44eb92c58b812fd7fd5f6d94ab9262215fe0a53106308a228a672187",
+        "model_sha256": "c8fb5f302e16a251b7c8919384f59e96b4edd7ba356da89380b07cde522fb89d",
+        "training_frame_sha256": "0ace100735177daba5f04f366d8e1c8bb01f29950cd94789f38a8e7ab9188297",
+        "sampling_sha256": "b109a2bef958baf8446fd33429378859e183e6431792e78043f79746435c0f7d",
+        "training_rows": 61270,
+        "positive_rows": 10220,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 7206,
+            "0.5": 3014
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_PC050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "physicochemical"
+        },
+        "elapsed_seconds": 70.67268815403804,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Neisseria",
+      "candidate": "AB_B025",
+      "primary_eligible": true,
+      "A": {
+        "N": 2106,
+        "P": 188,
+        "AP": 0.2955251621240184,
+        "ROC_AUC": 0.8240437734342065,
+        "top5": {
+          "k": 106,
+          "hits": 42,
+          "support_rate": 0.39622641509433965,
+          "recall": 0.22340425531914893,
+          "EF": 4.438578883982337
+        },
+        "top10": {
+          "k": 211,
+          "hits": 73,
+          "support_rate": 0.3459715639810427,
+          "recall": 0.3882978723404255,
+          "EF": 3.8756176262982756
+        }
+      },
+      "AB": {
+        "N": 2106,
+        "P": 188,
+        "AP": 0.2955251621240184,
+        "ROC_AUC": 0.8240437734342065,
+        "top5": {
+          "k": 106,
+          "hits": 42,
+          "support_rate": 0.39622641509433965,
+          "recall": 0.22340425531914893,
+          "EF": 4.438578883982337
+        },
+        "top10": {
+          "k": 211,
+          "hits": 73,
+          "support_rate": 0.3459715639810427,
+          "recall": 0.3882978723404255,
+          "EF": 3.8756176262982756
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "abdeb5b331f026bb31e8f40d12a3386eae1ba009c3e341d6ae16743e6c312ad4",
+        "model_sha256": "7bd454223f79220290bf68e1a914deebc3278e204be8fa4bdc374c429b95c587",
+        "training_frame_sha256": "72e5170ae4d550028dd1e5e4730f15c5b81d9488b976a78e603639b52a7dce6e",
+        "sampling_sha256": "cf12bd280f639d63a28ce76dcc47b419b03759e92d90fefcdc803bd297580b7e",
+        "training_rows": 54594,
+        "positive_rows": 9284,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 40.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.25,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 6695,
+            "0.25": 2589
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B025",
+          "scope": "AB",
+          "B": 0.25,
+          "features": "global"
+        },
+        "elapsed_seconds": 131.60073402314447,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Neisseria",
+      "candidate": "AB_B050",
+      "primary_eligible": true,
+      "A": {
+        "N": 2106,
+        "P": 188,
+        "AP": 0.30041971168870946,
+        "ROC_AUC": 0.8297844607636502,
+        "top5": {
+          "k": 106,
+          "hits": 43,
+          "support_rate": 0.4056603773584906,
+          "recall": 0.22872340425531915,
+          "EF": 4.544259333600963
+        },
+        "top10": {
+          "k": 211,
+          "hits": 73,
+          "support_rate": 0.3459715639810427,
+          "recall": 0.3882978723404255,
+          "EF": 3.8756176262982756
+        }
+      },
+      "AB": {
+        "N": 2106,
+        "P": 188,
+        "AP": 0.30041971168870946,
+        "ROC_AUC": 0.8297844607636502,
+        "top5": {
+          "k": 106,
+          "hits": 43,
+          "support_rate": 0.4056603773584906,
+          "recall": 0.22872340425531915,
+          "EF": 4.544259333600963
+        },
+        "top10": {
+          "k": 211,
+          "hits": 73,
+          "support_rate": 0.3459715639810427,
+          "recall": 0.3882978723404255,
+          "EF": 3.8756176262982756
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "3fa0924cba1f34b4615609e1816ad9af484bfa5d148b2228d751f23b07519a24",
+        "model_sha256": "e3c7f41069453827516545b90d4d139fe29a2169852181f45e4cb633dd345d11",
+        "training_frame_sha256": "9185fa0dbbce57106144692501300caa3d94d2c3045f9c628ff424c85589ebf9",
+        "sampling_sha256": "05efcf883457dd46e7789b4408081fb9ce5693e70142c8f005569623bf4bb43a",
+        "training_rows": 54594,
+        "positive_rows": 9284,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 6695,
+            "0.5": 2589
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "global"
+        },
+        "elapsed_seconds": 167.31606704904698,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Neisseria",
+      "candidate": "AB_B100",
+      "primary_eligible": true,
+      "A": {
+        "N": 2106,
+        "P": 188,
+        "AP": 0.30978700365191847,
+        "ROC_AUC": 0.836570674239567,
+        "top5": {
+          "k": 106,
+          "hits": 44,
+          "support_rate": 0.41509433962264153,
+          "recall": 0.23404255319148937,
+          "EF": 4.64993978321959
+        },
+        "top10": {
+          "k": 211,
+          "hits": 77,
+          "support_rate": 0.36492890995260663,
+          "recall": 0.4095744680851064,
+          "EF": 4.0879802359584545
+        }
+      },
+      "AB": {
+        "N": 2106,
+        "P": 188,
+        "AP": 0.30978700365191847,
+        "ROC_AUC": 0.836570674239567,
+        "top5": {
+          "k": 106,
+          "hits": 44,
+          "support_rate": 0.41509433962264153,
+          "recall": 0.23404255319148937,
+          "EF": 4.64993978321959
+        },
+        "top10": {
+          "k": 211,
+          "hits": 77,
+          "support_rate": 0.36492890995260663,
+          "recall": 0.4095744680851064,
+          "EF": 4.0879802359584545
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "9ea263a91a19b083cbac8cfdb920e1202fa561382efdd3ab3c8e95eec4e45343",
+        "model_sha256": "702c072af02a58d231cabbc44f1ed63a5b85f2da2bfbe84a1a255ee5fa15675b",
+        "training_frame_sha256": "bbf222ccdcf717411cd2c14a2b7b2b69989b291cf25e2aac9eddfbe704ad4212",
+        "sampling_sha256": "d1252e42e9c6cd3c30303bf943b0f222c82167ceb27506161343b4f9fd87a6a4",
+        "training_rows": 54594,
+        "positive_rows": 9284,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 10.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 1.0,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 9284
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B100",
+          "scope": "AB",
+          "B": 1.0,
+          "features": "global"
+        },
+        "elapsed_seconds": 207.83056398597546,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Neisseria",
+      "candidate": "AB_FUSION050",
+      "primary_eligible": true,
+      "A": {
+        "N": 2106,
+        "P": 188,
+        "AP": 0.3046545383363681,
+        "ROC_AUC": 0.8297927806003593,
+        "top5": {
+          "k": 106,
+          "hits": 38,
+          "support_rate": 0.3584905660377358,
+          "recall": 0.20212765957446807,
+          "EF": 4.015857085507828
+        },
+        "top10": {
+          "k": 211,
+          "hits": 75,
+          "support_rate": 0.35545023696682465,
+          "recall": 0.39893617021276595,
+          "EF": 3.9817989311283655
+        }
+      },
+      "AB": {
+        "N": 2106,
+        "P": 188,
+        "AP": 0.3046545383363681,
+        "ROC_AUC": 0.8297927806003593,
+        "top5": {
+          "k": 106,
+          "hits": 38,
+          "support_rate": 0.3584905660377358,
+          "recall": 0.20212765957446807,
+          "EF": 4.015857085507828
+        },
+        "top10": {
+          "k": 211,
+          "hits": 75,
+          "support_rate": 0.35545023696682465,
+          "recall": 0.39893617021276595,
+          "EF": 3.9817989311283655
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "7658598b7a694f408d110aa66152093e4ab1a897f5771382f0d2e1a0e4557560",
+        "model_sha256": "db5b7e48ffa24f49e5e5447a11b168887fe3e8ed8b9a6b309d487d8a408c8a5b",
+        "training_frame_sha256": "9185fa0dbbce57106144692501300caa3d94d2c3045f9c628ff424c85589ebf9",
+        "sampling_sha256": "05efcf883457dd46e7789b4408081fb9ce5693e70142c8f005569623bf4bb43a",
+        "training_rows": 54594,
+        "positive_rows": 9284,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 6695,
+            "0.5": 2589
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_FUSION050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "fusion"
+        },
+        "elapsed_seconds": 342.5083512889687,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Neisseria",
+      "candidate": "A12_clean",
+      "primary_eligible": true,
+      "A": {
+        "N": 2106,
+        "P": 188,
+        "AP": 0.29801528650310316,
+        "ROC_AUC": 0.8400871918887137,
+        "top5": {
+          "k": 106,
+          "hits": 40,
+          "support_rate": 0.37735849056603776,
+          "recall": 0.2127659574468085,
+          "EF": 4.227217984745082
+        },
+        "top10": {
+          "k": 211,
+          "hits": 75,
+          "support_rate": 0.35545023696682465,
+          "recall": 0.39893617021276595,
+          "EF": 3.9817989311283655
+        }
+      },
+      "AB": {
+        "N": 2106,
+        "P": 188,
+        "AP": 0.29801528650310316,
+        "ROC_AUC": 0.8400871918887137,
+        "top5": {
+          "k": 106,
+          "hits": 40,
+          "support_rate": 0.37735849056603776,
+          "recall": 0.2127659574468085,
+          "EF": 4.227217984745082
+        },
+        "top10": {
+          "k": 211,
+          "hits": 75,
+          "support_rate": 0.35545023696682465,
+          "recall": 0.39893617021276595,
+          "EF": 3.9817989311283655
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "874dea12e456588ad857d53ce032f668b959118f741585fd0e5b50eb5915f31d",
+        "model_sha256": "a0046bd68b0fda1d8e708ed784c05c69ed942c966796debb0b1d43ccfc0e2077",
+        "training_frame_sha256": "9691991e9787fc81a14a6c09dc914bc183f568cfb8147d7187bd9eec9a755feb",
+        "sampling_sha256": "ca472e44fcc1dc0efebe6a291d5d11201f99878d58b0c29b2751a7928ec5c818",
+        "training_rows": 26956,
+        "positive_rows": 6695,
+        "excluded_ambiguous_rows": 6,
+        "effective_weight_ratio": 10.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 1.0,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 6695
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "A12_clean",
+          "scope": "A",
+          "B": 1.0,
+          "features": "global"
+        },
+        "elapsed_seconds": 62.909516622079536,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Neisseria",
+      "candidate": "AB_PC050",
+      "primary_eligible": true,
+      "A": {
+        "N": 2106,
+        "P": 188,
+        "AP": 0.307003895142636,
+        "ROC_AUC": 0.7979999112550751,
+        "top5": {
+          "k": 106,
+          "hits": 39,
+          "support_rate": 0.36792452830188677,
+          "recall": 0.2074468085106383,
+          "EF": 4.121537535126455
+        },
+        "top10": {
+          "k": 211,
+          "hits": 76,
+          "support_rate": 0.36018957345971564,
+          "recall": 0.40425531914893614,
+          "EF": 4.03488958354341
+        }
+      },
+      "AB": {
+        "N": 2106,
+        "P": 188,
+        "AP": 0.307003895142636,
+        "ROC_AUC": 0.7979999112550751,
+        "top5": {
+          "k": 106,
+          "hits": 39,
+          "support_rate": 0.36792452830188677,
+          "recall": 0.2074468085106383,
+          "EF": 4.121537535126455
+        },
+        "top10": {
+          "k": 211,
+          "hits": 76,
+          "support_rate": 0.36018957345971564,
+          "recall": 0.40425531914893614,
+          "EF": 4.03488958354341
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "9d0a5ae1fee3ebe79c6f2c3a16cd54738f1a4d1c35ba30e577f4147eeddb8996",
+        "model_sha256": "ad456ca0d1a2467a52e4ad556f3bce20911d5286853846e06d827cc5e9e5b86e",
+        "training_frame_sha256": "9185fa0dbbce57106144692501300caa3d94d2c3045f9c628ff424c85589ebf9",
+        "sampling_sha256": "05efcf883457dd46e7789b4408081fb9ce5693e70142c8f005569623bf4bb43a",
+        "training_rows": 54594,
+        "positive_rows": 9284,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 6695,
+            "0.5": 2589
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_PC050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "physicochemical"
+        },
+        "elapsed_seconds": 63.23900182498619,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Pseudomonas",
+      "candidate": "AB_B025",
+      "primary_eligible": true,
+      "A": {
+        "N": 5562,
+        "P": 1633,
+        "AP": 0.5275300391982369,
+        "ROC_AUC": 0.745090637442903,
+        "top5": {
+          "k": 279,
+          "hits": 192,
+          "support_rate": 0.6881720430107527,
+          "recall": 0.11757501530924679,
+          "EF": 2.343914821326275
+        },
+        "top10": {
+          "k": 557,
+          "hits": 339,
+          "support_rate": 0.6086175942549371,
+          "recall": 0.20759338640538885,
+          "EF": 2.072952271430472
+        }
+      },
+      "AB": {
+        "N": 5562,
+        "P": 1686,
+        "AP": 0.5372593010939128,
+        "ROC_AUC": 0.7444701830285714,
+        "top5": {
+          "k": 279,
+          "hits": 194,
+          "support_rate": 0.6953405017921147,
+          "recall": 0.11506524317912219,
+          "EF": 2.293881299506371
+        },
+        "top10": {
+          "k": 557,
+          "hits": 347,
+          "support_rate": 0.6229802513464991,
+          "recall": 0.20581257413997628,
+          "EF": 2.0551697259722586
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "514db9350566f67e58e9b511b87fd6e2c34751ac3c13b57bae23a22ec99cab9d",
+        "model_sha256": "dba776847e3b3227fb5fd2f8669ac705cf82bde523cb87580bada051293a0c95",
+        "training_frame_sha256": "d9c9b49d0b925d2792ba88cd5095b80d52d4b6c2492b6d833721c88bc7dd88e3",
+        "sampling_sha256": "952d270b18e77a976c1ccd18f6af5267566df5b83dac9e1d6430fe7f1959aafa",
+        "training_rows": 37636,
+        "positive_rows": 5623,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 40.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.25,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 4637,
+            "0.25": 986
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B025",
+          "scope": "AB",
+          "B": 0.25,
+          "features": "global"
+        },
+        "elapsed_seconds": 66.048501590034,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Pseudomonas",
+      "candidate": "AB_B050",
+      "primary_eligible": true,
+      "A": {
+        "N": 5562,
+        "P": 1633,
+        "AP": 0.5297022652598647,
+        "ROC_AUC": 0.7468382840115042,
+        "top5": {
+          "k": 279,
+          "hits": 193,
+          "support_rate": 0.6917562724014337,
+          "recall": 0.11818738518064911,
+          "EF": 2.3561227110206824
+        },
+        "top10": {
+          "k": 557,
+          "hits": 341,
+          "support_rate": 0.6122082585278277,
+          "recall": 0.2088181261481935,
+          "EF": 2.085182078341566
+        }
+      },
+      "AB": {
+        "N": 5562,
+        "P": 1686,
+        "AP": 0.5393213131936517,
+        "ROC_AUC": 0.7461083015962207,
+        "top5": {
+          "k": 279,
+          "hits": 195,
+          "support_rate": 0.6989247311827957,
+          "recall": 0.11565836298932385,
+          "EF": 2.305705429916198
+        },
+        "top10": {
+          "k": 557,
+          "hits": 349,
+          "support_rate": 0.6265709156193896,
+          "recall": 0.2069988137603796,
+          "EF": 2.0670150846233954
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "c1c5c11bac331638eabb57dbe6e7b3e4a378ac210ccf15440604d5cd5c561154",
+        "model_sha256": "6630123c747742f9d73468e91e8c9fe4bf5821e4150248b548bc69953a44348d",
+        "training_frame_sha256": "90184aad6e5d7e31c448dcb1a759d2cb47200c54f5d5a7b5d68ec2fd21bffd63",
+        "sampling_sha256": "b2938b0792eb8835fcd2651f768786c8b321de9b26a20d5c80d20cf8c62dbd55",
+        "training_rows": 37636,
+        "positive_rows": 5623,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 4637,
+            "0.5": 986
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "global"
+        },
+        "elapsed_seconds": 116.84686020994559,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Pseudomonas",
+      "candidate": "AB_B100",
+      "primary_eligible": true,
+      "A": {
+        "N": 5562,
+        "P": 1633,
+        "AP": 0.532234563506204,
+        "ROC_AUC": 0.7484084072195742,
+        "top5": {
+          "k": 279,
+          "hits": 196,
+          "support_rate": 0.7025089605734767,
+          "recall": 0.1200244947948561,
+          "EF": 2.3927463801039055
+        },
+        "top10": {
+          "k": 557,
+          "hits": 337,
+          "support_rate": 0.6050269299820467,
+          "recall": 0.2063686466625842,
+          "EF": 2.060722464519378
+        }
+      },
+      "AB": {
+        "N": 5562,
+        "P": 1686,
+        "AP": 0.5416645266888722,
+        "ROC_AUC": 0.7475559056737511,
+        "top5": {
+          "k": 279,
+          "hits": 198,
+          "support_rate": 0.7096774193548387,
+          "recall": 0.11743772241992882,
+          "EF": 2.3411778211456777
+        },
+        "top10": {
+          "k": 557,
+          "hits": 344,
+          "support_rate": 0.6175942549371634,
+          "recall": 0.2040332147093713,
+          "EF": 2.037401687995553
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "469dc7b364f10423a5384f0f5fe97b382dec38c89f5b7668d7a5c205ddcbb97e",
+        "model_sha256": "22c746fce4fc1e45c2043077bda0471c51d2d0c108f514df0dccacd6349b0642",
+        "training_frame_sha256": "4dffb84c8c74612bf652e684c49c25713bdf280d2e206b1ba680163424ee77dc",
+        "sampling_sha256": "aa20d215fc3ddd29513d806217372a73e461017e742c932e2075e99cacb3fa3b",
+        "training_rows": 37636,
+        "positive_rows": 5623,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 10.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 1.0,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 5623
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B100",
+          "scope": "AB",
+          "B": 1.0,
+          "features": "global"
+        },
+        "elapsed_seconds": 79.38569842698053,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Pseudomonas",
+      "candidate": "AB_FUSION050",
+      "primary_eligible": true,
+      "A": {
+        "N": 5562,
+        "P": 1633,
+        "AP": 0.5374918276283862,
+        "ROC_AUC": 0.7492004824770104,
+        "top5": {
+          "k": 279,
+          "hits": 181,
+          "support_rate": 0.6487455197132617,
+          "recall": 0.11083894672382119,
+          "EF": 2.2096280346877903
+        },
+        "top10": {
+          "k": 557,
+          "hits": 341,
+          "support_rate": 0.6122082585278277,
+          "recall": 0.2088181261481935,
+          "EF": 2.085182078341566
+        }
+      },
+      "AB": {
+        "N": 5562,
+        "P": 1686,
+        "AP": 0.5471268165007346,
+        "ROC_AUC": 0.7489778017718918,
+        "top5": {
+          "k": 279,
+          "hits": 184,
+          "support_rate": 0.6594982078853047,
+          "recall": 0.10913404507710557,
+          "EF": 2.1756399954081047
+        },
+        "top10": {
+          "k": 557,
+          "hits": 348,
+          "support_rate": 0.6247755834829444,
+          "recall": 0.20640569395017794,
+          "EF": 2.061092405297827
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "33cf9b35d377064b18310af4108d020dff0c450ac211e38441d115878eff7e4d",
+        "model_sha256": "a8634708c1ef768707007a4ff2fd5d6234ae237d8e0562de10feae9cf5b1279e",
+        "training_frame_sha256": "90184aad6e5d7e31c448dcb1a759d2cb47200c54f5d5a7b5d68ec2fd21bffd63",
+        "sampling_sha256": "b2938b0792eb8835fcd2651f768786c8b321de9b26a20d5c80d20cf8c62dbd55",
+        "training_rows": 37636,
+        "positive_rows": 5623,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 4637,
+            "0.5": 986
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_FUSION050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "fusion"
+        },
+        "elapsed_seconds": 224.1762132740114,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Pseudomonas",
+      "candidate": "A12_clean",
+      "primary_eligible": true,
+      "A": {
+        "N": 5562,
+        "P": 1633,
+        "AP": 0.5383104138308497,
+        "ROC_AUC": 0.7557298820755488,
+        "top5": {
+          "k": 279,
+          "hits": 191,
+          "support_rate": 0.6845878136200717,
+          "recall": 0.11696264543784446,
+          "EF": 2.3317069316318673
+        },
+        "top10": {
+          "k": 557,
+          "hits": 346,
+          "support_rate": 0.6211849192100538,
+          "recall": 0.21187997550520515,
+          "EF": 2.1157565956193016
+        }
+      },
+      "AB": {
+        "N": 5562,
+        "P": 1686,
+        "AP": 0.5482998804482678,
+        "ROC_AUC": 0.7557477227014925,
+        "top5": {
+          "k": 279,
+          "hits": 194,
+          "support_rate": 0.6953405017921147,
+          "recall": 0.11506524317912219,
+          "EF": 2.293881299506371
+        },
+        "top10": {
+          "k": 557,
+          "hits": 352,
+          "support_rate": 0.6319569120287253,
+          "recall": 0.20877817319098457,
+          "EF": 2.0847831226001006
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "5d08ec82bbade87dfaccbb2303d5d9b8f4c10ddecdecf135f41ff5357bd1839e",
+        "model_sha256": "7ad57731df002de8913da78a0a0f3685379b8dfd136e919f5d91a906e73afc28",
+        "training_frame_sha256": "d64ada2c3b17e712b3e157a9c6ec41710324b3cfe5ae9ce68ea79846b2b0e417",
+        "sampling_sha256": "cfde00604e06b44e8b17b374c9f80133c02451aed87643499fc3bc670ba2783c",
+        "training_rows": 18865,
+        "positive_rows": 4637,
+        "excluded_ambiguous_rows": 6,
+        "effective_weight_ratio": 10.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 1.0,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 4637
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "A12_clean",
+          "scope": "A",
+          "B": 1.0,
+          "features": "global"
+        },
+        "elapsed_seconds": 60.843133450020105,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Pseudomonas",
+      "candidate": "AB_PC050",
+      "primary_eligible": true,
+      "A": {
+        "N": 5562,
+        "P": 1633,
+        "AP": 0.5457040840723457,
+        "ROC_AUC": 0.7544995314100233,
+        "top5": {
+          "k": 279,
+          "hits": 193,
+          "support_rate": 0.6917562724014337,
+          "recall": 0.11818738518064911,
+          "EF": 2.3561227110206824
+        },
+        "top10": {
+          "k": 557,
+          "hits": 348,
+          "support_rate": 0.6247755834829444,
+          "recall": 0.2131047152480098,
+          "EF": 2.127986402530396
+        }
+      },
+      "AB": {
+        "N": 5562,
+        "P": 1686,
+        "AP": 0.5547569560980133,
+        "ROC_AUC": 0.7548736514022478,
+        "top5": {
+          "k": 279,
+          "hits": 194,
+          "support_rate": 0.6953405017921147,
+          "recall": 0.11506524317912219,
+          "EF": 2.293881299506371
+        },
+        "top10": {
+          "k": 557,
+          "hits": 352,
+          "support_rate": 0.6319569120287253,
+          "recall": 0.20877817319098457,
+          "EF": 2.0847831226001006
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "3d8cb0c8108c76d418d8d53320e76b9ee25434f94b61b579727abe80500cfefb",
+        "model_sha256": "af2a21d3fb94a0c9338c1c381aecde137f971c0487861eb4842d2fd05917bee6",
+        "training_frame_sha256": "90184aad6e5d7e31c448dcb1a759d2cb47200c54f5d5a7b5d68ec2fd21bffd63",
+        "sampling_sha256": "b2938b0792eb8835fcd2651f768786c8b321de9b26a20d5c80d20cf8c62dbd55",
+        "training_rows": 37636,
+        "positive_rows": 5623,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 4637,
+            "0.5": 986
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_PC050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "physicochemical"
+        },
+        "elapsed_seconds": 52.3632792069111,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Shigella",
+      "candidate": "AB_B025",
+      "primary_eligible": true,
+      "A": {
+        "N": 7168,
+        "P": 39,
+        "AP": 0.04678918972244503,
+        "ROC_AUC": 0.845858915013074,
+        "top5": {
+          "k": 359,
+          "hits": 17,
+          "support_rate": 0.04735376044568245,
+          "recall": 0.4358974358974359,
+          "EF": 8.703378330119278
+        },
+        "top10": {
+          "k": 717,
+          "hits": 26,
+          "support_rate": 0.03626220362622036,
+          "recall": 0.6666666666666666,
+          "EF": 6.664807066480707
+        }
+      },
+      "AB": {
+        "N": 7168,
+        "P": 145,
+        "AP": 0.1297482034277747,
+        "ROC_AUC": 0.8135633165903164,
+        "top5": {
+          "k": 359,
+          "hits": 56,
+          "support_rate": 0.15598885793871867,
+          "recall": 0.38620689655172413,
+          "EF": 7.71122850830852
+        },
+        "top10": {
+          "k": 717,
+          "hits": 77,
+          "support_rate": 0.10739191073919108,
+          "recall": 0.5310344827586206,
+          "EF": 5.308863559851873
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "3e57dd25dc568ba0a6f5effab3ee2b114ea7896b0f9e1952bc58045b76ac51db",
+        "model_sha256": "4d1eaa0ec7138b9a5c4e6438aef235e9aa90ecad71ce937aead02255296c73c9",
+        "training_frame_sha256": "5ef0cc7d2b2d1c6108068fabd50f0bd2d0bcfb6222f2e438f807bf73c32b82ae",
+        "sampling_sha256": "6cbd9923f52b9a823f1d6b91263c9355aea4bc2ce6c387d139b9bb6a6fc2cbcf",
+        "training_rows": 35617,
+        "positive_rows": 6559,
+        "excluded_ambiguous_rows": 8,
+        "effective_weight_ratio": 40.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.25,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 4694,
+            "0.25": 1865
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B025",
+          "scope": "AB",
+          "B": 0.25,
+          "features": "global"
+        },
+        "elapsed_seconds": 133.6522763001267,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Shigella",
+      "candidate": "AB_B050",
+      "primary_eligible": true,
+      "A": {
+        "N": 7168,
+        "P": 39,
+        "AP": 0.04934294734345033,
+        "ROC_AUC": 0.8562750196920488,
+        "top5": {
+          "k": 359,
+          "hits": 17,
+          "support_rate": 0.04735376044568245,
+          "recall": 0.4358974358974359,
+          "EF": 8.703378330119278
+        },
+        "top10": {
+          "k": 717,
+          "hits": 26,
+          "support_rate": 0.03626220362622036,
+          "recall": 0.6666666666666666,
+          "EF": 6.664807066480707
+        }
+      },
+      "AB": {
+        "N": 7168,
+        "P": 145,
+        "AP": 0.13451987608683935,
+        "ROC_AUC": 0.8191695267274521,
+        "top5": {
+          "k": 359,
+          "hits": 57,
+          "support_rate": 0.15877437325905291,
+          "recall": 0.3931034482758621,
+          "EF": 7.848929017385457
+        },
+        "top10": {
+          "k": 717,
+          "hits": 77,
+          "support_rate": 0.10739191073919108,
+          "recall": 0.5310344827586206,
+          "EF": 5.308863559851873
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "c2492327b013d07b2c2fc5aa734d87f8ee98154e823f3102a3118c2aabadb38d",
+        "model_sha256": "46f10c7de673c7b0291c04b776ae9d866a28799dddf7a38d1db81a69e58f69b9",
+        "training_frame_sha256": "50663c38cf8ae0af9e87ba26dfe24f15d3a55ccc73aeeae2ef4c53bdb746e456",
+        "sampling_sha256": "b880a676feb3a313c71dfb2df217b6e8d7d77235b72f9242b68053bff0626211",
+        "training_rows": 35617,
+        "positive_rows": 6559,
+        "excluded_ambiguous_rows": 8,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 4694,
+            "0.5": 1865
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "global"
+        },
+        "elapsed_seconds": 93.91278682416305,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Shigella",
+      "candidate": "AB_B100",
+      "primary_eligible": true,
+      "A": {
+        "N": 7168,
+        "P": 39,
+        "AP": 0.05065973434906102,
+        "ROC_AUC": 0.8686801112106204,
+        "top5": {
+          "k": 359,
+          "hits": 21,
+          "support_rate": 0.0584958217270195,
+          "recall": 0.5384615384615384,
+          "EF": 10.751232054853224
+        },
+        "top10": {
+          "k": 717,
+          "hits": 28,
+          "support_rate": 0.03905160390516039,
+          "recall": 0.717948717948718,
+          "EF": 7.177484533133069
+        }
+      },
+      "AB": {
+        "N": 7168,
+        "P": 145,
+        "AP": 0.1357691570594958,
+        "ROC_AUC": 0.8251862108245321,
+        "top5": {
+          "k": 359,
+          "hits": 59,
+          "support_rate": 0.16434540389972144,
+          "recall": 0.4068965517241379,
+          "EF": 8.124330035539332
+        },
+        "top10": {
+          "k": 717,
+          "hits": 82,
+          "support_rate": 0.11436541143654114,
+          "recall": 0.5655172413793104,
+          "EF": 5.653594959842254
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "e105cea1676d5739dc8789f66eb1a33ddfcb7f8f1e8b6d8493f84c8f750bdce7",
+        "model_sha256": "25ff912ae838588947d15901941487a8d84c16ca72d76a4872891302e38c3b07",
+        "training_frame_sha256": "818524a1e171e971832e3bbaa06dc649164b685644c6df21e665ad307a96d965",
+        "sampling_sha256": "5a9309062abf5fcbc8197d2b292010b153b9ac9a52f7b915c3f4bbd50461fcae",
+        "training_rows": 35617,
+        "positive_rows": 6559,
+        "excluded_ambiguous_rows": 8,
+        "effective_weight_ratio": 10.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 1.0,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 6559
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B100",
+          "scope": "AB",
+          "B": 1.0,
+          "features": "global"
+        },
+        "elapsed_seconds": 159.96283335098997,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Shigella",
+      "candidate": "AB_FUSION050",
+      "primary_eligible": true,
+      "A": {
+        "N": 7168,
+        "P": 39,
+        "AP": 0.04291434911081678,
+        "ROC_AUC": 0.8308210235549274,
+        "top5": {
+          "k": 359,
+          "hits": 17,
+          "support_rate": 0.04735376044568245,
+          "recall": 0.4358974358974359,
+          "EF": 8.703378330119278
+        },
+        "top10": {
+          "k": 717,
+          "hits": 24,
+          "support_rate": 0.03347280334728033,
+          "recall": 0.6153846153846154,
+          "EF": 6.152129599828345
+        }
+      },
+      "AB": {
+        "N": 7168,
+        "P": 145,
+        "AP": 0.1233331381453949,
+        "ROC_AUC": 0.7950919883928178,
+        "top5": {
+          "k": 359,
+          "hits": 57,
+          "support_rate": 0.15877437325905291,
+          "recall": 0.3931034482758621,
+          "EF": 7.848929017385457
+        },
+        "top10": {
+          "k": 717,
+          "hits": 72,
+          "support_rate": 0.100418410041841,
+          "recall": 0.496551724137931,
+          "EF": 4.964132159861491
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "5450e4846786bf33068f6fa6af476d28658e5023c96b58253d081aeb37e25238",
+        "model_sha256": "b0fbdc20e44a672899ae6e45e867a0931e5ea0bef465a653af8d778912bef04b",
+        "training_frame_sha256": "50663c38cf8ae0af9e87ba26dfe24f15d3a55ccc73aeeae2ef4c53bdb746e456",
+        "sampling_sha256": "b880a676feb3a313c71dfb2df217b6e8d7d77235b72f9242b68053bff0626211",
+        "training_rows": 35617,
+        "positive_rows": 6559,
+        "excluded_ambiguous_rows": 8,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 4694,
+            "0.5": 1865
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_FUSION050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "fusion"
+        },
+        "elapsed_seconds": 221.8560069310479,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Shigella",
+      "candidate": "A12_clean",
+      "primary_eligible": true,
+      "A": {
+        "N": 7168,
+        "P": 39,
+        "AP": 0.05134087590585243,
+        "ROC_AUC": 0.8510741607950192,
+        "top5": {
+          "k": 359,
+          "hits": 21,
+          "support_rate": 0.0584958217270195,
+          "recall": 0.5384615384615384,
+          "EF": 10.751232054853224
+        },
+        "top10": {
+          "k": 717,
+          "hits": 28,
+          "support_rate": 0.03905160390516039,
+          "recall": 0.717948717948718,
+          "EF": 7.177484533133069
+        }
+      },
+      "AB": {
+        "N": 7168,
+        "P": 145,
+        "AP": 0.1445206127160965,
+        "ROC_AUC": 0.8219387529643977,
+        "top5": {
+          "k": 359,
+          "hits": 60,
+          "support_rate": 0.1671309192200557,
+          "recall": 0.41379310344827586,
+          "EF": 8.262030544616271
+        },
+        "top10": {
+          "k": 717,
+          "hits": 79,
+          "support_rate": 0.1101813110181311,
+          "recall": 0.5448275862068965,
+          "EF": 5.446756119848025
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "de6a5022a28d7c45ceab6ac257c4c4fcfb0918698d8b5c1675f18eae3a1826e8",
+        "model_sha256": "012d44032bda724b33bd9025bff0858961f8a87ad0bc144e38c8f07aa794bfca",
+        "training_frame_sha256": "80785ad0f385eaf4b6b52aafdb2611a0cf66f374794b4ef970144cd483016caa",
+        "sampling_sha256": "cc4482ec0dd14557a1fc12d4cd38f0104151fbeb90ec00f7eb27a9eb209d0320",
+        "training_rows": 17475,
+        "positive_rows": 4694,
+        "excluded_ambiguous_rows": 5,
+        "effective_weight_ratio": 10.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 1.0,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 4694
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "A12_clean",
+          "scope": "A",
+          "B": 1.0,
+          "features": "global"
+        },
+        "elapsed_seconds": 44.77739414595999,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Shigella",
+      "candidate": "AB_PC050",
+      "primary_eligible": true,
+      "A": {
+        "N": 7168,
+        "P": 39,
+        "AP": 0.05962022274545327,
+        "ROC_AUC": 0.8051728044714438,
+        "top5": {
+          "k": 359,
+          "hits": 17,
+          "support_rate": 0.04735376044568245,
+          "recall": 0.4358974358974359,
+          "EF": 8.703378330119278
+        },
+        "top10": {
+          "k": 717,
+          "hits": 24,
+          "support_rate": 0.03347280334728033,
+          "recall": 0.6153846153846154,
+          "EF": 6.152129599828345
+        }
+      },
+      "AB": {
+        "N": 7168,
+        "P": 145,
+        "AP": 0.12028598918291647,
+        "ROC_AUC": 0.7430148232163286,
+        "top5": {
+          "k": 359,
+          "hits": 52,
+          "support_rate": 0.14484679665738162,
+          "recall": 0.3586206896551724,
+          "EF": 7.160426472000768
+        },
+        "top10": {
+          "k": 717,
+          "hits": 68,
+          "support_rate": 0.09483960948396095,
+          "recall": 0.4689655172413793,
+          "EF": 4.688347039869186
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "2d49fb0e4a40d4027e10bb0bd48af601ffa6af624418260096672fb1aa22a4dc",
+        "model_sha256": "198cdd241b23b528fc94de5c6fc85572d506af4ce0bf451f09898e64a9bc0543",
+        "training_frame_sha256": "50663c38cf8ae0af9e87ba26dfe24f15d3a55ccc73aeeae2ef4c53bdb746e456",
+        "sampling_sha256": "b880a676feb3a313c71dfb2df217b6e8d7d77235b72f9242b68053bff0626211",
+        "training_rows": 35617,
+        "positive_rows": 6559,
+        "excluded_ambiguous_rows": 8,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 4694,
+            "0.5": 1865
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_PC050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "physicochemical"
+        },
+        "elapsed_seconds": 39.16862672101706,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Xanthomonas",
+      "candidate": "AB_B025",
+      "primary_eligible": true,
+      "A": {
+        "N": 4354,
+        "P": 559,
+        "AP": 0.46566667518015886,
+        "ROC_AUC": 0.8272338379517348,
+        "top5": {
+          "k": 218,
+          "hits": 141,
+          "support_rate": 0.6467889908256881,
+          "recall": 0.2522361359570662,
+          "EF": 5.037780440170028
+        },
+        "top10": {
+          "k": 436,
+          "hits": 229,
+          "support_rate": 0.5252293577981652,
+          "recall": 0.40966010733452596,
+          "EF": 4.090963548932399
+        }
+      },
+      "AB": {
+        "N": 4354,
+        "P": 560,
+        "AP": 0.46514159126751564,
+        "ROC_AUC": 0.8262284434068831,
+        "top5": {
+          "k": 218,
+          "hits": 141,
+          "support_rate": 0.6467889908256881,
+          "recall": 0.2517857142857143,
+          "EF": 5.028784403669725
+        },
+        "top10": {
+          "k": 436,
+          "hits": 229,
+          "support_rate": 0.5252293577981652,
+          "recall": 0.4089285714285714,
+          "EF": 4.083658256880734
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "63914966e6b8d97b34e0adbfbeda010e75cfaba0a3098314e5b5d48e49182e04",
+        "model_sha256": "60467cceb9ffbcf68bd249d118a56493198158a7e2bbe8439843fd6d9b2eadf1",
+        "training_frame_sha256": "3fadc94df3cfd07fe7203ef7c05ff249428e5600763e0e4755fa881ece6c84db",
+        "sampling_sha256": "fc6a0207b031bbfc8d9ced81202b676bb059a16b9e3c8610a6533f806796719d",
+        "training_rows": 45701,
+        "positive_rows": 7440,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 40.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.25,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 5393,
+            "0.25": 2047
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B025",
+          "scope": "AB",
+          "B": 0.25,
+          "features": "global"
+        },
+        "elapsed_seconds": 96.81712431297638,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Xanthomonas",
+      "candidate": "AB_B050",
+      "primary_eligible": true,
+      "A": {
+        "N": 4354,
+        "P": 559,
+        "AP": 0.47104160969260545,
+        "ROC_AUC": 0.8293946700417884,
+        "top5": {
+          "k": 218,
+          "hits": 145,
+          "support_rate": 0.6651376146788991,
+          "recall": 0.259391771019678,
+          "EF": 5.180696197337973
+        },
+        "top10": {
+          "k": 436,
+          "hits": 227,
+          "support_rate": 0.5206422018348624,
+          "recall": 0.40608228980322003,
+          "EF": 4.055234609640413
+        }
+      },
+      "AB": {
+        "N": 4354,
+        "P": 560,
+        "AP": 0.47052299002408904,
+        "ROC_AUC": 0.828463645605844,
+        "top5": {
+          "k": 218,
+          "hits": 145,
+          "support_rate": 0.6651376146788991,
+          "recall": 0.25892857142857145,
+          "EF": 5.17144495412844
+        },
+        "top10": {
+          "k": 436,
+          "hits": 227,
+          "support_rate": 0.5206422018348624,
+          "recall": 0.40535714285714286,
+          "EF": 4.047993119266056
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "8cac49943fb86c4ce0457c6b76e024db3a23efb274ccf504f14084ed04390693",
+        "model_sha256": "2671a4f4886e9d976b755b90b226dc178cec02617699f7593cbd00e37f9630d0",
+        "training_frame_sha256": "a612a34115a68a94039d0684b92dbd83b8f78ba0b4b29b8a2c1ddb192a5c8208",
+        "sampling_sha256": "00f61102a4c6116ba56c78b9537eb8a9abffae8cb9ead16936d89d2794e543c8",
+        "training_rows": 45701,
+        "positive_rows": 7440,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 5393,
+            "0.5": 2047
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "global"
+        },
+        "elapsed_seconds": 100.5567350720521,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Xanthomonas",
+      "candidate": "AB_B100",
+      "primary_eligible": true,
+      "A": {
+        "N": 4354,
+        "P": 559,
+        "AP": 0.47426027346511623,
+        "ROC_AUC": 0.8304020213019203,
+        "top5": {
+          "k": 218,
+          "hits": 146,
+          "support_rate": 0.6697247706422018,
+          "recall": 0.26118067978533094,
+          "EF": 5.216425136629958
+        },
+        "top10": {
+          "k": 436,
+          "hits": 230,
+          "support_rate": 0.5275229357798165,
+          "recall": 0.41144901610017887,
+          "EF": 4.108828018578391
+        }
+      },
+      "AB": {
+        "N": 4354,
+        "P": 560,
+        "AP": 0.47376759685193853,
+        "ROC_AUC": 0.8296036034339935,
+        "top5": {
+          "k": 218,
+          "hits": 146,
+          "support_rate": 0.6697247706422018,
+          "recall": 0.26071428571428573,
+          "EF": 5.20711009174312
+        },
+        "top10": {
+          "k": 436,
+          "hits": 230,
+          "support_rate": 0.5275229357798165,
+          "recall": 0.4107142857142857,
+          "EF": 4.1014908256880735
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "72898f046c61ace6a340527aab8794805c877d3775c08a4e26095eb9bd6194ff",
+        "model_sha256": "c107fe1de45d93419179bbfdc86e52f9dd12bafa3b387a64f7f727b51414b383",
+        "training_frame_sha256": "523d23cda124ae1a31e3aae36a56823f7538b0bb37592d769c7086d9f67ec838",
+        "sampling_sha256": "7959b87c898bcad64a654063816c5a6712c12877ab02ee410a6b8c7d317a0d28",
+        "training_rows": 45701,
+        "positive_rows": 7440,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 10.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 1.0,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 7440
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_B100",
+          "scope": "AB",
+          "B": 1.0,
+          "features": "global"
+        },
+        "elapsed_seconds": 75.03366529918276,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Xanthomonas",
+      "candidate": "AB_FUSION050",
+      "primary_eligible": true,
+      "A": {
+        "N": 4354,
+        "P": 559,
+        "AP": 0.46380754394027457,
+        "ROC_AUC": 0.8256853358976716,
+        "top5": {
+          "k": 218,
+          "hits": 138,
+          "support_rate": 0.6330275229357798,
+          "recall": 0.24686940966010734,
+          "EF": 4.9305936222940705
+        },
+        "top10": {
+          "k": 436,
+          "hits": 225,
+          "support_rate": 0.5160550458715596,
+          "recall": 0.40250447227191416,
+          "EF": 4.019505670348427
+        }
+      },
+      "AB": {
+        "N": 4354,
+        "P": 560,
+        "AP": 0.46332815066074085,
+        "ROC_AUC": 0.8248733903155357,
+        "top5": {
+          "k": 218,
+          "hits": 138,
+          "support_rate": 0.6330275229357798,
+          "recall": 0.24642857142857144,
+          "EF": 4.921788990825688
+        },
+        "top10": {
+          "k": 436,
+          "hits": 225,
+          "support_rate": 0.5160550458715596,
+          "recall": 0.4017857142857143,
+          "EF": 4.012327981651376
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "778bf5714e536f9de3aa48a4c6431513f4498296236ed5f5fe351d39e2ea3eb4",
+        "model_sha256": "153330861a8e62c8b30afb8ac23897e965f66c79b14ff89e455e84dde6203641",
+        "training_frame_sha256": "a612a34115a68a94039d0684b92dbd83b8f78ba0b4b29b8a2c1ddb192a5c8208",
+        "sampling_sha256": "00f61102a4c6116ba56c78b9537eb8a9abffae8cb9ead16936d89d2794e543c8",
+        "training_rows": 45701,
+        "positive_rows": 7440,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 5393,
+            "0.5": 2047
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_FUSION050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "fusion"
+        },
+        "elapsed_seconds": 131.59591131913476,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Xanthomonas",
+      "candidate": "A12_clean",
+      "primary_eligible": true,
+      "A": {
+        "N": 4354,
+        "P": 559,
+        "AP": 0.480322432211542,
+        "ROC_AUC": 0.8349376945939131,
+        "top5": {
+          "k": 218,
+          "hits": 145,
+          "support_rate": 0.6651376146788991,
+          "recall": 0.259391771019678,
+          "EF": 5.180696197337973
+        },
+        "top10": {
+          "k": 436,
+          "hits": 228,
+          "support_rate": 0.5229357798165137,
+          "recall": 0.407871198568873,
+          "EF": 4.073099079286406
+        }
+      },
+      "AB": {
+        "N": 4354,
+        "P": 560,
+        "AP": 0.4797326331702589,
+        "ROC_AUC": 0.8336965321183825,
+        "top5": {
+          "k": 218,
+          "hits": 145,
+          "support_rate": 0.6651376146788991,
+          "recall": 0.25892857142857145,
+          "EF": 5.17144495412844
+        },
+        "top10": {
+          "k": 436,
+          "hits": 228,
+          "support_rate": 0.5229357798165137,
+          "recall": 0.40714285714285714,
+          "EF": 4.065825688073395
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "80fb213a539ed6e93c0d15f97da50d2c7c93461b7684efbb57c871870d37cf27",
+        "model_sha256": "d809cba1306635efb8fdf5068ef388558e2a9c5a1087354cd82a93abfdaaec48",
+        "training_frame_sha256": "b99beaeaa71a5e8d25101c0a64b5664fcca456ad5c6b5a482a318dd3a0107016",
+        "sampling_sha256": "b164f92dee07cbf4dae4795dca4a5990a0e8c07c747065d26e5583cf26886742",
+        "training_rows": 21448,
+        "positive_rows": 5393,
+        "excluded_ambiguous_rows": 6,
+        "effective_weight_ratio": 10.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 1.0,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 5393
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "A12_clean",
+          "scope": "A",
+          "B": 1.0,
+          "features": "global"
+        },
+        "elapsed_seconds": 29.606833276106045,
+        "private_data_used": false
+      }
+    },
+    {
+      "genus": "Xanthomonas",
+      "candidate": "AB_PC050",
+      "primary_eligible": true,
+      "A": {
+        "N": 4354,
+        "P": 559,
+        "AP": 0.4346300754426576,
+        "ROC_AUC": 0.792081662860227,
+        "top5": {
+          "k": 218,
+          "hits": 127,
+          "support_rate": 0.5825688073394495,
+          "recall": 0.22719141323792486,
+          "EF": 4.5375752900822235
+        },
+        "top10": {
+          "k": 436,
+          "hits": 205,
+          "support_rate": 0.4701834862385321,
+          "recall": 0.3667262969588551,
+          "EF": 3.6622162774285667
+        }
+      },
+      "AB": {
+        "N": 4354,
+        "P": 560,
+        "AP": 0.4341546358295805,
+        "ROC_AUC": 0.7911010806536637,
+        "top5": {
+          "k": 218,
+          "hits": 127,
+          "support_rate": 0.5825688073394495,
+          "recall": 0.22678571428571428,
+          "EF": 4.52947247706422
+        },
+        "top10": {
+          "k": 436,
+          "hits": 205,
+          "support_rate": 0.4701834862385321,
+          "recall": 0.36607142857142855,
+          "EF": 3.6556766055045875
+        }
+      },
+      "fit": {
+        "status": "FIT_PUBLIC_ONLY",
+        "key": "95ba7f0187131930071d7f19e840bdbb868f19dce27d2b743532c538117fea87",
+        "model_sha256": "36ca8ca643dc1fa046d4735cf89db94b674273b62aa2b156d7f908b56268d78d",
+        "training_frame_sha256": "a612a34115a68a94039d0684b92dbd83b8f78ba0b4b29b8a2c1ddb192a5c8208",
+        "sampling_sha256": "00f61102a4c6116ba56c78b9537eb8a9abffae8cb9ead16936d89d2794e543c8",
+        "training_rows": 45701,
+        "positive_rows": 7440,
+        "excluded_ambiguous_rows": 9,
+        "effective_weight_ratio": 20.0,
+        "evidence_weights": {
+          "minimum_positive_weight": 0.5,
+          "maximum_positive_weight": 1.0,
+          "positive_weight_counts": {
+            "1.0": 5393,
+            "0.5": 2047
+          },
+          "private_labels_used": false
+        },
+        "config": {
+          "name": "AB_PC050",
+          "scope": "AB",
+          "B": 0.5,
+          "features": "physicochemical"
+        },
+        "elapsed_seconds": 37.10497676208615,
+        "private_data_used": false
+      }
+    }
+  ],
+  "summary": [
+    {
+      "candidate": "AB_B025",
+      "eligible_genera": 11,
+      "macro_AP": 0.49711120526310815,
+      "macro_EF5": 3.432954568106143,
+      "macro_EF10": 2.9481930992559926,
+      "macro_support_rate5": 0.6154114735637357
+    },
+    {
+      "candidate": "AB_B050",
+      "eligible_genera": 11,
+      "macro_AP": 0.49961704907678417,
+      "macro_EF5": 3.471555904390755,
+      "macro_EF10": 2.951991559019885,
+      "macro_support_rate5": 0.617884861646274
+    },
+    {
+      "candidate": "AB_B100",
+      "eligible_genera": 11,
+      "macro_AP": 0.5009477817990386,
+      "macro_EF5": 3.6768046233048763,
+      "macro_EF10": 3.02265133292468,
+      "macro_support_rate5": 0.617897491745688
+    },
+    {
+      "candidate": "AB_FUSION050",
+      "eligible_genera": 11,
+      "macro_AP": 0.49278095192375576,
+      "macro_EF5": 3.3689683089026357,
+      "macro_EF10": 2.86239628302466,
+      "macro_support_rate5": 0.5979453759481249
+    },
+    {
+      "candidate": "A12_clean",
+      "eligible_genera": 11,
+      "macro_AP": 0.49482014226066534,
+      "macro_EF5": 3.598603720163958,
+      "macro_EF10": 2.9796629343272825,
+      "macro_support_rate5": 0.6089278605436234
+    },
+    {
+      "candidate": "AB_PC050",
+      "eligible_genera": 11,
+      "macro_AP": 0.4736516592181802,
+      "macro_EF5": 3.2389951511783077,
+      "macro_EF10": 2.8066334292664776,
+      "macro_support_rate5": 0.5730274805639163
+    }
+  ],
+  "fold_audits": [
+    {
+      "genus": "Aeromonas",
+      "test_rows": 4182,
+      "test_A": 2023,
+      "test_positive_families": 1684,
+      "primary_eligible": true,
+      "excluded_test_family_count": 3268,
+      "train_sources": 23,
+      "train_genera": 18
+    },
+    {
+      "genus": "Aggregatibacter",
+      "test_rows": 2160,
+      "test_A": 484,
+      "test_positive_families": 447,
+      "primary_eligible": true,
+      "excluded_test_family_count": 1921,
+      "train_sources": 23,
+      "train_genera": 18
+    },
+    {
+      "genus": "Bacteroides",
+      "test_rows": 4782,
+      "test_A": 2807,
+      "test_positive_families": 2195,
+      "primary_eligible": true,
+      "excluded_test_family_count": 3579,
+      "train_sources": 22,
+      "train_genera": 18
+    },
+    {
+      "genus": "Bordetella",
+      "test_rows": 3265,
+      "test_A": 399,
+      "test_positive_families": 326,
+      "primary_eligible": true,
+      "excluded_test_family_count": 2222,
+      "train_sources": 23,
+      "train_genera": 18
+    },
+    {
+      "genus": "Escherichia",
+      "test_rows": 4366,
+      "test_A": 1711,
+      "test_positive_families": 1400,
+      "primary_eligible": true,
+      "excluded_test_family_count": 3267,
+      "train_sources": 22,
+      "train_genera": 18
+    },
+    {
+      "genus": "Fibrobacter",
+      "test_rows": 3084,
+      "test_A": 806,
+      "test_positive_families": 727,
+      "primary_eligible": true,
+      "excluded_test_family_count": 2641,
+      "train_sources": 23,
+      "train_genera": 18
+    },
+    {
+      "genus": "Francisella",
+      "test_rows": 1420,
+      "test_A": 483,
+      "test_positive_families": 450,
+      "primary_eligible": true,
+      "excluded_test_family_count": 1299,
+      "train_sources": 23,
+      "train_genera": 18
+    },
+    {
+      "genus": "Neisseria",
+      "test_rows": 2106,
+      "test_A": 188,
+      "test_positive_families": 181,
+      "primary_eligible": true,
+      "excluded_test_family_count": 1883,
+      "train_sources": 22,
+      "train_genera": 18
+    },
+    {
+      "genus": "Pseudomonas",
+      "test_rows": 5562,
+      "test_A": 1633,
+      "test_positive_families": 1296,
+      "primary_eligible": true,
+      "excluded_test_family_count": 3816,
+      "train_sources": 22,
+      "train_genera": 18
+    },
+    {
+      "genus": "Shigella",
+      "test_rows": 7168,
+      "test_A": 39,
+      "test_positive_families": 34,
+      "primary_eligible": true,
+      "excluded_test_family_count": 3614,
+      "train_sources": 23,
+      "train_genera": 18
+    },
+    {
+      "genus": "Xanthomonas",
+      "test_rows": 4354,
+      "test_A": 559,
+      "test_positive_families": 498,
+      "primary_eligible": true,
+      "excluded_test_family_count": 3541,
+      "train_sources": 23,
+      "train_genera": 18
+    }
+  ],
+  "selection": {
+    "status": "PUBLIC_ONLY_MODEL_SELECTION_LOCKED_BEFORE_NEW_PRIVATE_PREDICTIONS",
+    "selected_candidate": "AB_B100",
+    "selected_config": {
+      "name": "AB_B100",
+      "scope": "AB",
+      "B": 1.0,
+      "features": "global"
+    },
+    "selection_metrics": {
+      "candidate": "AB_B100",
+      "eligible_genera": 11,
+      "macro_AP": 0.5009477817990386,
+      "macro_EF5": 3.6768046233048763,
+      "macro_EF10": 3.02265133292468,
+      "macro_support_rate5": 0.617897491745688
+    },
+    "all_public_development_summaries": [
+      {
+        "candidate": "AB_B025",
+        "eligible_genera": 11,
+        "macro_AP": 0.49711120526310815,
+        "macro_EF5": 3.432954568106143,
+        "macro_EF10": 2.9481930992559926,
+        "macro_support_rate5": 0.6154114735637357
+      },
+      {
+        "candidate": "AB_B050",
+        "eligible_genera": 11,
+        "macro_AP": 0.49961704907678417,
+        "macro_EF5": 3.471555904390755,
+        "macro_EF10": 2.951991559019885,
+        "macro_support_rate5": 0.617884861646274
+      },
+      {
+        "candidate": "AB_B100",
+        "eligible_genera": 11,
+        "macro_AP": 0.5009477817990386,
+        "macro_EF5": 3.6768046233048763,
+        "macro_EF10": 3.02265133292468,
+        "macro_support_rate5": 0.617897491745688
+      },
+      {
+        "candidate": "AB_FUSION050",
+        "eligible_genera": 11,
+        "macro_AP": 0.49278095192375576,
+        "macro_EF5": 3.3689683089026357,
+        "macro_EF10": 2.86239628302466,
+        "macro_support_rate5": 0.5979453759481249
+      },
+      {
+        "candidate": "A12_clean",
+        "eligible_genera": 11,
+        "macro_AP": 0.49482014226066534,
+        "macro_EF5": 3.598603720163958,
+        "macro_EF10": 2.9796629343272825,
+        "macro_support_rate5": 0.6089278605436234
+      },
+      {
+        "candidate": "AB_PC050",
+        "eligible_genera": 11,
+        "macro_AP": 0.4736516592181802,
+        "macro_EF5": 3.2389951511783077,
+        "macro_EF10": 2.8066334292664776,
+        "macro_support_rate5": 0.5730274805639163
+      }
+    ],
+    "protocol_sha256": "a2847beb3a7e7919d8376e7aa0a3536f9336330e22ce33907af4d49c5d66c47a",
+    "driver_sha256": "6800db3baea15a4afbebe6d23789d81e1a0dc0a270376ad7d7f1f23d353ecf30",
+    "parallel_wrapper_sha256": "a496afdcdb58c4f1d019aaff971bc50c3a79002d129e7d03332a98f88734e4d9",
+    "private_outcomes_used": false,
+    "private_predictions_seen_for_this_version": false,
+    "public_development_is_not_independent_confirmatory_test": true
+  }
+}

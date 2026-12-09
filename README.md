@@ -1,89 +1,72 @@
 # OMVSeq
 
-[![Version](https://img.shields.io/badge/model-v0.2.0%20%2F%20M1-blue)](https://github.com/zhubosjtu/OMVSeq/releases/tag/v0.2.0) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24930991.svg)](https://doi.org/10.5281/zenodo.24930991) [![License: MIT](https://img.shields.io/badge/source-MIT-green)](LICENSE)
+[![Model](https://img.shields.io/badge/model-v0.4.0-blue)](https://github.com/zhubosjtu/OMVSeq/releases/tag/v0.4.0) [![License: MIT](https://img.shields.io/badge/source-MIT-green)](LICENSE)
 
-**Prioritize proteins for bacterial outer membrane vesicle (OMV) experiments from a protein FASTA.** OMVSeq ranks a Gram-negative bacterial proteome and exports the top 5% and top 10% for candidate selection. A frozen ESM-2 encoder and ten positive–unlabeled (PU) classifiers learn from public bacterial OMV proteomics; prediction needs amino acid sequences alone.
+**Rank proteins from a Gram-negative bacterial proteome for outer membrane vesicle (OMV) experiments.** Supply a protein FASTA to obtain a complete ranking and top-5%/top-10% candidate lists. OMVSeq uses frozen ESM-2 representations and ten positive–unlabelled logistic classifiers.
 
-![OMVSeq: public bacterial evidence trains a fixed model; protein FASTA produces ranked candidate lists.](docs/images/omvseq_workflow.svg)
+The current **public24 model (v0.4.0)** was trained on 24 curated public studies spanning 19 genera. PXO99A mass-spectrometry data were used for assessment after the model and its predictions were frozen. Earlier versions and their release assets remain available.
 
-## Install and run
+## Install and predict offline
 
-The ready-to-run distribution includes Python, pinned dependencies, encoder weights, classifier and a public example. It targets **Linux x86_64, glibc >= 2.28**; CPU inference works offline after download and installation. The bundled MMseqs2 build uses AVX2. On Windows, use a compatible Linux environment such as WSL2; the packaged runtime itself is Linux.
+Use Python 3.11 on Linux x86_64 with glibc >=2.28. On Windows, run the Linux distribution through WSL. Download the model archive and checksum file from [v0.4.0](https://github.com/zhubosjtu/OMVSeq/releases/tag/v0.4.0):
 
-Download the two inference archives and their checksum file from the [v0.2.0 release](https://github.com/zhubosjtu/OMVSeq/releases/tag/v0.2.0):
-
-```bash
-mkdir -p omvseq-v0.2.0
-cd omvseq-v0.2.0
-BASE=https://github.com/zhubosjtu/OMVSeq/releases/download/v0.2.0
-curl -fL "$BASE/OMVSeq-CPU-Research-0.2.0-Linux-x86_64-py311.tar.gz" -o OMVSeq-CPU-Research-0.2.0-Linux-x86_64-py311.tar.gz
-curl -fL "$BASE/OMVSeq-Screening-Tools-0.2.0.tar.gz" -o OMVSeq-Screening-Tools-0.2.0.tar.gz
+```sh
+BASE=https://github.com/zhubosjtu/OMVSeq/releases/download/v0.4.0
+curl -fL "$BASE/OMVSeq-v0.4.0-public24.tar.gz" -o OMVSeq-v0.4.0-public24.tar.gz
 curl -fL "$BASE/SHA256SUMS" -o SHA256SUMS
 sha256sum -c --ignore-missing SHA256SUMS
-
-tar -xzf OMVSeq-CPU-Research-0.2.0-Linux-x86_64-py311.tar.gz
-tar -xzf OMVSeq-Screening-Tools-0.2.0.tar.gz
-CORE=OMVSeq-CPU-Research-0.2.0-Linux-x86_64-py311
-bash "$CORE/install_offline.sh"
-bash OMVSeq-Screening-Tools-0.2.0/screen.sh "$CORE"   --proteome "$CORE/examples/public_smoke.faa" --out-dir example_results
+tar -xzf OMVSeq-v0.4.0-public24.tar.gz
+python3.11 -m venv omvseq-env
+omvseq-env/bin/pip install --no-index --find-links OMVSeq-v0.4.0-public24/wheelhouse -r OMVSeq-v0.4.0-public24/requirements-cpu.txt
+omvseq-env/bin/python -B OMVSeq-v0.4.0-public24/software/omvseq_public24.py --bundle OMVSeq-v0.4.0-public24 --fasta proteins.faa --out results/predictions.tsv --threads 8
 ```
 
-The public example checks installation and output generation. To screen your organism, supply its complete protein FASTA:
+Encoder weights, classifier and pinned dependency wheels are included. Python 3.11 must already be installed. Installation and inference have been tested in a network-disabled environment. A small public input is available at [examples/public_smoke.faa](examples/public_smoke.faa). Keep outputs outside the frozen model directory.
 
-```bash
-bash OMVSeq-Screening-Tools-0.2.0/screen.sh "$CORE"   --proteome /path/to/proteome.faa --out-dir my_results --threads 8
-```
+## Outputs
 
-Keep both archives, extracted files and a writable results directory on a drive with sufficient free space. The CPU archive is approximately 786 MB; the installed environment and output require additional space. Internet access is used for download, while model inference runs locally.
-
-## Input and outputs
-
-Use amino acid FASTA with informative identifiers after `>`. The bundled example is [examples/public_smoke.faa](examples/public_smoke.faa). Records with identical sequences share one ranking entry and retain their accession aliases.
-
-| File | Use |
+| Output | Contents |
 |---|---|
-| `ranking_all.tsv` | All valid unique sequences, ordered by association score |
-| `candidates_top5.tsv` | Priority set for a smaller experimental budget |
-| `candidates_top10.tsv` | Broader candidate set |
-| `screening_summary.json` | Model version, input/sequence counts, candidate counts and output hashes |
-| `unscored_inputs.tsv`, when present | Records excluded from scoring, with their recorded status |
-| `source_predictions.tsv` and its metadata JSON | Per-record inference results and provenance |
+| `predictions.tsv` | All input identifiers, scores, ranks, training-overlap and quality flags |
+| `predictions_top5.tsv` | Top 5% candidate sequences and their identifiers |
+| `predictions_top10.tsv` | Top 10% candidate sequences and their identifiers |
+| `predictions.tsv.json` | Input/model hashes, sequence counts and version |
 
-Important columns are `rank`, `protein_id`, `protein_ids` (aliases), `sequence_sha256`, `association_score`, `selected_fraction` and `status`. Candidate counts use `ceil(q × N)`, where N counts valid unique sequences: a proteome with 4,000 valid unique proteins gives 200 top-5% and 400 top-10% candidates. Score ties are resolved by sequence hash.
+Identical amino-acid sequences share a score and rank; all identifiers remain in the table. Cutoffs use `ceil(q × N)` valid unique sequences, with sequence hash breaking ties. Supply the complete proteome for whole-proteome ranks. The association score ranks support for OMV proteomic detection.
 
-## Reading the predictions
+## Training corpus and model selection
 
-Higher scores place a protein earlier in the candidate list. The score ranks **OMV-preparation association**, learned from proteins detected in public OMV preparations and the corresponding unlabeled reference proteins. Use top 5% for focused follow-up and top 10% for broader discovery. Treat score values as ranking scores; they are not calibrated percentages of experimental success.
+The public corpus contains 82,025 distinct sequences, including 15,441 observed positives and 66,584 unlabelled reference proteins. Twelve studies supply strict A evidence; twelve further studies add B evidence, with documented source differences retained. There are 11,129 A-positive sequences and 4,312 additional B-positive sequences. The final classifier used 82,016 eligible sequences after excluding nine low-quality unlabelled sequences.
 
-The frozen public-development model gave mean enrichment at the top 5% of **3.94** under homology grouping and **3.34** under study/genus holdout, compared with **3.19** and **2.45** for the selected physicochemical baseline. These comparisons cover three public studies. Enrichment is the observed-positive fraction in a candidate set divided by the evaluated panel's background fraction; it is distinct from the fraction of all OMV proteins recovered. Model and training provenance are described in [docs/model](docs/model).
+All currently curated usable sources in the 28-source audit were included. Two non-vesicle fractionation studies were excluded by scope. Two further sources were quarantined for reconstructed PSM error-control failure or conflicting source FDR. The [source ledger](docs/public24/data/training_source_ledger.tsv) and [snapshot](docs/public24/data/sequence_snapshot.json) give each DOI, counts and decision. Bibliographic metadata candidates that have not completed curation are tracked separately and are not counted as training studies.
 
-## Resume and command options
+Public leave-one-genus-out development removed the heldout genus and all 30%-identity/80%-bidirectional-coverage homology components represented in its test reference panel. Public data alone selected the global ESM-2 model with B-positive weight 1.0. Across 11 genus panels, macro-average precision was 0.501 and mean EF@5% was 3.68. Adding 486 physicochemical descriptors did not improve the selected configuration. [Configurations, folds and full metrics](docs/public24/evaluation/public_development_summary.json) are available.
 
-```bash
-bash OMVSeq-Screening-Tools-0.2.0/screen.sh "$CORE"   --proteome /path/to/proteome.faa --out-dir my_results --threads 8 --resume
+## PXO99A assessment and comparisons
+
+On the complete author-specified RefSeq reference, 367 of 3,639 distinct sequences had strict peptide support. The public24 model recovered **123/182 top-5% candidates (67.6%; 6.70-fold enrichment)** and **194/364 top-10% candidates (53.3%)**. The three-study model recovered 120/182 in the same reference; the paired difference was not significant. The physicochemical and sequence-homology baselines recovered 100 and 86/182, respectively (Holm-adjusted paired family-bootstrap P=0.040 and 0.012).
+
+On 362 RefSeq proteins scored by all evaluated human-EV methods, OMVSeq recovered 16/19 top-5% candidates, versus 7 for ExoProPred ML, 6 for its hybrid, and 4 each for the ExoPred algorithm reproduction and reconstructed Waury workflow. These are matched-subset comparisons; coverage and paired results are supplied in the validation package. Pre and after denote PSB and 6-h XOM3 conditions, one sample each. Earlier releases had already been assessed on PXO99A; v0.4.0 selection used public outcomes alone.
+
+## Release assets and reproduction
+
+| Asset | Purpose |
+|---|---|
+| `OMVSeq-v0.4.0-public24.tar.gz` | Frozen model, encoder, inference source and offline dependency wheels |
+| `OMVSeq-public24-training-v1.tar.gz` | Public sequences, source observations, frozen features, homology groups and training code |
+| `OMVSeq-PXO99A-Validation-0.4.0.zip` | Separate PXO99A labels, frozen scores, mapping evidence and reproducible assessment |
+| `SHA256SUMS` | Integrity checks for every release asset |
+
+The training package contains no PXO99A mass-spectrometry labels. To reproduce the released classifier:
+
+```sh
+omvseq-env/bin/python -B OMVSeq-public24-training-v1/software/train_reproduce.py --package OMVSeq-public24-training-v1 --out retrained --workers 8
 ```
 
-`--resume` verifies inputs, model and output hashes and reuses a completed run. Use a new output directory for different input. All screening options, existing-prediction export and troubleshooting are documented in the [usage guide](docs/USAGE.md).
+Public retraining reproduced the classifier byte-for-byte. The validation package includes `software/reproduce_assessment.py` for replaying primary metrics and paired family intervals. Full historical workflow scripts are retained in [research_workflow/public24](research_workflow/public24); the portable model/training entry points accept explicit package paths. The original identification reports remain in the [PXO99A data release](https://github.com/zhubosjtu/OMVSeq/releases/tag/pxo99a-omv-data-v1.0.0).
 
-## Downloads and reproducibility
+Source installation also provides the `omvseq-public24` command. Use the pinned release environment for frozen-model inference. Legacy v0.2.0 commands and assets remain at their original tag.
 
-| Release asset | Purpose |
-|---|---|
-| `OMVSeq-CPU-Research-0.2.0-Linux-x86_64-py311.tar.gz` | Offline CPU runtime, dependencies, model weights, matching source wheel and public test FASTA |
-| `OMVSeq-Screening-Tools-0.2.0.tar.gz` | FASTA-to-ranking wrapper |
-| `OMVSeq-Public-Training-Inputs-0.2.0.tar.gz` | Public development inputs and provenance for training/evaluation |
-| `SHA256SUMS` | Integrity checks for release archives |
+## Citation and license
 
-Prediction requires the first two archives. The separate training-input archive is for reproducing public development. The [reproducibility guide](docs/REPRODUCIBILITY.md) explains source, runtime, data and model versions. Cloning the source repository provides code and examples; use the release assets to obtain the bundled inference environment and weights.
-
-**Archived software:** [10.5281/zenodo.24930991](https://doi.org/10.5281/zenodo.24930991) preserves the v0.2.0 source, documentation, environment locks, public example and source tests. The binary CPU runtime, weights and full public training inputs are the canonical GitHub release assets. Tags `v0.2.0` and `v0.2.0-archive.1` identify the same frozen source commit; subsequent documentation updates on `main` retain the v0.2.0/M1 model.
-
-## PXO99A OMV proteomics data
-
-The experimental protein/peptide identification reports, sample metadata, frozen sequence mappings, labels and validation outputs are publicly available in the [PXO99A OMV data release v1.0.0](https://github.com/zhubosjtu/OMVSeq/releases/tag/pxo99a-omv-data-v1.0.0). See the [dataset README](data/PXO99A_OMV_v1/README.md) for files, verification and citation.
-
-## Citation, support and license
-
-Cite the archived software version using [CITATION.cff](CITATION.cff). The associated manuscript is in preparation. For a reproducible problem report, open a [GitHub issue](https://github.com/zhubosjtu/OMVSeq/issues) with the software version, command, platform and error message; use the public example when possible.
-
-Project source is available under the [MIT license](LICENSE). Third-party software, encoder weights and public reference data retain their upstream terms; see [third-party notices](third_party_licenses/README.md) and the distribution.
+Cite the fixed software release used in an analysis; see [CITATION.cff](CITATION.cff). The source archive is maintained through Zenodo, and release assets contain the larger model, public training and validation packages. Source code uses the [MIT license](LICENSE); third-party components, pretrained weights and public data retain their upstream licenses and attribution. See `third_party_licenses/` and the model bundle notices.

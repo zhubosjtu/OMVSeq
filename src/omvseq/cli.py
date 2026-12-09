@@ -5,7 +5,7 @@ from .storage import Storage
 
 def parser():
     p=argparse.ArgumentParser(prog='omvseq',description='Sequence-only OMV association ranking; U is unlabeled, not negative.')
-    p.add_argument('--version',action='version',version='omvseq 0.2.0')
+    p.add_argument('--version',action='version',version='omvseq 0.4.0')
     sub=p.add_subparsers(dest='command',required=True)
     for name in ['preflight','discover','acquire','curate','audit','split','register-evaluation','features','train','evaluate','report','fit-release','freeze','package','run','predict','external-evaluate']:
         q=sub.add_parser(name); q.add_argument('--config',default='configs/project.yaml'); q.add_argument('--dry-run',action='store_true'); q.add_argument('--force',action='store_true')

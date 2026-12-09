@@ -1,0 +1,129 @@
+{
+  "status": "PUBLIC_ONLY_MODELS_FROZEN_BEFORE_NEW_PRIVATE_PREDICTIONS",
+  "selected": "public24_selected",
+  "selection_sha256": "f221369c0d86c43e7f10050a4923ebe0ec232b0d08ca492e12989b78a0273422",
+  "source_studies": 24,
+  "source_genera": 19,
+  "source_positive_sequences": 15441,
+  "training_corpus_sha256": "2a240f79889bbf8e10dc308b8943d912def91164201dc3467ea9686dafbaa9d0",
+  "feature_manifest_sha256": "5355cbb4bf67b1da4944d57117f85acac7b13514803ed56c0f34b8e6e46614b3",
+  "implementation_sha256": "fc9fc20626f13b6d4bde991d65c40788286f5433d8192da9867b5443d878115a",
+  "encoder_pin_sha256": "70ba7614d116e5fd7c7c8f68aaa2a479bdf386466c42e177ad498757da0a083a",
+  "models": {
+    "public24_selected": {
+      "status": "FIT_PUBLIC_ONLY",
+      "key": "587456fe7376371d94671d1828c1c166f9192015715ec3c524f58bdacfd8fb53",
+      "model_sha256": "c1952531d9f7cd54c0f14bbc068cae917a07dad7933a6c6ef3b94b5564105010",
+      "training_frame_sha256": "8d1030d49edfdc996d3dfb564b340d1b6b4239831080ae41035445c447995cbe",
+      "sampling_sha256": "074832323c05cf2bed4f710b422fb39418169dd92449232b29417d950dc547d3",
+      "training_rows": 82016,
+      "positive_rows": 15441,
+      "excluded_ambiguous_rows": 9,
+      "effective_weight_ratio": 10.0,
+      "evidence_weights": {
+        "minimum_positive_weight": 1.0,
+        "maximum_positive_weight": 1.0,
+        "positive_weight_counts": {
+          "1.0": 15441
+        },
+        "private_labels_used": false
+      },
+      "config": {
+        "name": "public24_selected",
+        "scope": "AB",
+        "B": 1.0,
+        "features": "global"
+      },
+      "elapsed_seconds": 142.3906789389439,
+      "private_data_used": false
+    },
+    "A12_clean": {
+      "status": "FIT_PUBLIC_ONLY",
+      "key": "23448d33c35f3daccc7283a7cadeff013fab2ed14efb35c365736c4fc1671523",
+      "model_sha256": "4446a3e13f9c6a60bd252b3175cc51efc9c466c32b4b2ab3194db1fd0b4beede",
+      "training_frame_sha256": "5eac3fd131f31235f1b760ac8cb1fdfc90ac62e95f45b6b8f9c70bd3cd11aa2a",
+      "sampling_sha256": "c64d71f4436c130970984a23d55425b93dd2cb4e0c7f6eeaaaf68b80833d862f",
+      "training_rows": 40967,
+      "positive_rows": 11129,
+      "excluded_ambiguous_rows": 6,
+      "effective_weight_ratio": 10.0,
+      "evidence_weights": {
+        "minimum_positive_weight": 1.0,
+        "maximum_positive_weight": 1.0,
+        "positive_weight_counts": {
+          "1.0": 11129
+        },
+        "private_labels_used": false
+      },
+      "config": {
+        "name": "A12_clean",
+        "scope": "A",
+        "B": 1.0,
+        "features": "global"
+      },
+      "elapsed_seconds": 68.54748735204339,
+      "private_data_used": false
+    },
+    "AB_PC050": {
+      "status": "FIT_PUBLIC_ONLY",
+      "key": "eb925ab9440b0eb5e6ea3fadc0bef95539b21c8e302bc3ada0d467647e0c675d",
+      "model_sha256": "476b9d492431820fac322a7a9acd0b6d1b4f412994c1298886140c0f7eaaa328",
+      "training_frame_sha256": "87eecf4c7f4608da01cdc0192ce960c83ade35668976713a455e589948127086",
+      "sampling_sha256": "f300aa9bdc257394de07959504d420c87c19d7da92a93fdc3925bd96bc4ed3fc",
+      "training_rows": 82016,
+      "positive_rows": 15441,
+      "excluded_ambiguous_rows": 9,
+      "effective_weight_ratio": 20.0,
+      "evidence_weights": {
+        "minimum_positive_weight": 0.5,
+        "maximum_positive_weight": 1.0,
+        "positive_weight_counts": {
+          "1.0": 11129,
+          "0.5": 4312
+        },
+        "private_labels_used": false
+      },
+      "config": {
+        "name": "AB_PC050",
+        "scope": "AB",
+        "B": 0.5,
+        "features": "physicochemical"
+      },
+      "elapsed_seconds": 88.3339211200364,
+      "private_data_used": false
+    },
+    "public24_Xanthomonas_heldout": {
+      "status": "FIT_PUBLIC_ONLY",
+      "key": "72898f046c61ace6a340527aab8794805c877d3775c08a4e26095eb9bd6194ff",
+      "model_sha256": "c107fe1de45d93419179bbfdc86e52f9dd12bafa3b387a64f7f727b51414b383",
+      "training_frame_sha256": "523d23cda124ae1a31e3aae36a56823f7538b0bb37592d769c7086d9f67ec838",
+      "sampling_sha256": "7959b87c898bcad64a654063816c5a6712c12877ab02ee410a6b8c7d317a0d28",
+      "training_rows": 45701,
+      "positive_rows": 7440,
+      "excluded_ambiguous_rows": 9,
+      "effective_weight_ratio": 10.0,
+      "evidence_weights": {
+        "minimum_positive_weight": 1.0,
+        "maximum_positive_weight": 1.0,
+        "positive_weight_counts": {
+          "1.0": 7440
+        },
+        "private_labels_used": false
+      },
+      "config": {
+        "name": "AB_B100",
+        "scope": "AB",
+        "B": 1.0,
+        "features": "global"
+      },
+      "elapsed_seconds": 75.03366529918276,
+      "private_data_used": false,
+      "path": "/data/workbench/zhubo/OMVa包裹蛋白预测/omvseq/extensions/public_training_private_validation_20261209/evaluation/public_development/Xanthomonas/AB_B100/model.joblib",
+      "scope": "All Xanthomonas source rows and all homology30/coverage80 groups in the public Xanthomonas full reference panel removed"
+    }
+  },
+  "private_labels_used": false,
+  "private_predictions_for_this_version_seen": false,
+  "prior_private_evaluations_acknowledged": true,
+  "default_pointer_changed": false
+}

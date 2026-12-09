@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "omvseq"
-version = "0.2.0"
+version = "0.4.0"
 license = {file = "LICENSE"}
 description = "Auditable public-data sequence-only bacterial OMV association ranking"
 requires-python = ">=3.10"
@@ -14,6 +14,7 @@ native-plm = ["torch==2.8.0+cpu", "fair-esm==2.0.0"]
 dev = ["pytest>=8", "build"]
 [project.scripts]
 omvseq = "omvseq.cli:main"
+omvseq-public24 = "omvseq.public24:main"
 [tool.hatch.build.targets.wheel]
 packages = ["src/omvseq"]
 
@@ -32,3 +33,6 @@ torch = { index = "pytorch-cpu" }
 [project.urls]
 Repository = "https://github.com/zhubosjtu/OMVSeq"
 Issues = "https://github.com/zhubosjtu/OMVSeq/issues"
+
+[tool.hatch.build.targets.wheel.force-include]
+"src/evidence_pu.py" = "evidence_pu.py"
